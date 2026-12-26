@@ -1,0 +1,1263 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Desi Dhani | Authentic Indian Purity — Cold Pressed Yellow Mustard Oil</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Iconify for Luxury Icons -->
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    
+    <!-- Typography: Playfair Display, Noto Serif Devanagari, Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              forest: '#254628',
+              'forest-green': '#254628',
+              olive: '#344A2D',
+              'deep-olive': '#344A2D',
+              cream: '#F8F0DF',
+              'warm-cream': '#F8F0DF',
+              ivory: '#FFFDF7',
+              'soft-ivory': '#FFFDF7',
+              mustard: '#D9A51B',
+              'mustard-gold': '#D9A51B',
+              earth: '#786047',
+              'earth-brown': '#786047',
+            },
+            fontFamily: {
+              serif: ['"Playfair Display"', 'Georgia', 'serif'],
+              sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+              devanagari: ['"Noto Serif Devanagari"', 'serif'],
+            },
+            boxShadow: {
+              editorial: '0 24px 60px -18px rgba(37, 70, 40, 0.14)',
+              luxury: '0 40px 80px -20px rgba(37, 70, 40, 0.15), 0 20px 40px -10px rgba(0, 0, 0, 0.1)',
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      :root {
+        --forest-green: #254628;
+        --deep-olive: #344A2D;
+        --warm-cream: #F8F0DF;
+        --soft-ivory: #FFFDF7;
+        --mustard-gold: #D9A51B;
+        --earth-brown: #786047;
+      }
+
+      html {
+        font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+        background-color: var(--soft-ivory);
+        color: var(--forest-green);
+        overflow-x: clip;
+      }
+
+      .serif-display {
+        font-family: 'Playfair Display', Georgia, serif;
+        letter-spacing: -0.02em;
+      }
+
+      .hindi-text {
+        font-family: 'Noto Serif Devanagari', serif;
+      }
+
+      .paper-grain {
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+      }
+
+      /* Luxury Shadow & Glow */
+      .luxury-shadow {
+        box-shadow: 0 40px 80px -20px rgba(37, 70, 40, 0.15), 0 20px 40px -10px rgba(0, 0, 0, 0.1);
+      }
+
+      .glow-halo {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 140%;
+        height: 140%;
+        background: radial-gradient(circle, rgba(217, 165, 27, 0.18) 0%, rgba(217, 165, 27, 0) 70%);
+        filter: blur(40px);
+        z-index: 0;
+      }
+
+      /* Hero Animation Sequence */
+      .hero-title span {
+        display: inline-block;
+        opacity: 0;
+        transform: translateY(22px);
+        animation: fadeUp 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+
+      @keyframes fadeUp {
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .stagger-1 { animation-delay: 0.15s !important; }
+      .stagger-2 { animation-delay: 0.35s !important; }
+      .stagger-3 { animation-delay: 0.55s !important; }
+
+      /* Floating Mustard Seeds Animation */
+      @keyframes floatSeed {
+        0%, 100% {
+          transform: translateY(0px) rotate(0deg);
+          opacity: 0.7;
+        }
+        50% {
+          transform: translateY(-12px) rotate(8deg);
+          opacity: 1;
+        }
+      }
+
+      .floating {
+        animation: floatSeed 5s ease-in-out infinite;
+      }
+
+      .seed-float {
+        position: absolute;
+        pointer-events: none;
+        z-index: 5;
+        border-radius: 9999px;
+        background-color: var(--mustard-gold);
+        box-shadow: 0 2px 8px rgba(217, 165, 27, 0.4);
+      }
+
+      /* Scroll Reveal */
+      .reveal-up {
+        opacity: 0;
+        transform: translateY(28px);
+        transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+          transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      .reveal-up.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Nav Link Underline Hover */
+      .nav-link {
+        position: relative;
+      }
+      .nav-link::after {
+        content: '';
+        position: absolute;
+        bottom: -3px;
+        left: 0;
+        width: 0;
+        height: 1.5px;
+        background-color: var(--mustard-gold);
+        transition: width 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .nav-link:hover::after {
+        width: 100%;
+      }
+
+      /* Journey Card Hover */
+      .journey-card {
+        transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
+      }
+      .journey-card:hover {
+        transform: translateY(-8px);
+      }
+
+      /* 3D Bottle Stage */
+      .bottle-stage {
+        perspective: 1200px;
+      }
+      .bottle-card {
+        transform-style: preserve-3d;
+        transition: transform 0.22s ease-out;
+      }
+
+      /* Custom Cursor */
+      .custom-cursor {
+        width: 22px;
+        height: 22px;
+        border: 1.5px solid var(--mustard-gold);
+        border-radius: 50%;
+        position: fixed;
+        pointer-events: none;
+        z-index: 9999;
+        transform: translate(-50%, -50%);
+        transition: transform 0.08s ease, width 0.2s ease, height 0.2s ease;
+      }
+
+      /* Custom scrollbar */
+      ::-webkit-scrollbar {
+        width: 7px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--soft-ivory);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--forest-green);
+        border-radius: 9999px;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .hero-title span { opacity: 1; transform: none; animation: none; }
+        .reveal-up { opacity: 1; transform: none; transition: none; }
+        .floating { animation: none; }
+        .bottle-card { transition: none; transform: none !important; }
+        .custom-cursor { display: none !important; }
+      }
+    </style>
+  </head>
+  <body class="bg-soft-ivory text-forest antialiased selection:bg-forest selection:text-soft-ivory">
+    
+    <!-- Custom Desktop Cursor -->
+    <div id="cursor" class="custom-cursor hidden md:block" aria-hidden="true"></div>
+
+    <!-- HEADER / NAVIGATION -->
+    <header
+      id="site-header"
+      class="fixed inset-x-0 top-0 z-50 py-5 transition-all duration-300"
+    >
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-6 sm:px-10 lg:px-14">
+        <!-- Brand Identity Lockup -->
+        <a href="#hero" class="flex items-center gap-3.5 group" aria-label="Desi Dhani Home">
+          <div class="flex h-11 w-11 items-center justify-center rounded-sm bg-forest shadow-sm transition-transform duration-300 group-hover:scale-105">
+            <img
+              data-asset="monogram"
+              src="./dd-monogram.png"
+              alt="DD Monogram"
+              class="h-8 w-8 rounded-sm object-contain"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+            />
+            <span class="hidden font-serif text-lg font-bold text-cream tracking-wider">DD</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="serif-display text-xl font-bold tracking-tight uppercase text-forest group-hover:text-olive transition-colors">
+              Desi Dhani
+            </span>
+            <span class="text-[9px] uppercase tracking-[0.24em] font-semibold text-mustard">Authentic Heritage</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav aria-label="Primary Navigation" class="hidden items-center gap-10 md:flex">
+          <a href="#philosophy" class="nav-link text-xs font-semibold uppercase tracking-[0.18em] text-forest/80 hover:text-forest transition-colors">
+            Philosophy
+          </a>
+          <a href="#product" class="nav-link text-xs font-semibold uppercase tracking-[0.18em] text-forest/80 hover:text-forest transition-colors">
+            Our Product
+          </a>
+          <a href="#journey" class="nav-link text-xs font-semibold uppercase tracking-[0.18em] text-forest/80 hover:text-forest transition-colors">
+            Lineage
+          </a>
+          <a href="#vision" class="nav-link text-xs font-semibold uppercase tracking-[0.18em] text-forest/80 hover:text-forest transition-colors">
+            Vision
+          </a>
+          <a
+            href="#contact"
+            class="inline-flex items-center gap-2 rounded-full bg-forest px-6 py-2.5 text-xs font-semibold uppercase tracking-widest text-soft-ivory shadow-sm transition-all duration-300 hover:bg-mustard hover:text-forest hover:-translate-y-0.5"
+          >
+            Enquire Now
+            <iconify-icon icon="lucide:arrow-right" class="text-sm"></iconify-icon>
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button
+          id="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+          class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-forest/20 text-forest md:hidden transition-colors hover:bg-forest/5"
+        >
+          <iconify-icon icon="lucide:menu" class="text-2xl"></iconify-icon>
+        </button>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="hidden border-b border-forest/15 bg-cream/98 px-6 pb-6 pt-3 shadow-xl backdrop-blur-md md:hidden">
+        <nav class="flex flex-col gap-1">
+          <a href="#philosophy" class="mobile-link border-b border-forest/10 py-3.5 text-sm font-semibold uppercase tracking-wider text-forest">
+            Philosophy
+          </a>
+          <a href="#product" class="mobile-link border-b border-forest/10 py-3.5 text-sm font-semibold uppercase tracking-wider text-forest">
+            Our Product
+          </a>
+          <a href="#journey" class="mobile-link border-b border-forest/10 py-3.5 text-sm font-semibold uppercase tracking-wider text-forest">
+            Lineage
+          </a>
+          <a href="#vision" class="mobile-link border-b border-forest/10 py-3.5 text-sm font-semibold uppercase tracking-wider text-forest">
+            Vision
+          </a>
+          <a
+            href="#contact"
+            class="mobile-link mt-4 inline-flex items-center justify-center gap-2 rounded-full bg-forest px-6 py-3.5 text-xs font-bold uppercase tracking-widest text-soft-ivory shadow-md"
+          >
+            Enquire Now
+            <iconify-icon icon="lucide:arrow-right"></iconify-icon>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- SECTION 1: HERO -->
+      <section
+        id="hero"
+        class="relative overflow-hidden bg-warm-cream px-6 sm:px-10 lg:px-14 pt-28 pb-20 sm:pt-36 sm:pb-28 lg:min-h-screen lg:flex lg:items-center"
+      >
+        <!-- Background Ambient Video -->
+        <div class="pointer-events-none absolute inset-0 z-0 overflow-hidden">
+          <video
+            id="hero-bg-video"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="auto"
+            poster="./hero-video-poster.jpg"
+            class="h-full w-full object-cover opacity-30 sm:opacity-35 transition-opacity duration-1000 scale-105"
+          >
+            <source src="./hero-video.mp4" type="video/mp4" />
+          </video>
+          <!-- Warm Editorial Gradient Overlays to preserve brand aesthetic and text readability -->
+          <div
+            class="absolute inset-0 bg-gradient-to-r from-warm-cream/95 via-warm-cream/80 to-warm-cream/60 lg:from-warm-cream/92 lg:via-warm-cream/75 lg:to-warm-cream/50 mix-blend-multiply"
+          ></div>
+          <div
+            class="absolute inset-0 bg-gradient-to-b from-warm-cream/80 via-transparent to-warm-cream"
+          ></div>
+          <div class="paper-grain absolute inset-0 opacity-30"></div>
+        </div>
+
+        <!-- Decorative Ambient Leaves & Gradients -->
+        <div class="pointer-events-none absolute top-16 left-6 w-72 h-72 opacity-[0.06] text-forest z-10" aria-hidden="true">
+          <iconify-icon icon="mdi:leaf" class="text-[280px]"></iconify-icon>
+        </div>
+        <div class="pointer-events-none absolute bottom-12 right-6 w-72 h-72 opacity-[0.06] text-forest rotate-180 z-10" aria-hidden="true">
+          <iconify-icon icon="mdi:leaf" class="text-[280px]"></iconify-icon>
+        </div>
+        <div
+          aria-hidden="true"
+          class="pointer-events-none absolute -right-32 -top-32 h-[640px] w-[640px] rounded-full bg-[radial-gradient(circle,rgba(217,165,27,0.18)_0%,rgba(248,240,223,0)_72%)] z-10"
+        ></div>
+
+        <!-- Floating Mustard Seeds Particle Elements -->
+        <div class="seed-float top-[22%] left-[12%] w-3 h-3 floating" aria-hidden="true"></div>
+        <div class="seed-float top-[64%] left-[8%] w-2 h-2 floating" style="animation-delay: 1.2s;" aria-hidden="true"></div>
+        <div class="seed-float top-[32%] right-[14%] w-3.5 h-3.5 floating" style="animation-delay: 2.1s;" aria-hidden="true"></div>
+        <div class="seed-float bottom-[24%] right-[22%] w-2.5 h-2.5 floating" style="animation-delay: 0.7s;" aria-hidden="true"></div>
+
+        <div class="mx-auto max-w-4xl text-center z-10 py-16 sm:py-24 flex flex-col items-center">
+          
+          <p class="reveal-up mb-6 inline-flex items-center gap-3 rounded-full border border-forest/20 bg-soft-ivory/85 backdrop-blur-sm px-5 py-2 text-xs font-semibold uppercase tracking-[0.24em] text-olive shadow-sm">
+            <span class="h-2 w-2 rounded-full bg-mustard animate-pulse"></span>
+            Rooted in Tradition. Made for Today.
+          </p>
+
+          <h1 class="hero-title serif-display text-5xl font-bold leading-[1.08] tracking-tight text-forest sm:text-7xl lg:text-8xl xl:text-9xl mb-8">
+            <span class="stagger-1 block sm:inline">Gaon Ki</span>
+            <span class="stagger-2 block sm:inline">Shuddhta.</span>
+            <span class="hindi-text stagger-3 mt-3 block text-4xl sm:text-6xl lg:text-7xl text-mustard font-semibold">
+              हर बूंद में।
+            </span>
+          </h1>
+
+          <p class="reveal-up mx-auto max-w-2xl text-base leading-relaxed text-earth sm:text-xl font-light mb-12">
+            Bringing you authentic, traditionally sourced goodness from the heart of Indian villages. Pure yellow mustard oil crafted with time-honoured patience.
+          </p>
+
+          <div class="reveal-up flex flex-col items-center justify-center gap-4 sm:flex-row">
+            <a
+              href="#contact"
+              class="inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-forest px-9 py-4.5 text-xs font-bold uppercase tracking-widest text-soft-ivory transition-all duration-300 hover:bg-mustard hover:text-forest hover:-translate-y-0.5 shadow-lg sm:w-auto"
+            >
+              Enquire Now
+              <iconify-icon icon="lucide:arrow-right" class="text-base"></iconify-icon>
+            </a>
+            <a
+              href="#philosophy"
+              class="inline-flex w-full items-center justify-center rounded-full border border-forest/30 bg-soft-ivory/80 backdrop-blur-sm px-9 py-4.5 text-xs font-bold uppercase tracking-widest text-forest transition-all duration-300 hover:border-forest hover:bg-soft-ivory sm:w-auto"
+            >
+              Discover Our Story
+            </a>
+          </div>
+
+        </div>
+
+        <!-- Ambient Video Play/Pause Toggle -->
+        <button
+          id="video-toggle-btn"
+          type="button"
+          aria-label="Toggle background video playback"
+          class="absolute bottom-6 right-6 z-20 hidden md:inline-flex items-center gap-2 rounded-full border border-forest/20 bg-soft-ivory/85 px-3.5 py-1.5 text-[10px] font-bold uppercase tracking-widest text-forest shadow-sm backdrop-blur-sm transition-all hover:bg-soft-ivory hover:border-forest"
+        >
+          <iconify-icon id="video-toggle-icon" icon="lucide:pause" class="text-xs text-mustard"></iconify-icon>
+          <span>Ambient Video</span>
+        </button>
+      </section>
+
+      <!-- SECTION 2: OUR PHILOSOPHY ("OUR FOUNDATION") -->
+      <section id="philosophy" class="bg-soft-ivory py-24 sm:py-32 relative">
+        <div class="mx-auto max-w-7xl px-6 sm:px-10 lg:px-14">
+          <div class="grid items-center gap-14 lg:grid-cols-12 lg:gap-16">
+            
+            <!-- Left Asymmetrical Arch Container -->
+            <div class="reveal-up lg:col-span-5 flex justify-center">
+              <div
+                class="relative aspect-[4/5] w-full max-w-md bg-warm-cream p-4 shadow-luxury"
+                style="border-radius: 100px 12px 100px 12px;"
+              >
+                <div
+                  class="flex h-full w-full flex-col items-center justify-center border border-forest/15 px-8 py-12 text-center relative overflow-hidden"
+                  style="border-radius: 92px 8px 92px 8px;"
+                >
+                  <!-- Background Watermark Sprout -->
+                  <div class="pointer-events-none absolute inset-0 flex items-center justify-center opacity-10 text-forest" aria-hidden="true">
+                    <iconify-icon icon="mdi:sprout" class="text-[180px]"></iconify-icon>
+                  </div>
+
+                  <div class="relative z-10 flex flex-col items-center">
+                    <div class="flex h-20 w-20 items-center justify-center rounded-full bg-forest shadow-md">
+                      <img
+                        data-asset="monogram"
+                        src="./dd-monogram.png"
+                        alt="Desi Dhani seal"
+                        class="h-14 w-14 rounded-full object-contain"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+                      />
+                      <span class="hidden font-serif text-2xl font-bold text-cream">DD</span>
+                    </div>
+
+                    <div class="my-6 flex items-center justify-center gap-4" aria-hidden="true">
+                      <span class="h-px w-12 bg-forest/25"></span>
+                      <iconify-icon icon="mdi:leaf" class="text-mustard text-xl"></iconify-icon>
+                      <span class="h-px w-12 bg-forest/25"></span>
+                    </div>
+
+                    <p class="hindi-text text-2xl font-bold text-forest">शुद्धता की पहचान</p>
+                    <p class="mt-3 max-w-xs serif-display text-xl italic leading-relaxed text-earth">
+                      “Pure things should reach people in their purest form.”
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Narrative & Metric Highlights -->
+            <div class="lg:col-span-7">
+              <div class="reveal-up">
+                <span class="text-xs font-bold uppercase tracking-[0.3em] text-mustard">Our Foundation</span>
+                <h2 class="mt-3 serif-display text-4xl font-bold leading-tight text-forest sm:text-5xl lg:text-6xl">
+                  Not Just What You Eat.
+                  <span class="block text-olive italic">But What You Trust.</span>
+                </h2>
+                <div class="mt-6 space-y-4 text-base leading-relaxed text-earth sm:text-lg font-light">
+                  <p>
+                    We believe that the best things are often the simplest. Grown with patience, cold pressed with traditional care, and brought to you by people who honour true craftsmanship.
+                  </p>
+                  <p>
+                    Desi Dhani bridges the gap between rural oil-press artisans and modern households, ensuring that every drop preserves its natural character without shortcuts or compromises.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Quick Metric Callouts -->
+              <div class="reveal-up mt-10 grid grid-cols-2 gap-6 border-y border-forest/15 py-8">
+                <div class="border-r border-forest/15 pr-4">
+                  <span class="serif-display text-3xl sm:text-4xl font-bold text-forest block">Pure</span>
+                  <span class="text-xs uppercase tracking-widest text-olive font-semibold mt-1 block">Directly from Source</span>
+                  <p class="text-xs text-earth mt-1">Single-origin heritage mustard seeds</p>
+                </div>
+                <div class="pl-2">
+                  <span class="serif-display text-3xl sm:text-4xl font-bold text-forest block">Simple</span>
+                  <span class="text-xs uppercase tracking-widest text-olive font-semibold mt-1 block">Zero Additives</span>
+                  <p class="text-xs text-earth mt-1">No preservatives, blends, or refining</p>
+                </div>
+              </div>
+
+              <!-- 4 Core Pillars -->
+              <div class="mt-10 grid gap-6 sm:grid-cols-2">
+                <div class="reveal-up">
+                  <div class="flex items-baseline gap-2.5">
+                    <span class="serif-display text-lg italic text-mustard font-bold">01</span>
+                    <h3 class="serif-display text-xl font-bold text-forest">Village Roots</h3>
+                  </div>
+                  <p class="mt-1 text-sm text-earth leading-relaxed">
+                    Sourced directly from trusted farming communities where soil integrity is nurtured.
+                  </p>
+                </div>
+                <div class="reveal-up">
+                  <div class="flex items-baseline gap-2.5">
+                    <span class="serif-display text-lg italic text-mustard font-bold">02</span>
+                    <h3 class="serif-display text-xl font-bold text-forest">Traditional Extraction</h3>
+                  </div>
+                  <p class="mt-1 text-sm text-earth leading-relaxed">
+                    Cold pressed below 40°C to lock in pungent natural aroma and essential nutrients.
+                  </p>
+                </div>
+                <div class="reveal-up">
+                  <div class="flex items-baseline gap-2.5">
+                    <span class="serif-display text-lg italic text-mustard font-bold">03</span>
+                    <h3 class="serif-display text-xl font-bold text-forest">Honest Integrity</h3>
+                  </div>
+                  <p class="mt-1 text-sm text-earth leading-relaxed">
+                    Guided by one clear conviction: unadulterated purity in every batch we bottle.
+                  </p>
+                </div>
+                <div class="reveal-up">
+                  <div class="flex items-baseline gap-2.5">
+                    <span class="serif-display text-lg italic text-mustard font-bold">04</span>
+                    <h3 class="serif-display text-xl font-bold text-forest">Direct Connection</h3>
+                  </div>
+                  <p class="mt-1 text-sm text-earth leading-relaxed">
+                    Eliminating middlemen to empower local producers and reward authentic labor.
+                  </p>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+
+      </section>
+
+      <!-- SECTION 3: PRODUCT SHOWCASE (DEEP FOREST GREEN IMMERSIVE) -->
+      <section id="product" class="relative overflow-hidden bg-forest py-28 sm:py-36 text-soft-ivory">
+        
+        <!-- Giant Ghost Typography Background Watermark -->
+        <div
+          class="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[22vw] serif-display font-black text-soft-ivory/5 select-none whitespace-nowrap z-0"
+          aria-hidden="true"
+        >
+          DESI DHANI
+        </div>
+
+        <div class="relative z-10 mx-auto max-w-7xl px-6 sm:px-10 lg:px-14">
+          
+          <!-- Section Heading -->
+          <div class="reveal-up mx-auto max-w-3xl text-center mb-20">
+            <span class="text-xs font-bold uppercase tracking-[0.4em] text-mustard">Phase 1 — Flagship Release</span>
+            <h2 class="mt-4 serif-display text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl text-soft-ivory">
+              Cold Pressed Perfection.
+              <span class="block text-cream/70 italic text-3xl sm:text-4xl mt-1">Our First Expression of Purity.</span>
+            </h2>
+          </div>
+
+          <!-- 3-Column Luxury Architecture -->
+          <div class="grid items-center gap-14 lg:grid-cols-12 lg:gap-8">
+            
+            <!-- Left Feature Column -->
+            <div class="order-2 lg:order-1 lg:col-span-4 space-y-14 reveal-up">
+              <div class="group">
+                <span class="text-mustard text-xs uppercase tracking-[0.3em] font-bold block mb-2">01. Extraction</span>
+                <h3 class="serif-display text-3xl sm:text-4xl font-bold text-soft-ivory mb-3">Slow Pressing</h3>
+                <p class="text-sm sm:text-base text-cream/75 leading-relaxed font-light">
+                  Our extraction method honors generational traditions, maintaining low temperatures to protect natural character, crisp pungency, and vital antioxidant omega profiles.
+                </p>
+              </div>
+
+              <div class="group">
+                <span class="text-mustard text-xs uppercase tracking-[0.3em] font-bold block mb-2">02. Integrity</span>
+                <h3 class="serif-display text-3xl sm:text-4xl font-bold text-soft-ivory mb-3">Single-Origin</h3>
+                <p class="text-sm sm:text-base text-cream/75 leading-relaxed font-light">
+                  100% pure yellow mustard. Zero chemical solvents, zero blending with palm or argemone, and no artificial colorants. Just unfiltered raw goodness.
+                </p>
+              </div>
+            </div>
+
+            <!-- Center Pedestal Showcase Column -->
+            <div class="order-1 lg:order-2 lg:col-span-4 flex justify-center">
+              <div class="relative w-full max-w-sm">
+                
+                <!-- Radial Glow Halo -->
+                <div class="glow-halo" aria-hidden="true"></div>
+
+                <!-- Arched Pedestal Card -->
+                <div
+                  class="relative z-10 mx-auto w-full rounded-t-full rounded-b-[3rem] bg-cream/95 p-6 shadow-luxury text-forest transition-transform duration-700 hover:scale-[1.02]"
+                >
+                  <div class="rounded-t-full rounded-b-[2.5rem] border border-forest/15 px-6 pt-16 pb-10 flex flex-col items-center text-center relative overflow-hidden">
+                    
+                    <div class="flex h-14 w-14 items-center justify-center rounded-sm bg-forest mb-6 shadow-md">
+                      <span class="font-serif text-xl font-bold text-cream">DD</span>
+                    </div>
+
+                    <h4 class="serif-display text-3xl font-black uppercase tracking-tight text-forest">
+                      Desi Dhani
+                    </h4>
+                    <div class="w-20 h-px bg-mustard my-3"></div>
+                    <p class="text-xs uppercase tracking-[0.24em] font-bold text-forest">Yellow Mustard Oil</p>
+                    <p class="text-[10px] uppercase tracking-widest text-earth mt-1">Cold Pressed • 100% Pure</p>
+
+                    <!-- Bottle Mockup Inside Showcase -->
+                    <div class="my-6">
+                      <img
+                        data-asset="bottle"
+                        src="./bottle-mockup.png"
+                        alt="Desi Dhani bottle on pedestal"
+                        class="max-h-[320px] w-auto object-contain drop-shadow-[0_20px_25px_rgba(37,70,40,0.3)]"
+                        onerror="this.src='./WhatsApp Image 2026-11-12 at 10.17.52 PM.jpeg';"
+                      />
+                    </div>
+
+                    <!-- Volume Badge -->
+                    <div class="mt-auto border-t border-forest/15 pt-4 w-full">
+                      <span class="text-[10px] uppercase tracking-widest text-earth font-bold block">Net Volume</span>
+                      <span class="serif-display text-2xl font-bold text-forest">500 ML</span>
+                    </div>
+
+                  </div>
+                </div>
+
+                <!-- Decorative Leaf Badge -->
+                <div class="pointer-events-none absolute -bottom-6 -left-6 text-mustard opacity-30 floating" aria-hidden="true">
+                  <iconify-icon icon="ph:leaf-bold" class="text-7xl"></iconify-icon>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Right Feature Column -->
+            <div class="order-3 lg:col-span-4 space-y-14 reveal-up lg:text-right">
+              <div class="group">
+                <span class="text-mustard text-xs uppercase tracking-[0.3em] font-bold block mb-2">03. Sourcing</span>
+                <h3 class="serif-display text-3xl sm:text-4xl font-bold text-soft-ivory mb-3">Heritage Seeds</h3>
+                <p class="text-sm sm:text-base text-cream/75 leading-relaxed font-light">
+                  Selected yellow mustard crops cultivated in traditional agricultural pockets of northern India, where dry weather and balanced soils yield robust seed oil content.
+                </p>
+              </div>
+
+              <div class="group">
+                <span class="text-mustard text-xs uppercase tracking-[0.3em] font-bold block mb-2">04. Community</span>
+                <h3 class="serif-display text-3xl sm:text-4xl font-bold text-soft-ivory mb-3">Producer First</h3>
+                <p class="text-sm sm:text-base text-cream/75 leading-relaxed font-light">
+                  By building direct procurement lines, we help preserve small rural processing clusters and reward farming families who keep heritage methods alive.
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Bottom Showcase Call-To-Action -->
+          <div class="reveal-up mt-20 text-center">
+            <a
+              href="#contact"
+              class="inline-flex items-center gap-3 rounded-full bg-mustard px-10 py-4 text-xs font-bold uppercase tracking-widest text-forest shadow-xl transition-all duration-300 hover:bg-cream hover:-translate-y-0.5"
+            >
+              Enquire for Yellow Mustard Oil (500 ML)
+              <iconify-icon icon="lucide:arrow-right" class="text-base"></iconify-icon>
+            </a>
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- SECTION 4: LINEAGE / JOURNEY ("TRANSPARENT LINEAGE") -->
+      <section id="journey" class="bg-soft-ivory py-28 sm:py-36 relative overflow-hidden">
+        <div class="mx-auto max-w-7xl px-6 sm:px-10 lg:px-14">
+          
+          <div class="reveal-up flex flex-col lg:flex-row items-end justify-between mb-20 gap-8">
+            <div class="max-w-2xl">
+              <span class="text-mustard font-bold uppercase tracking-[0.3em] text-xs mb-3 block">Transparent Lineage</span>
+              <h2 class="serif-display text-4xl sm:text-6xl lg:text-7xl font-bold text-forest leading-tight">
+                From Our Roots<br />to Your Home.
+              </h2>
+            </div>
+            <p class="text-base sm:text-lg text-earth font-light lg:w-1/3 leading-relaxed">
+              Every bottle traces an honest, accountable path — keeping the sacred bond between source producer and dining table unbroken.
+            </p>
+          </div>
+
+          <!-- 4 Staggered Alternating Journey Cards -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 relative z-10 items-stretch">
+            
+            <!-- Stage 01: Village -->
+            <article class="journey-card bg-warm-cream p-9 rounded-[2.5rem] reveal-up flex flex-col group border border-forest/10 shadow-sm">
+              <div class="w-16 h-16 bg-forest text-mustard rounded-full flex items-center justify-center mb-8 shadow-md group-hover:scale-110 transition-transform duration-300">
+                <iconify-icon icon="ph:farm-bold" class="text-3xl"></iconify-icon>
+              </div>
+              <span class="text-mustard font-bold text-5xl opacity-25 mb-3 serif-display">01</span>
+              <h3 class="serif-display text-2xl sm:text-3xl font-bold text-forest mb-4">The Village</h3>
+              <p class="text-sm text-earth leading-relaxed font-light mt-auto">
+                Selected heritage seeds cultivated in rural family soils where natural farming rhythms are respected without chemical acceleration.
+              </p>
+            </article>
+
+            <!-- Stage 02: Crafted Purity (Offset) -->
+            <article class="journey-card bg-forest p-9 rounded-[2.5rem] text-soft-ivory reveal-up flex flex-col group shadow-lg lg:mt-12" style="transition-delay: 0.15s;">
+              <div class="w-16 h-16 bg-mustard text-forest rounded-full flex items-center justify-center mb-8 shadow-md group-hover:scale-110 transition-transform duration-300">
+                <iconify-icon icon="ph:gears-bold" class="text-3xl"></iconify-icon>
+              </div>
+              <span class="text-soft-ivory font-bold text-5xl opacity-20 mb-3 serif-display">02</span>
+              <h3 class="serif-display text-2xl sm:text-3xl font-bold text-soft-ivory mb-4">Crafted Purity</h3>
+              <p class="text-sm text-cream/80 leading-relaxed font-light mt-auto">
+                Time-honoured cold-pressing extraction operating at low RPMs to retain authentic pungency and natural nutrient richness.
+              </p>
+            </article>
+
+            <!-- Stage 03: Desi Dhani -->
+            <article class="journey-card bg-warm-cream p-9 rounded-[2.5rem] reveal-up flex flex-col group border border-forest/10 shadow-sm" style="transition-delay: 0.3s;">
+              <div class="w-16 h-16 bg-forest text-mustard rounded-full flex items-center justify-center mb-8 shadow-md group-hover:scale-110 transition-transform duration-300">
+                <iconify-icon icon="ph:seal-check-bold" class="text-3xl"></iconify-icon>
+              </div>
+              <span class="text-mustard font-bold text-5xl opacity-25 mb-3 serif-display">03</span>
+              <h3 class="serif-display text-2xl sm:text-3xl font-bold text-forest mb-4">Desi Dhani</h3>
+              <p class="text-sm text-earth leading-relaxed font-light mt-auto">
+                Every batch is thoroughly inspected, gravity-settled, and hand-bottled in premium food-grade glass to preserve freshness.
+              </p>
+            </article>
+
+            <!-- Stage 04: Your Table (Offset) -->
+            <article class="journey-card bg-forest p-9 rounded-[2.5rem] text-soft-ivory reveal-up flex flex-col group shadow-lg lg:mt-12" style="transition-delay: 0.45s;">
+              <div class="w-16 h-16 bg-mustard text-forest rounded-full flex items-center justify-center mb-8 shadow-md group-hover:scale-110 transition-transform duration-300">
+                <iconify-icon icon="ph:house-line-bold" class="text-3xl"></iconify-icon>
+              </div>
+              <span class="text-soft-ivory font-bold text-5xl opacity-20 mb-3 serif-display">04</span>
+              <h3 class="serif-display text-2xl sm:text-3xl font-bold text-soft-ivory mb-4">Your Table</h3>
+              <p class="text-sm text-cream/80 leading-relaxed font-light mt-auto">
+                Delivered straight to your kitchen — giving you the confidence of authentic purity in every meal you prepare.
+              </p>
+            </article>
+
+          </div>
+        </div>
+
+      </section>
+
+      <!-- SECTION 5: VISION SECTION -->
+      <section id="vision" class="paper-grain bg-warm-cream py-28 sm:py-36 relative overflow-hidden">
+        <div class="mx-auto max-w-7xl px-6 sm:px-10 lg:px-14">
+          <div class="grid items-center gap-16 lg:grid-cols-12">
+            
+            <!-- Left Narrative & Comparison Grid -->
+            <div class="lg:col-span-7 reveal-up">
+              <span class="text-xs font-bold uppercase tracking-[0.3em] text-mustard">The Road Ahead</span>
+              <h2 class="serif-display text-4xl sm:text-6xl lg:text-7xl font-bold text-forest leading-tight mt-3 mb-10">
+                Authentic<br />Goodness.
+              </h2>
+              
+              <div class="grid gap-8 sm:grid-cols-2">
+                <div class="space-y-3">
+                  <h3 class="serif-display text-2xl font-bold text-mustard">Current Commitment</h3>
+                  <p class="text-sm sm:text-base text-earth leading-relaxed font-light">
+                    Today, we curate only the products we trust implicitly. Each release is a handcrafted promise of uncompromised purity and regional authenticity.
+                  </p>
+                </div>
+                <div class="space-y-3 sm:border-l sm:border-forest/15 sm:pl-8">
+                  <h3 class="serif-display text-2xl font-bold text-mustard">Future Vision</h3>
+                  <p class="text-sm sm:text-base text-earth leading-relaxed font-light">
+                    We are architecting a transparent collective connecting small regional producers, artisanal cold-press mills, and conscientious households nationwide.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Luxury Statement Quote Card -->
+            <div class="lg:col-span-5 reveal-up relative">
+              <div class="bg-forest p-10 sm:p-14 rounded-[3rem] text-soft-ivory shadow-luxury relative z-10 overflow-hidden">
+                <iconify-icon icon="ph:quotes-bold" class="text-7xl text-mustard absolute -top-4 right-8 opacity-40"></iconify-icon>
+                <p class="serif-display text-2xl sm:text-3xl italic leading-relaxed text-cream mb-8 relative z-10">
+                  “Our mission is to build a community where quality and authenticity are the only standards that matter.”
+                </p>
+                <div class="flex items-center gap-4">
+                  <span class="w-12 h-0.5 bg-mustard"></span>
+                  <p class="text-xs uppercase tracking-[0.3em] font-bold text-mustard">Vision 2030</p>
+                </div>
+              </div>
+              <div class="pointer-events-none absolute -bottom-8 -right-8 w-44 h-44 bg-mustard/20 rounded-full blur-3xl" aria-hidden="true"></div>
+            </div>
+
+          </div>
+        </div>
+
+      </section>
+
+      <!-- SECTION 6: ENQUIRY & CONTACT CHANNELS -->
+      <section id="contact" class="bg-soft-ivory py-28 sm:py-36 relative">
+        <div class="mx-auto max-w-4xl px-6 sm:px-10">
+          
+          <div class="reveal-up text-center mb-16">
+            <span class="text-xs font-bold uppercase tracking-[0.3em] text-mustard">Enquire Now</span>
+            <h2 class="serif-display text-4xl sm:text-6xl font-bold text-forest mt-2 mb-4">
+              Let&apos;s Bring Something Pure to Your Home.
+            </h2>
+            <p class="text-base sm:text-lg text-earth font-light max-w-xl mx-auto">
+              Interested in our cold pressed yellow mustard oil or custom orders? Send us an enquiry and our team will get back to you promptly.
+            </p>
+          </div>
+
+          <!-- Luxury Elevated Enquiry Form -->
+          <div class="reveal-up rounded-[2.5rem] bg-white p-8 sm:p-14 shadow-luxury border border-forest/10">
+            <form id="enquiry-form" novalidate class="grid grid-cols-1 md:grid-cols-2 gap-8">
+              
+              <!-- Full Name -->
+              <div class="flex flex-col">
+                <label for="fullName" class="text-[11px] uppercase tracking-widest font-bold text-forest/70 mb-2">Full Name *</label>
+                <input
+                  id="fullName"
+                  name="fullName"
+                  type="text"
+                  required
+                  placeholder="e.g. Anand Verma"
+                  class="border-b border-forest/20 py-2.5 text-base text-forest focus:border-forest focus:outline-none transition-colors bg-transparent placeholder:text-earth/40"
+                />
+                <p id="err-fullName" class="mt-1 hidden text-xs text-red-600"></p>
+              </div>
+
+              <!-- Phone Number -->
+              <div class="flex flex-col">
+                <label for="phone" class="text-[11px] uppercase tracking-widest font-bold text-forest/70 mb-2">Phone Number *</label>
+                <input
+                  id="phone"
+                  name="phone"
+                  type="tel"
+                  required
+                  placeholder="+91 98XXXXXXXX"
+                  class="border-b border-forest/20 py-2.5 text-base text-forest focus:border-forest focus:outline-none transition-colors bg-transparent placeholder:text-earth/40"
+                />
+                <p id="err-phone" class="mt-1 hidden text-xs text-red-600"></p>
+              </div>
+
+              <!-- Email Address -->
+              <div class="flex flex-col">
+                <label for="email" class="text-[11px] uppercase tracking-widest font-bold text-forest/70 mb-2">
+                  Email Address <span class="text-earth/50 font-normal">(Optional)</span>
+                </label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  placeholder="you@example.com"
+                  class="border-b border-forest/20 py-2.5 text-base text-forest focus:border-forest focus:outline-none transition-colors bg-transparent placeholder:text-earth/40"
+                />
+                <p id="err-email" class="mt-1 hidden text-xs text-red-600"></p>
+              </div>
+
+              <!-- City -->
+              <div class="flex flex-col">
+                <label for="city" class="text-[11px] uppercase tracking-widest font-bold text-forest/70 mb-2">City *</label>
+                <input
+                  id="city"
+                  name="city"
+                  type="text"
+                  required
+                  placeholder="e.g. Jaipur, Delhi, Mumbai"
+                  class="border-b border-forest/20 py-2.5 text-base text-forest focus:border-forest focus:outline-none transition-colors bg-transparent placeholder:text-earth/40"
+                />
+                <p id="err-city" class="mt-1 hidden text-xs text-red-600"></p>
+              </div>
+
+              <!-- Product Selection -->
+              <div class="flex flex-col">
+                <label for="product" class="text-[11px] uppercase tracking-widest font-bold text-forest/70 mb-2">Product of Interest *</label>
+                <select
+                  id="product"
+                  name="product"
+                  required
+                  class="border-b border-forest/20 py-2.5 text-base text-forest focus:border-forest focus:outline-none transition-colors bg-transparent cursor-pointer"
+                >
+                  <option value="Yellow Mustard Oil (500 ML)">Yellow Mustard Oil (500 ML Bottle)</option>
+                  <option value="Case of 6 Bottles (500 ML each)">Case of 6 Bottles (500 ML each)</option>
+                  <option value="Bulk / Retail Partner Inquiry">Bulk / Retail Partner Inquiry</option>
+                </select>
+              </div>
+
+              <!-- Quantity Required -->
+              <div class="flex flex-col">
+                <label for="quantity" class="text-[11px] uppercase tracking-widest font-bold text-forest/70 mb-2">Quantity Required *</label>
+                <input
+                  id="quantity"
+                  name="quantity"
+                  type="text"
+                  required
+                  placeholder="e.g. 2 bottles, 1 carton"
+                  class="border-b border-forest/20 py-2.5 text-base text-forest focus:border-forest focus:outline-none transition-colors bg-transparent placeholder:text-earth/40"
+                />
+                <p id="err-quantity" class="mt-1 hidden text-xs text-red-600"></p>
+              </div>
+
+              <!-- Message -->
+              <div class="md:col-span-2 flex flex-col">
+                <label for="message" class="text-[11px] uppercase tracking-widest font-bold text-forest/70 mb-2">
+                  Message <span class="text-earth/50 font-normal">(Optional)</span>
+                </label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="3"
+                  placeholder="Share any special questions or delivery instructions..."
+                  class="border-b border-forest/20 py-2.5 text-base text-forest focus:border-forest focus:outline-none transition-colors bg-transparent resize-none placeholder:text-earth/40"
+                ></textarea>
+              </div>
+
+              <!-- Feedback / Status Container -->
+              <div id="form-feedback" class="md:col-span-2 hidden rounded-2xl p-4 text-sm"></div>
+
+              <!-- Submit Button -->
+              <div class="md:col-span-2 pt-4">
+                <button
+                  id="submit-btn"
+                  type="submit"
+                  class="inline-flex w-full items-center justify-center gap-3 rounded-full bg-forest py-4.5 px-10 text-xs font-bold uppercase tracking-widest text-soft-ivory shadow-lg transition-all duration-300 hover:bg-mustard hover:text-forest hover:-translate-y-0.5 sm:w-auto"
+                >
+                  <span>Submit Enquiry</span>
+                  <iconify-icon icon="lucide:send" class="text-base"></iconify-icon>
+                </button>
+              </div>
+
+            </form>
+          </div>
+
+          <!-- Direct Communication Channels -->
+          <div class="reveal-up mt-14 flex flex-col sm:flex-row items-center justify-center gap-8">
+            <a
+              href="https://wa.me/919876543210"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex items-center gap-4 rounded-full border border-forest/15 bg-warm-cream/60 px-6 py-3.5 shadow-sm transition-all hover:bg-warm-cream hover:-translate-y-0.5"
+            >
+              <div class="flex h-10 w-10 items-center justify-center rounded-full bg-green-600/10 text-green-700">
+                <iconify-icon icon="mdi:whatsapp" class="text-2xl"></iconify-icon>
+              </div>
+              <div class="text-left">
+                <p class="text-[10px] uppercase font-bold tracking-widest text-earth">Direct WhatsApp</p>
+                <p class="text-sm font-semibold text-forest">+91 98765 43210</p>
+              </div>
+            </a>
+
+            <a
+              href="mailto:hello@desidhani.com"
+              class="flex items-center gap-4 rounded-full border border-forest/15 bg-warm-cream/60 px-6 py-3.5 shadow-sm transition-all hover:bg-warm-cream hover:-translate-y-0.5"
+            >
+              <div class="flex h-10 w-10 items-center justify-center rounded-full bg-forest/10 text-forest">
+                <iconify-icon icon="mdi:email-outline" class="text-2xl"></iconify-icon>
+              </div>
+              <div class="text-left">
+                <p class="text-[10px] uppercase font-bold tracking-widest text-earth">Email Support</p>
+                <p class="text-sm font-semibold text-forest">hello@desidhani.com</p>
+              </div>
+            </a>
+          </div>
+
+        </div>
+
+      </section>
+    </main>
+
+    <!-- SECTION 7: LUXURY 4-COLUMN FOOTER -->
+    <footer class="bg-forest text-soft-ivory pt-24 pb-12 px-6 sm:px-10 lg:px-14 relative overflow-hidden">
+      
+      <!-- Ghost Leaf Watermark in Footer -->
+      <div class="pointer-events-none absolute bottom-0 right-0 w-80 h-80 opacity-5" aria-hidden="true">
+        <iconify-icon icon="mdi:leaf" class="text-[340px]"></iconify-icon>
+      </div>
+
+      <div class="mx-auto max-w-7xl relative z-10">
+        <div class="grid gap-12 md:grid-cols-12 mb-16">
+          
+          <!-- Column 1 & 2: Brand Lockup & Mission -->
+          <div class="md:col-span-6 space-y-6">
+            <div class="flex items-center gap-3.5">
+              <div class="flex h-12 w-12 items-center justify-center rounded-sm bg-cream text-forest shadow-md">
+                <span class="font-serif text-2xl font-bold">DD</span>
+              </div>
+              <span class="serif-display text-2xl font-bold tracking-tight uppercase text-soft-ivory">
+                Desi Dhani
+              </span>
+            </div>
+
+            <p class="max-w-md serif-display text-xl italic text-cream/90 leading-relaxed">
+              “Pure things should reach people in their purest form. Rooted in Tradition. Committed to Authenticity.”
+            </p>
+
+            <!-- Social Links -->
+            <div class="flex items-center gap-5 pt-2">
+              <a href="#" aria-label="Desi Dhani on Instagram" class="text-2xl text-cream/60 hover:text-mustard transition-colors">
+                <iconify-icon icon="mdi:instagram"></iconify-icon>
+              </a>
+              <a href="#" aria-label="Desi Dhani on Facebook" class="text-2xl text-cream/60 hover:text-mustard transition-colors">
+                <iconify-icon icon="mdi:facebook"></iconify-icon>
+              </a>
+              <a href="#" aria-label="Desi Dhani on Twitter" class="text-2xl text-cream/60 hover:text-mustard transition-colors">
+                <iconify-icon icon="mdi:twitter"></iconify-icon>
+              </a>
+            </div>
+          </div>
+
+          <!-- Column 3: Explore Navigation -->
+          <div class="md:col-span-3">
+            <h5 class="text-xs font-bold uppercase tracking-[0.22em] text-mustard mb-6">Explore</h5>
+            <ul class="space-y-3.5 text-sm text-cream/80">
+              <li><a href="#philosophy" class="hover:text-mustard transition-colors">Our Philosophy</a></li>
+              <li><a href="#product" class="hover:text-mustard transition-colors">Yellow Mustard Oil</a></li>
+              <li><a href="#journey" class="hover:text-mustard transition-colors">Lineage & Roots</a></li>
+              <li><a href="#vision" class="hover:text-mustard transition-colors">Vision 2030</a></li>
+              <li><a href="#contact" class="hover:text-mustard transition-colors">Enquire Now</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 4: Legal / Trust -->
+          <div class="md:col-span-3">
+            <h5 class="text-xs font-bold uppercase tracking-[0.22em] text-mustard mb-6">Legal & Standards</h5>
+            <ul class="space-y-3.5 text-sm text-cream/80">
+              <li><a href="#" class="hover:text-mustard transition-colors">100% Purity Guarantee</a></li>
+              <li><a href="#" class="hover:text-mustard transition-colors">Cold Pressed Quality Standard</a></li>
+              <li><a href="#" class="hover:text-mustard transition-colors">Privacy Policy</a></li>
+              <li><a href="#" class="hover:text-mustard transition-colors">Terms of Service</a></li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- Subfooter Bar -->
+        <div class="border-t border-soft-ivory/15 pt-8 text-xs text-cream/60 sm:flex sm:items-center sm:justify-between">
+          <p>&copy; <span id="year"></span> Desi Dhani. All rights reserved.</p>
+          <p class="mt-2 sm:mt-0 tracking-wider">Rooted in Tradition. Committed to Authenticity.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Preview-Only Image Loader Bar (Helper for testing local image uploads) -->
+    <div
+      id="asset-loader-bar"
+      class="fixed bottom-4 left-1/2 z-50 hidden w-[94%] max-w-3xl -translate-x-1/2 rounded-2xl border border-mustard/60 bg-forest px-4 py-3 text-soft-ivory shadow-2xl"
+    >
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <p class="text-xs sm:text-sm">
+          <strong class="text-mustard">Asset Loader:</strong> Select local images to preview live:
+        </p>
+        <div class="flex flex-wrap items-center gap-2">
+          <label class="cursor-pointer rounded-full bg-soft-ivory/15 px-3 py-1.5 text-xs font-medium hover:bg-soft-ivory/25">
+            Monogram
+            <input type="file" accept="image/*" class="hidden" onchange="loadPreviewAsset('monogram', this)" />
+          </label>
+          <label class="cursor-pointer rounded-full bg-mustard px-3 py-1.5 text-xs font-semibold text-forest hover:opacity-90">
+            Bottle Mockup
+            <input type="file" accept="image/*" class="hidden" onchange="loadPreviewAsset('bottle', this)" />
+          </label>
+          <button
+            type="button"
+            onclick="document.getElementById('asset-loader-bar').classList.add('hidden')"
+            class="ml-1 rounded-full px-2 py-1 text-xs text-cream/70 hover:text-soft-ivory"
+            aria-label="Hide loader"
+          >
+            ✕
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CLIENT LOGIC & INTERACTION SCRIPTS -->
+    <script>
+      // Dynamic Year
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Missing Image Fallback Trigger
+      const loadedAssets = new Set();
+      document.querySelectorAll('img[data-asset]').forEach((img) => {
+        img.addEventListener('error', () => {
+          document.getElementById('asset-loader-bar').classList.remove('hidden');
+        });
+      });
+
+      window.loadPreviewAsset = function (assetKey, input) {
+        const file = input.files && input.files[0];
+        if (!file) return;
+        const objectUrl = URL.createObjectURL(file);
+        document.querySelectorAll(`img[data-asset="${assetKey}"]`).forEach((img) => {
+          img.src = objectUrl;
+        });
+        loadedAssets.add(assetKey);
+        if (loadedAssets.has('monogram') && loadedAssets.has('bottle')) {
+          document.getElementById('asset-loader-bar').classList.add('hidden');
+        }
+      };
+
+      // Custom Mouse Cursor Tracking (Desktop Only)
+      const cursor = document.getElementById('cursor');
+      if (cursor && window.matchMedia('(min-width: 768px)').matches) {
+        window.addEventListener('mousemove', (e) => {
+          cursor.style.left = e.clientX + 'px';
+          cursor.style.top = e.clientY + 'px';
+        });
+      }
+
+      // Sticky Header Background on Scroll
+      const header = document.getElementById('site-header');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 40) {
+          header.classList.add('bg-soft-ivory/95', 'backdrop-blur-md', 'shadow-sm', 'py-3.5', 'border-b', 'border-forest/10');
+          header.classList.remove('py-5');
+        } else {
+          header.classList.remove('bg-soft-ivory/95', 'backdrop-blur-md', 'shadow-sm', 'py-3.5', 'border-b', 'border-forest/10');
+          header.classList.add('py-5');
+        }
+      }, { passive: true });
+
+      // Mobile Menu Drawer
+      const menuBtn = document.getElementById('menu-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      menuBtn.addEventListener('click', () => {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        menuBtn.setAttribute('aria-expanded', String(!isOpen));
+      });
+      document.querySelectorAll('.mobile-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // Scroll Reveal Trigger
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll('.reveal-up').forEach((el) => io.observe(el));
+
+      // 3D Interactive Bottle Tilt
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!prefersReducedMotion) {
+        document.querySelectorAll('.bottle-stage').forEach((stage) => {
+          const card = stage.querySelector('.bottle-card');
+          if (!card) return;
+          stage.addEventListener('mousemove', (e) => {
+            const rect = stage.getBoundingClientRect();
+            const x = (e.clientX - rect.left) / rect.width - 0.5;
+            const y = (e.clientY - rect.top) / rect.height - 0.5;
+            card.style.transform = `rotateX(${-y * 14}deg) rotateY(${x * 18}deg)`;
+          });
+          stage.addEventListener('mouseleave', () => {
+            card.style.transform = 'rotateX(0deg) rotateY(0deg)';
+          });
+        });
+      }
+
+      // Hero Ambient Background Video Controls
+      const heroVideo = document.getElementById('hero-bg-video');
+      const videoToggleBtn = document.getElementById('video-toggle-btn');
+      const videoToggleIcon = document.getElementById('video-toggle-icon');
+
+      if (prefersReducedMotion && heroVideo) {
+        heroVideo.pause();
+        if (videoToggleIcon) videoToggleIcon.setAttribute('icon', 'lucide:play');
+      }
+
+      if (videoToggleBtn && heroVideo) {
+        videoToggleBtn.addEventListener('click', () => {
+          if (heroVideo.paused) {
+            heroVideo.play();
+            videoToggleIcon.setAttribute('icon', 'lucide:pause');
+          } else {
+            heroVideo.pause();
+            videoToggleIcon.setAttribute('icon', 'lucide:play');
+          }
+        });
+      }
+
+      // Robust Enquiry Form Validation & Submission
+      const ENQUIRY_ENDPOINT = ''; // Add backend URL or Formspree endpoint when ready
+      const form = document.getElementById('enquiry-form');
+      const feedback = document.getElementById('form-feedback');
+      const submitBtn = document.getElementById('submit-btn');
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        
+        ['fullName', 'phone', 'email', 'city', 'quantity'].forEach((id) => {
+          const el = document.getElementById('err-' + id);
+          if (el) el.classList.add('hidden');
+        });
+        feedback.classList.add('hidden');
+
+        const fullName = form.fullName.value.trim();
+        const phone = form.phone.value.replace(/\D/g, '');
+        const email = form.email.value.trim();
+        const city = form.city.value.trim();
+        const product = form.product.value;
+        const quantity = form.quantity.value.trim();
+        const message = form.message.value.trim();
+        let hasError = false;
+
+        const showErr = (id, msg) => {
+          const el = document.getElementById('err-' + id);
+          if (el) {
+            el.textContent = msg;
+            el.classList.remove('hidden');
+          }
+          hasError = true;
+        };
+
+        if (fullName.length < 2) showErr('fullName', 'Please enter your full name.');
+        if (phone.length < 10 || phone.length > 15) showErr('phone', 'Please enter a valid 10-digit phone number.');
+        if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) showErr('email', 'Please enter a valid email address.');
+        if (!city) showErr('city', 'Please enter your city.');
+        if (!quantity) showErr('quantity', 'Please enter the required quantity.');
+
+        if (hasError) return;
+
+        // Visual loading state
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<iconify-icon icon="line-md:loading-loop" class="text-xl"></iconify-icon> <span>Submitting...</span>';
+
+        if (!ENQUIRY_ENDPOINT) {
+          // Graceful local test response
+          setTimeout(() => {
+            feedback.className = 'md:col-span-2 rounded-2xl border border-forest/25 bg-warm-cream p-5 text-sm text-forest';
+            feedback.innerHTML = '<strong>Enquiry received successfully!</strong> Our team will reach out to you shortly at ' + (form.phone.value) + '. (Connect <code>ENQUIRY_ENDPOINT</code> in <code>preview.html</code> to pipe to live CRM / Formspree).';
+            feedback.classList.remove('hidden');
+            form.reset();
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = '<span>Submit Enquiry</span> <iconify-icon icon="lucide:send" class="text-base"></iconify-icon>';
+          }, 800);
+          return;
+        }
+
+        try {
+          const res = await fetch(ENQUIRY_ENDPOINT, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({ fullName, phone, email, city, product, quantity, message }),
+          });
+          if (!res.ok) throw new Error();
+          feedback.className = 'md:col-span-2 rounded-2xl border border-forest/25 bg-warm-cream p-5 text-sm text-forest';
+          feedback.innerHTML = '<strong>Thank you!</strong> Your enquiry for <em>' + product + '</em> has been received.';
+          feedback.classList.remove('hidden');
+          form.reset();
+        } catch {
+          feedback.className = 'md:col-span-2 rounded-2xl border border-red-300 bg-red-50 p-5 text-sm text-red-900';
+          feedback.textContent = 'Unable to send enquiry right now. Please message us directly on WhatsApp.';
+          feedback.classList.remove('hidden');
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = '<span>Submit Enquiry</span> <iconify-icon icon="lucide:send" class="text-base"></iconify-icon>';
+        }
+      });
+    </script>
+  </body>
+</html>

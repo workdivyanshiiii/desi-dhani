@@ -1,0 +1,1405 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desi Dhani | Authentic Indian Purity</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;family=Noto+Serif+Devanagari:wght@400;700&amp;display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --forest-green: #254628;
+            --deep-olive: #344A2D;
+            --warm-cream: #F8F0DF;
+            --soft-ivory: #FFFDF7;
+            --mustard-gold: #D9A51B;
+            --earth-brown: #786047;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--soft-ivory);
+            color: var(--forest-green);
+            overflow-x: hidden;
+        }
+
+        .serif-display {
+            font-family: 'Playfair Display', serif;
+            letter-spacing: -0.02em;
+        }
+
+        .hindi-text {
+            font-family: 'Noto Serif Devanagari', serif;
+        }
+
+        .bg-warm-cream {
+            background-color: var(--warm-cream);
+        }
+
+        .text-forest-green {
+            color: var(--forest-green);
+        }
+
+        .btn-primary {
+            background-color: var(--forest-green);
+            color: var(--soft-ivory);
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--mustard-gold);
+            transform: translateY(-2px);
+        }
+
+        .reveal-up {
+            opacity: 0;
+            transform: translateY(60px);
+            transition: all 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .luxury-shadow {
+            box-shadow: 0 40px 80px -20px rgba(37, 70, 40, 0.15), 0 20px 40px -10px rgba(0, 0, 0, 0.1);
+        }
+
+        .glow-halo {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 140%;
+            height: 140%;
+            background: radial-gradient(circle, rgba(217, 165, 27, 0.15) 0%, rgba(217, 165, 27, 0) 70%);
+            filter: blur(40px);
+            z-index: -1;
+        }
+
+        .text-huge {
+            font-size: clamp(4rem, 15vw, 12rem);
+            line-height: 0.85;
+            letter-spacing: -0.04em;
+        }
+
+        .journey-card {
+            transition: all 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .journey-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .reveal-up.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .floating {
+            animation: floating 6s ease-in-out infinite;
+        }
+
+        @keyframes floating {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        .seed-float {
+            position: absolute;
+            pointer-events: none;
+            z-index: 5;
+            filter: blur(0.5px);
+        }
+
+        .parallax-bg {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        .custom-cursor {
+            width: 20px;
+            height: 20px;
+            border: 1px solid var(--mustard-gold);
+            border-radius: 50%;
+            position: fixed;
+            pointer-events: none;
+            z-index: 9999;
+            transition: transform 0.1s ease;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--soft-ivory);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--forest-green);
+            border-radius: 10px;
+        }
+
+        /* Hero Animation Sequence */
+        .hero-title span {
+            display: inline-block;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeUp 0.8s forwards;
+        }
+
+        @keyframes fadeUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .stagger-1 { animation-delay: 0.2s !important; }
+        .stagger-2 { animation-delay: 0.4s !important; }
+        .stagger-3 { animation-delay: 0.6s !important; }
+
+        .bottle-container {
+            perspective: 1000px;
+        }
+
+        .bottle-rotate {
+            transition: transform 0.5s ease-out;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: currentColor;
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Village journey lines */
+        .journey-line {
+            stroke-dasharray: 1000;
+            stroke-dashoffset: 1000;
+            animation: dash 5s linear forwards;
+            animation-play-state: paused;
+        }
+
+        .journey-section.active .journey-line {
+            animation-play-state: running;
+        }
+
+        @keyframes dash {
+            to { stroke-dashoffset: 0; }
+        }
+    </style>
+
+<meta name="preview-version" content="7c4d4ebf-5e67-4196-bf3c-bee662a3a829" />
+<meta name="preview-timestamp" content="2026-11-15T06:34:44.386Z" />
+
+<style>
+  html::-webkit-scrollbar, body::-webkit-scrollbar, *::-webkit-scrollbar {
+    display: none !important; width: 0 !important; height: 0 !important;
+  }
+  html, body, * {
+    -ms-overflow-style: none !important;
+    scrollbar-width: none !important;
+  }
+</style>
+<style>
+          body:not(.sd-ready) { opacity: 0 !important; }
+          body.sd-ready { opacity: 1 !important; transition: opacity 0.1s ease-in; }
+          sd-component { display: block; }
+        </style>
+
+<script type="module">
+  (function() {
+    document.addEventListener('wheel', function(e) {
+      if (e.ctrlKey) e.preventDefault();
+    }, { passive: false });
+  })();
+</script>
+<script type="module">
+    // SuperDesign Runtime
+    console.log('[SuperDesign] Preview loaded for versionId:', "7c4d4ebf-5e67-4196-bf3c-bee662a3a829");
+
+    window.__SUPERDESIGN_PREVIEW__ = {
+      versionId: "7c4d4ebf-5e67-4196-bf3c-bee662a3a829",
+      timestamp: "2026-11-15T06:34:44.386Z",
+      _modernScreenshotModule: null,
+
+      sendMessage: function(type, data) {
+        if (window.parent) {
+          window.parent.postMessage({
+            source: 'superdesign-preview',
+            type: type,
+            data: data,
+            versionId: this.versionId
+          }, '*');
+        }
+      },
+
+      ready: function() {
+        this.sendMessage('ready', { timestamp: Date.now() });
+      },
+
+      
+      _captureScreenshotInternal: async function() {
+        if (!this._modernScreenshotModule) {
+          console.log('[SuperDesign] Loading modern-screenshot library...');
+          this._modernScreenshotModule = await import('https://esm.sh/modern-screenshot@4.6.6');
+        }
+        var modernScreenshot = this._modernScreenshotModule;
+        if (!modernScreenshot || !modernScreenshot.domToCanvas) {
+          throw new Error('modern-screenshot library not loaded');
+        }
+
+        var scrollX = window.scrollX || window.pageXOffset;
+        var scrollY = window.scrollY || window.pageYOffset;
+        var viewportWidth = window.innerWidth;
+        var viewportHeight = window.innerHeight;
+        var documentWidth = Math.max(
+          document.documentElement.scrollWidth,
+          document.documentElement.offsetWidth,
+          document.documentElement.clientWidth,
+          document.body.scrollWidth,
+          document.body.offsetWidth
+        );
+        var documentHeight = Math.max(
+          document.documentElement.scrollHeight,
+          document.documentElement.offsetHeight,
+          document.documentElement.clientHeight,
+          document.body.scrollHeight,
+          document.body.offsetHeight
+        );
+
+        var isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+        var pixelRatio = isMobile ? 1 : (window.devicePixelRatio || 1);
+
+        var dataUrl;
+
+        if (isMobile) {
+          var wrapper = document.createElement('div');
+          wrapper.style.cssText = 'position:fixed;top:0;left:0;width:' + viewportWidth + 'px;height:' + viewportHeight + 'px;overflow:hidden;z-index:999999;pointer-events:none;';
+          var clone = document.body.cloneNode(true);
+          clone.style.cssText = 'position:absolute;top:' + (-scrollY) + 'px;left:' + (-scrollX) + 'px;margin:0;width:' + documentWidth + 'px;';
+          wrapper.appendChild(clone);
+          document.body.appendChild(wrapper);
+          try {
+            var viewportCanvas = await modernScreenshot.domToCanvas(wrapper, {
+              scale: 1, backgroundColor: '#ffffff',
+              width: viewportWidth, height: viewportHeight,
+            });
+            dataUrl = viewportCanvas.toDataURL('image/png', 0.5);
+          } finally {
+            document.body.removeChild(wrapper);
+          }
+        } else {
+          var fullCanvas = await modernScreenshot.domToCanvas(document.documentElement, {
+            scale: pixelRatio, backgroundColor: '#ffffff',
+            width: documentWidth, height: documentHeight,
+          });
+          var viewportCanvas = document.createElement('canvas');
+          viewportCanvas.width = viewportWidth * pixelRatio;
+          viewportCanvas.height = viewportHeight * pixelRatio;
+          var ctx = viewportCanvas.getContext('2d');
+          if (!ctx) throw new Error('Failed to get canvas context');
+          ctx.drawImage(
+            fullCanvas,
+            scrollX * pixelRatio, scrollY * pixelRatio,
+            viewportWidth * pixelRatio, viewportHeight * pixelRatio,
+            0, 0, viewportWidth * pixelRatio, viewportHeight * pixelRatio
+          );
+          dataUrl = viewportCanvas.toDataURL('image/png', 1.0);
+        }
+
+        if (!dataUrl || !dataUrl.startsWith('data:image/png;base64,') || dataUrl.length < 100) {
+          throw new Error('Invalid screenshot data');
+        }
+
+        return {
+          dataUrl: dataUrl,
+          viewportWidth: viewportWidth,
+          viewportHeight: viewportHeight,
+          pixelRatio: pixelRatio
+        };
+      },
+
+      autoCapture: async function() {
+        if (window === window.parent) return;
+        try {
+          var result = await this._captureScreenshotInternal();
+          this.sendMessage('auto-screenshot', {
+            dataUrl: result.dataUrl,
+            timestamp: Date.now(),
+            viewportWidth: result.viewportWidth,
+            viewportHeight: result.viewportHeight,
+            pixelRatio: result.pixelRatio,
+          });
+        } catch (error) {
+          console.error('[SuperDesign] Auto-capture failed:', error);
+        }
+      },
+
+      captureScreenshot: async function(requestId, autoCaptureId) {
+        try {
+          this._currentRequestId = requestId;
+          this._currentAutoCaptureId = autoCaptureId;
+          var result = await this._captureScreenshotInternal();
+          this.sendMessage('screenshot-captured', {
+            dataUrl: result.dataUrl,
+            timestamp: Date.now(),
+            viewportWidth: result.viewportWidth,
+            viewportHeight: result.viewportHeight,
+            pixelRatio: result.pixelRatio,
+            requestId: this._currentRequestId,
+            autoCaptureId: this._currentAutoCaptureId
+          });
+          return result.dataUrl;
+        } catch (error) {
+          console.error('[SuperDesign] Screenshot capture failed:', error);
+          this.sendMessage('screenshot-error', {
+            error: error.message || String(error),
+            timestamp: Date.now(),
+            requestId: this._currentRequestId,
+            autoCaptureId: this._currentAutoCaptureId
+          });
+          throw error;
+        }
+      }
+  
+    };
+
+    
+    // Font loading helpers
+    window.__SUPERDESIGN_PREVIEW__.loadedFonts = new Set();
+    window.__SUPERDESIGN_PREVIEW__.loadGoogleFont = function(fontFamily) {
+      if (!fontFamily || this.loadedFonts.has(fontFamily)) return;
+      if (fontFamily.startsWith('Custom-')) return;
+
+      var systemFonts = ['system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI',
+        'Roboto', 'Helvetica', 'Arial', 'sans-serif', 'Georgia', 'Times New Roman',
+        'Times', 'serif', 'Menlo', 'Monaco', 'Consolas', 'Courier New', 'monospace'];
+      if (systemFonts.some(function(sf) { return fontFamily.toLowerCase().includes(sf.toLowerCase()); })) return;
+
+      if (!document.querySelector('link[href*="fonts.googleapis.com"]')) {
+        var preconnect1 = document.createElement('link');
+        preconnect1.rel = 'preconnect';
+        preconnect1.href = 'https://fonts.googleapis.com';
+        document.head.appendChild(preconnect1);
+        var preconnect2 = document.createElement('link');
+        preconnect2.rel = 'preconnect';
+        preconnect2.href = 'https://fonts.gstatic.com';
+        preconnect2.crossOrigin = 'anonymous';
+        document.head.appendChild(preconnect2);
+      }
+
+      var linkId = 'google-font-' + fontFamily.replace(/\\s+/g, '-').toLowerCase();
+      if (!document.getElementById(linkId)) {
+        var link = document.createElement('link');
+        link.id = linkId;
+        link.rel = 'stylesheet';
+        link.href = 'https://fonts.googleapis.com/css2?family=' + encodeURIComponent(fontFamily) + ':wght@400;500;600;700&display=swap';
+        link.onerror = function() { console.error('[SuperDesign] Failed to load Google Font:', fontFamily); };
+        document.head.appendChild(link);
+      }
+      this.loadedFonts.add(fontFamily);
+    };
+
+    window.__SUPERDESIGN_PREVIEW__.loadedCustomFonts = new Set();
+    window.__SUPERDESIGN_PREVIEW__.loadCustomFont = function(fontInfo) {
+      if (!fontInfo || !fontInfo.family || !fontInfo.url) return;
+      if (this.loadedCustomFonts.has(fontInfo.family)) return;
+      var styleId = 'custom-font-' + fontInfo.family.replace(/[^a-zA-Z0-9]/g, '-');
+      if (document.getElementById(styleId)) return;
+      var style = document.createElement('style');
+      style.id = styleId;
+      style.textContent = '@font-face { ' +
+        'font-family: "' + fontInfo.family + '"; ' +
+        'src: url("' + fontInfo.url + '") format("' + (fontInfo.format || 'woff2') + '"); ' +
+        'font-weight: 100 900; font-style: normal; font-display: swap; }';
+      document.head.appendChild(style);
+      this.loadedCustomFonts.add(fontInfo.family);
+    };
+  
+    
+    // Theme sync
+    window.__SUPERDESIGN_PREVIEW__.applyTheme = function(payload, isDark) {
+      var root = document.documentElement;
+      var colorVars = isDark ? payload.dark : payload.light;
+      for (var name in colorVars) {
+        if (colorVars.hasOwnProperty(name)) {
+          root.style.setProperty(name, colorVars[name]);
+        }
+      }
+
+      if (payload.customFonts && Array.isArray(payload.customFonts)) {
+        payload.customFonts.forEach(function(fontInfo) {
+          window.__SUPERDESIGN_PREVIEW__.loadCustomFont(fontInfo);
+        });
+      }
+
+      if (payload.typography) {
+        var t = payload.typography;
+        if (t.fontSans && !t.fontSans.startsWith('Custom-')) window.__SUPERDESIGN_PREVIEW__.loadGoogleFont(t.fontSans);
+        if (t.fontSerif && !t.fontSerif.startsWith('Custom-')) window.__SUPERDESIGN_PREVIEW__.loadGoogleFont(t.fontSerif);
+        if (t.fontMono && !t.fontMono.startsWith('Custom-')) window.__SUPERDESIGN_PREVIEW__.loadGoogleFont(t.fontMono);
+
+        var formatFontValue = function(ff) {
+          if (!ff) return ff;
+          var first = ff.split(',')[0].trim().replace(/^["']|["']$/g, '');
+          return first.startsWith('var(') ? first : '"' + first + '"';
+        };
+        root.style.setProperty('--font-sans', formatFontValue(t.fontSans));
+        root.style.setProperty('--font-serif', formatFontValue(t.fontSerif));
+        root.style.setProperty('--font-mono', formatFontValue(t.fontMono));
+        root.style.setProperty('--font-size', t.fontSize);
+        root.style.setProperty('--line-height', t.lineHeight);
+        root.style.setProperty('--letter-spacing-body', t.letterSpacing);
+        root.style.setProperty('--letter-spacing-heading', t.headingLetterSpacing);
+        root.style.setProperty('--font-weight-regular', t.fontWeightRegular);
+        root.style.setProperty('--font-weight-bold', t.fontWeightBold);
+      }
+
+      if (payload.effects) {
+        root.style.setProperty('--radius', payload.effects.radius);
+        root.style.setProperty('--shadow', payload.effects.shadow);
+      }
+
+      if (isDark) { root.classList.add('dark'); } else { root.classList.remove('dark'); }
+    };
+  
+    
+    // Message listener
+    window.addEventListener('message', function(event) {
+      if (event.data && event.data.type === 'request-screenshot') {
+        if (window.__SUPERDESIGN_PREVIEW__) {
+          window.__SUPERDESIGN_PREVIEW__.captureScreenshot(event.data.requestId, event.data.autoCaptureId);
+        }
+      }
+
+      if (event.data && event.data.type === 'superdesign-theme-update') {
+        if (window.__SUPERDESIGN_PREVIEW__ && event.data.payload) {
+          var isDark = event.data.isDark || false;
+          window.__SUPERDESIGN_PREVIEW__.applyTheme(event.data.payload, isDark);
+          window.__SUPERDESIGN_PREVIEW__.sendMessage('theme-applied', { timestamp: Date.now(), isDark: isDark });
+        }
+      }
+
+      if (event.data && event.data.type === 'navigate-to-route') {
+        var route = event.data.route;
+        if (route) {
+          if (route === '/') {
+            if (window.location.hash) {
+              history.pushState(null, '', window.location.pathname + window.location.search);
+              window.dispatchEvent(new HashChangeEvent('hashchange'));
+            }
+          } else {
+            var newHash = '#' + route;
+            if (window.location.hash !== newHash) {
+              window.location.hash = route;
+            }
+          }
+        }
+      }
+    });
+  
+    
+    // Page lifecycle
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', function() { window.__SUPERDESIGN_PREVIEW__.ready(); });
+    } else {
+      window.__SUPERDESIGN_PREVIEW__.ready();
+    }
+
+    function onPageFullyLoaded() {
+      requestAnimationFrame(function() {
+        requestAnimationFrame(function() {
+          setTimeout(function() {
+            window.__SUPERDESIGN_PREVIEW__.sendMessage('loaded', { timestamp: Date.now() });
+          }, 1500);
+          // Auto-capture disabled for this preview type
+        });
+      });
+    }
+
+    if (document.readyState === 'complete') {
+      onPageFullyLoaded();
+    } else {
+      window.addEventListener('load', onPageFullyLoaded);
+    }
+  
+  </script>
+<script type="module">
+  window.addEventListener('error', function(event) {
+    var msg = event.message || '';
+    var name = (event.error && event.error.name) || msg.split(':')[0] || '';
+    if (name === 'HierarchyRequestError' || msg.includes("Failed to execute 'appendChild' on 'Node'")) return;
+    if (window.__SUPERDESIGN_PREVIEW__) {
+      var err = event.error;
+      window.__SUPERDESIGN_PREVIEW__.sendMessage('error', {
+        message: event.message, filename: event.filename,
+        lineno: event.lineno, colno: event.colno,
+        name: (err && err.name) || name || 'Error',
+        stack: (err && err.stack) || null
+      });
+    }
+  });
+  window.addEventListener('unhandledrejection', function(event) {
+    var reason = event.reason;
+    var msg = (reason && reason.message) || (typeof reason === 'string' ? reason : '');
+    var name = (reason && reason.name) || 'UnhandledRejection';
+    if (name === 'HierarchyRequestError' || msg.includes("Failed to execute 'appendChild' on 'Node'")) return;
+    if (window.__SUPERDESIGN_PREVIEW__) {
+      window.__SUPERDESIGN_PREVIEW__.sendMessage('unhandled-rejection', {
+        reason: (reason && reason.message) || String(reason),
+        name: name,
+        stack: (reason && reason.stack) || null
+      });
+    }
+  });
+</script>
+<script type="module">import '/__visual-edit-bridge/iframe-runtime.mjs?v=81349612';</script>
+<script  src="https://cdn.jsdelivr.net/npm/petite-vue@0.4.1/dist/petite-vue.iife.js"></script>
+<script type="module">
+  (function() {
+    'use strict';
+
+    var MAX_RENDER_DEPTH = 5;
+
+    function showPage() {
+      document.body.classList.add('sd-ready');
+    }
+
+    var componentRegistry = new Map();
+    var instanceRegistry = new Map();
+    var API_BASE = "https://api.superdesign.dev";
+    var DRAFT_ID = "7c4d4ebf-5e67-4196-bf3c-bee662a3a829";
+
+    function buildDefaultProps(definition) {
+      var defaultProps = {};
+      var props = definition.props;
+      if (!props || !Array.isArray(props)) return defaultProps;
+      for (var i = 0; i < props.length; i++) {
+        var prop = props[i];
+        if (prop.defaultValue === undefined) continue;
+        var path = prop.name.split('.');
+        var current = defaultProps;
+        for (var j = 0; j < path.length - 1; j++) {
+          var key = path[j];
+          if (!(key in current) || typeof current[key] !== 'object' || current[key] === null) {
+            current[key] = {};
+          }
+          current = current[key];
+        }
+        current[path[path.length - 1]] = prop.defaultValue;
+      }
+      return defaultProps;
+    }
+
+    function deepMerge(target, source) {
+      var result = Object.assign({}, target);
+      for (var key in source) {
+        if (!source.hasOwnProperty(key)) continue;
+        if (
+          source[key] && typeof source[key] === 'object' && !Array.isArray(source[key]) &&
+          result[key] && typeof result[key] === 'object' && !Array.isArray(result[key])
+        ) {
+          result[key] = deepMerge(result[key], source[key]);
+        } else {
+          result[key] = source[key];
+        }
+      }
+      return result;
+    }
+
+    function registerComponent(id, definition) {
+      componentRegistry.set(id, definition);
+      console.log('[SDComponent] Registered component:', id);
+    }
+
+    function renderComponent(element, depth) {
+      depth = depth || 0;
+      var componentId = element.getAttribute('componentid') || element.getAttribute('ref');
+      var instanceId = element.getAttribute('instance');
+      var propsAttr = element.getAttribute('props');
+
+      if (!componentId) {
+        console.warn('[SDComponent] Missing componentId attribute on sd-component');
+        return;
+      }
+
+      if (depth >= MAX_RENDER_DEPTH) {
+        console.warn('[SDComponent] Max render depth reached for:', componentId);
+        element.setAttribute('data-error', 'max-depth');
+        return;
+      }
+
+      var definition = componentRegistry.get(componentId);
+      if (!definition) {
+        console.warn('[SDComponent] Component not found:', componentId);
+        element.setAttribute('data-pending', 'true');
+        return;
+      }
+
+      var instanceProps = {};
+      if (propsAttr) {
+        try { instanceProps = JSON.parse(propsAttr); }
+        catch (e) { console.warn('[SDComponent] Invalid props JSON:', propsAttr); }
+      }
+
+      var defaultProps = buildDefaultProps(definition);
+      var finalProps = deepMerge(defaultProps, instanceProps);
+
+      element.innerHTML = definition.htmlContent;
+
+      if (window.PetiteVue) {
+        finalProps.$emit = function(eventName, payload) {
+          if (payload && typeof payload === 'object' && payload.href) {
+            window.location.href = payload.href;
+            return;
+          }
+          var customEvent = new CustomEvent('sd-' + eventName, {
+            detail: payload, bubbles: true, composed: true,
+          });
+          element.dispatchEvent(customEvent);
+        };
+        window.PetiteVue.createApp(finalProps).mount(element);
+      } else {
+        console.warn('[SDComponent] Petite-Vue not loaded, template syntax will not be resolved');
+      }
+
+      instanceRegistry.set(instanceId, {
+        componentId: componentId,
+        element: element,
+        props: finalProps,
+        version: definition.version,
+      });
+
+      element.removeAttribute('data-pending');
+      element.setAttribute('data-rendered', 'true');
+      element.setAttribute('data-version', String(definition.version));
+      console.log('[SDComponent] Rendered:', componentId, instanceId);
+
+      // Render any nested sd-component children that were just injected
+      var nestedElements = element.querySelectorAll('sd-component[componentid], sd-component[ref]');
+      if (nestedElements.length > 0) {
+        var missingIds = [];
+        nestedElements.forEach(function(nested) {
+          var nestedId = nested.getAttribute('componentid') || nested.getAttribute('ref');
+          if (nestedId && !componentRegistry.has(nestedId)) {
+            missingIds.push(nestedId);
+          }
+        });
+
+        if (missingIds.length > 0) {
+          // Fetch missing nested components, then render
+          loadComponentsByIds(missingIds).then(function() {
+            nestedElements.forEach(function(nested) {
+              if (!nested.getAttribute('data-rendered')) {
+                renderComponent(nested, depth + 1);
+              }
+            });
+          });
+        } else {
+          // All nested definitions already loaded — render immediately
+          nestedElements.forEach(function(nested) {
+            if (!nested.getAttribute('data-rendered')) {
+              renderComponent(nested, depth + 1);
+            }
+          });
+        }
+      }
+    }
+
+    function updateComponentInstances(componentId) {
+      var elements = document.querySelectorAll('sd-component[componentid="' + componentId + '"], sd-component[ref="' + componentId + '"]');
+      elements.forEach(function(el) { renderComponent(el); });
+    }
+
+    function initializeComponents() {
+      var elements = document.querySelectorAll('sd-component[componentid], sd-component[ref]');
+      elements.forEach(function(el) {
+        if (!el.getAttribute('data-rendered')) { renderComponent(el); }
+      });
+    }
+
+    async function loadComponentsByIds(ids) {
+      if (!ids || ids.length === 0) return;
+      // Deduplicate and filter already-loaded
+      var uniqueIds = ids.filter(function(id, i, arr) {
+        return arr.indexOf(id) === i && !componentRegistry.has(id);
+      });
+      if (uniqueIds.length === 0) return;
+
+      try {
+        console.log('[SDComponent] Batch loading components:', uniqueIds);
+        var response = await fetch(API_BASE + '/v1/design-drafts/components/batch', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ componentIds: uniqueIds }),
+        });
+        if (!response.ok) throw new Error('Batch load failed: ' + response.status);
+        var components = await response.json();
+        console.log('[SDComponent] Batch loaded', components.length, 'components');
+        components.forEach(function(comp) { registerComponent(comp.id, comp); });
+      } catch (error) {
+        console.error('[SDComponent] Failed to batch load components:', error);
+      }
+    }
+
+    async function loadComponentsForDraft() {
+      if (!DRAFT_ID) {
+        console.warn('[SDComponent] No draft ID configured');
+        showPage();
+        return;
+      }
+      try {
+        console.log('[SDComponent] Loading components for draft:', DRAFT_ID);
+        var response = await fetch(API_BASE + '/v1/design-drafts/' + DRAFT_ID + '/components', {
+          method: 'GET',
+          headers: { 'Content-Type': 'application/json' },
+        });
+        if (!response.ok) throw new Error('Failed to load components: ' + response.status);
+        var components = await response.json();
+        console.log('[SDComponent] Loaded', components.length, 'components');
+        components.forEach(function(comp) { registerComponent(comp.id, comp); });
+        initializeComponents();
+        showPage();
+      } catch (error) {
+        console.error('[SDComponent] Failed to load components:', error);
+        showPage();
+      }
+    }
+
+    function findReferencedComponents() {
+      var elements = document.querySelectorAll('sd-component[componentid], sd-component[ref]');
+      var ids = new Set();
+      elements.forEach(function(el) {
+        var ref = el.getAttribute('componentid') || el.getAttribute('ref');
+        if (ref) ids.add(ref);
+      });
+      return Array.from(ids);
+    }
+
+    window.__SD_COMPONENTS__ = {
+      register: registerComponent,
+      render: renderComponent,
+      update: updateComponentInstances,
+      loadForDraft: loadComponentsForDraft,
+      loadByIds: loadComponentsByIds,
+      init: initializeComponents,
+      findRefs: findReferencedComponents,
+      getRegistry: function() { return componentRegistry; },
+      getInstances: function() { return instanceRegistry; },
+      getDraftId: function() { return DRAFT_ID; },
+    };
+
+    window.addEventListener('message', function(event) {
+      if (event.data && event.data.type === 'SD_COMPONENT_UPDATE') {
+        var cId = event.data.componentId;
+        var def = event.data.definition;
+        if (cId && def) { registerComponent(cId, def); updateComponentInstances(cId); }
+      }
+      if (event.data && event.data.type === 'SD_COMPONENTS_REGISTER') {
+        var comps = event.data.components;
+        if (Array.isArray(comps)) {
+          comps.forEach(function(c) { registerComponent(c.id, c); });
+          initializeComponents();
+        }
+      }
+    });
+
+    function bootComponents() {
+      // Pre-register components from __SD_COMPONENT_PRELOAD__ (injected by backend for standalone previews)
+      if (window.__SD_COMPONENT_PRELOAD__ && Array.isArray(window.__SD_COMPONENT_PRELOAD__)) {
+        console.log('[SDComponent] Pre-registering', window.__SD_COMPONENT_PRELOAD__.length, 'preloaded components');
+        window.__SD_COMPONENT_PRELOAD__.forEach(function(comp) {
+          registerComponent(comp.id, comp);
+        });
+      }
+
+      var refs = findReferencedComponents();
+      var unloaded = refs.filter(function(id) { return !componentRegistry.has(id); });
+
+      if (unloaded.length > 0) {
+        if (DRAFT_ID) {
+          loadComponentsForDraft();
+        } else {
+          // No draft ID — try batch loading the missing IDs directly
+          loadComponentsByIds(unloaded).then(function() {
+            initializeComponents();
+            showPage();
+          });
+        }
+      } else if (refs.length > 0) {
+        // All components already registered (e.g. from preload) — render immediately
+        initializeComponents();
+        showPage();
+      } else {
+        showPage();
+      }
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', bootComponents);
+    } else {
+      bootComponents();
+    }
+
+    var observer = new MutationObserver(function(mutations) {
+      var hasNew = false;
+      mutations.forEach(function(m) {
+        m.addedNodes.forEach(function(node) {
+          if (node.nodeType === 1) {
+            if (node.tagName === 'SD-COMPONENT') { hasNew = true; }
+            else if (node.querySelector) {
+              if (node.querySelectorAll('sd-component[componentid], sd-component[ref]').length > 0) hasNew = true;
+            }
+          }
+        });
+      });
+      if (hasNew) {
+        var refs = findReferencedComponents();
+        var unloaded = refs.filter(function(id) { return !componentRegistry.has(id); });
+        if (unloaded.length > 0) {
+          loadComponentsByIds(unloaded).then(function() {
+            initializeComponents();
+          });
+        } else {
+          initializeComponents();
+        }
+      }
+    });
+    observer.observe(document.body, { childList: true, subtree: true });
+
+    console.log('[SDComponent] Runtime initialized');
+  })();
+  </script>
+</head>
+<body>
+    <div class="min-h-screen flex flex-col" data-sd-id="1">
+        <!-- Navigation -->
+        <nav class="fixed top-0 w-full z-50 py-6 px-8 md:px-16 flex justify-between items-center bg-transparent transition-all duration-500" id="main-nav" data-sd-id="2">
+            <div class="flex items-center gap-2" data-sd-id="3">
+                <div class="w-10 h-10 bg-[#254628] flex items-center justify-center rounded-sm" data-sd-id="4">
+                    <span class="text-[#F8F0DF] font-bold text-xl" data-sd-id="5">DD</span>
+                </div>
+                <span class="serif-display font-semibold text-xl tracking-tight uppercase" data-sd-id="6">Desi Dhani</span>
+            </div>
+            <div class="hidden md:flex items-center gap-12 font-medium text-sm tracking-widest uppercase" data-sd-id="7">
+                <a href="#philosophy" class="nav-link relative" id="nav-philosophy" data-sd-id="8">Philosophy</a>
+                <a href="#product" class="nav-link relative" id="nav-product" data-sd-id="9">Product</a>
+                <a href="#vision" class="nav-link relative" id="nav-vision" data-sd-id="10">Vision</a>
+                <a href="#contact" class="bg-[#254628] text-[#F8F0DF] px-6 py-2 rounded-full hover:bg-[#D9A51B] transition-colors" id="nav-contact" data-sd-id="11">Enquire</a>
+            </div>
+            <button class="md:hidden text-2xl" id="mobile-menu-btn" data-sd-id="12">
+                <iconify-icon icon="lucide:menu"></iconify-icon>
+            </button>
+        </nav>
+
+        <main class="flex-1" data-sd-id="13">
+            <!-- Hero Section -->
+            <section class="relative min-h-screen flex flex-col md:flex-row items-center justify-center bg-warm-cream overflow-hidden px-8 md:px-24 pt-20" data-sd-id="14">
+                <!-- Decorative elements -->
+                <div class="absolute top-20 left-10 w-64 h-64 opacity-10" data-sd-id="15">
+                    <iconify-icon icon="mdi:leaf" class="text-9xl text-forest-green"></iconify-icon>
+                </div>
+                <div class="absolute bottom-20 right-10 w-64 h-64 opacity-10" data-sd-id="16">
+                    <iconify-icon icon="mdi:leaf" class="text-9xl text-forest-green rotate-180"></iconify-icon>
+                </div>
+                
+                <!-- Floating seeds -->
+                <div class="seed-float top-[20%] left-[15%] w-3 h-3 bg-[#D9A51B] rounded-full floating" data-sd-id="17"></div>
+                <div class="seed-float top-[60%] left-[10%] w-2 h-2 bg-[#D9A51B] rounded-full floating" style="animation-delay: 1s;" data-sd-id="18"></div>
+                <div class="seed-float top-[30%] right-[15%] w-4 h-4 bg-[#D9A51B] rounded-full floating" style="animation-delay: 2s;" data-sd-id="19"></div>
+                <div class="seed-float bottom-[25%] right-[20%] w-2 h-2 bg-[#D9A51B] rounded-full floating" style="animation-delay: 0.5s;" data-sd-id="20"></div>
+
+                <div class="w-full md:w-1/2 flex flex-col justify-center z-10" data-sd-id="21">
+                    <p class="text-xs uppercase tracking-[0.4em] mb-6 reveal-up active" data-sd-id="22">Rooted in Tradition. Made for Today.</p>
+                    <h1 class="serif-display text-5xl md:text-8xl leading-tight mb-8 hero-title" data-sd-id="23">
+                        <span class="stagger-1" data-sd-id="24">Gaon Ki</span> <br>
+                        <span class="stagger-2" data-sd-id="25">Shuddhta.</span> <br>
+                        <span class="hindi-text stagger-3 text-4xl md:text-6xl text-[#D9A51B]" data-sd-id="26">हर बूंद में।</span>
+                    </h1>
+                    <p class="max-w-md text-lg leading-relaxed mb-10 opacity-80 reveal-up active" style="transition-delay: 0.8s;" data-sd-id="27">
+                        Bringing you authentic, traditionally sourced goodness from the heart of our villages.
+                    </p>
+                    <div class="flex flex-wrap gap-6 reveal-up active" style="transition-delay: 1s;" data-sd-id="28">
+                        <a href="#contact" class="btn-primary px-8 py-4 rounded-full font-medium text-sm tracking-widest uppercase flex items-center gap-2" id="hero-enquire-btn" data-sd-id="29">
+                            Enquire Now
+                            <iconify-icon icon="lucide:arrow-right"></iconify-icon>
+                        </a>
+                        <a href="#philosophy" class="px-8 py-4 rounded-full border border-forest-green font-medium text-sm tracking-widest uppercase hover:bg-forest-green hover:text-soft-ivory transition-all" id="hero-story-btn" data-sd-id="30">
+                            Discover Our Story
+                        </a>
+                    </div>
+                </div>
+
+                <div class="w-full md:w-1/2 flex justify-center items-center relative py-20 md:py-0" data-sd-id="31">
+                    <!-- Product Shadow -->
+                    <div class="absolute bottom-[10%] w-[60%] h-[20px] bg-black/5 blur-xl rounded-[100%] z-0" data-sd-id="32"></div>
+                    
+                    <!-- The Hero Bottle -->
+                    <div class="relative z-10 bottle-container group" data-sd-id="33">
+                        <!-- Mockup representing the bottle -->
+                        <div class="relative w-64 md:w-80 h-[500px] bg-[#254628] rounded-[2rem] shadow-2xl overflow-hidden bottle-rotate border-[8px] border-forest-green" data-sd-id="34">
+                            <!-- Gold gradient overlay -->
+                            <div class="absolute inset-0 bg-gradient-to-tr from-black/20 via-transparent to-white/10" data-sd-id="35"></div>
+                            
+                            <!-- Label Area -->
+                            <div class="absolute inset-x-0 bottom-24 h-64 bg-[#F8F0DF] flex flex-col items-center justify-center p-6 text-center" data-sd-id="36">
+                                <div class="w-12 h-12 bg-[#254628] flex items-center justify-center mb-4" data-sd-id="37">
+                                    <span class="text-[#F8F0DF] font-bold text-xs" data-sd-id="38">DD</span>
+                                </div>
+                                <h2 class="serif-display text-2xl font-bold uppercase text-forest-green tracking-tighter" data-sd-id="39">Desi Dhani</h2>
+                                <div class="w-full h-px bg-forest-green/20 my-2" data-sd-id="40"></div>
+                                <p class="text-[10px] tracking-widest uppercase font-bold text-forest-green" data-sd-id="41">Yellow Mustard Oil</p>
+                                <p class="text-[8px] tracking-[0.2em] uppercase mt-2 font-medium" data-sd-id="42">Cold Pressed • 100% Pure • 500ml</p>
+                            </div>
+
+                            <!-- Oil Liquid Effect -->
+                            <div class="absolute inset-0 bg-[#D9A51B]/10" data-sd-id="43"></div>
+                        </div>
+
+                        <!-- Floating Botanical Illustration (Simplified Icon for Mockup) -->
+                        <div class="absolute -top-10 -right-10 w-24 h-24 text-[#D9A51B] opacity-40 floating" data-sd-id="44">
+                            <iconify-icon icon="mdi:flower-tulip" class="text-7xl"></iconify-icon>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Philosophy Section -->
+            <section id="philosophy" class="py-32 px-8 md:px-24 bg-soft-ivory relative" data-sd-id="45">
+                <div class="max-w-6xl mx-auto flex flex-col md:flex-row gap-16 items-center" data-sd-id="46">
+                    <div class="w-full md:w-5/12 reveal-up" data-sd-id="47">
+                        <div class="relative aspect-[4/5] bg-warm-cream overflow-hidden rounded-tr-[100px] rounded-bl-[100px] shadow-sm" data-sd-id="48">
+                             <div class="absolute inset-0 flex items-center justify-center" data-sd-id="49">
+                                <iconify-icon icon="mdi:sprout" class="text-9xl text-forest-green opacity-20"></iconify-icon>
+                             </div>
+                             <!-- Visual representation of organic farm -->
+                             <div class="absolute inset-0 bg-gradient-to-b from-transparent to-forest-green/10" data-sd-id="50"></div>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-7/12" data-sd-id="51">
+                        <p class="text-xs uppercase tracking-[0.4em] mb-6 text-forest-green/60" data-sd-id="52">Our Foundation</p>
+                        <h2 class="serif-display text-4xl md:text-6xl leading-tight mb-8 reveal-up" data-sd-id="53">
+                            Not Just What You Eat.<br>But What You Trust.
+                        </h2>
+                        <div class="space-y-6 text-lg leading-relaxed text-forest-green/80 reveal-up" data-sd-id="54">
+                            <p data-sd-id="55">
+                                We believe that the best things are often the simplest. Grown with care, made with traditional methods, and brought to you by people who value authenticity.
+                            </p>
+                            <p data-sd-id="56">
+                                Desi Dhani is built around one simple belief: Pure things should reach people in their purest form. We bridge the gap between small village vendors and your kitchen, ensuring that every drop tells a story of integrity.
+                            </p>
+                        </div>
+                        <div class="mt-12 grid grid-cols-2 gap-8 reveal-up" data-sd-id="57">
+                            <div class="flex flex-col gap-2" data-sd-id="58">
+                                <span class="text-3xl serif-display text-forest-green" data-sd-id="59">Pure</span>
+                                <span class="text-xs uppercase tracking-widest opacity-60" data-sd-id="60">Directly from source</span>
+                            </div>
+                            <div class="flex flex-col gap-2" data-sd-id="61">
+                                <span class="text-3xl serif-display text-forest-green" data-sd-id="62">Simple</span>
+                                <span class="text-xs uppercase tracking-widest opacity-60" data-sd-id="63">Zero additives</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Product Showcase Section -->
+            <section id="product" class="py-48 bg-forest-green text-soft-ivory overflow-hidden relative">
+                <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: url('https://www.transparenttextures.com/patterns/natural-paper.png');"></div>
+                
+                <!-- Background Oversized Typography -->
+                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[25vw] serif-display opacity-[0.03] select-none pointer-events-none whitespace-nowrap z-0">
+                    DESI DHANI
+                </div>
+
+                <div class="container mx-auto px-8 md:px-24 relative z-10">
+                    <div class="flex flex-col lg:flex-row items-center justify-between gap-24">
+                        
+                        <!-- Left Content -->
+                        <div class="w-full lg:w-1/3 order-2 lg:order-1 space-y-20 reveal-up">
+                            <div class="group">
+                                <span class="text-[#D9A51B] text-sm uppercase tracking-[0.5em] font-bold mb-4 block group-hover:tracking-[0.6em] transition-all">01. Extraction</span>
+                                <h3 class="serif-display text-5xl mb-6 leading-tight">Cold Pressed Perfection</h3>
+                                <p class="text-lg opacity-60 font-light leading-relaxed">Our extraction process honors centuries-old traditions, maintaining temperatures below 40°C to ensure every vital nutrient and the characteristic pungency remains untouched.</p>
+                            </div>
+                            <div class="group">
+                                <span class="text-[#D9A51B] text-sm uppercase tracking-[0.5em] font-bold mb-4 block">02. Integrity</span>
+                                <h3 class="serif-display text-5xl mb-6 leading-tight">Pure Expression</h3>
+                                <p class="text-lg opacity-60 font-light leading-relaxed">100% single-origin yellow mustard. No adulteration, no blends, and absolutely zero chemical preservatives. Purity that you can taste and feel.</p>
+                            </div>
+                        </div>
+
+                        <!-- Center Bottle Presentation -->
+                        <div class="w-full lg:w-1/3 order-1 lg:order-2 flex justify-center reveal-up">
+                             <div class="relative">
+                                <div class="glow-halo"></div>
+                                <!-- Realistic Shadow Layer -->
+                                <div class="absolute -bottom-16 left-1/2 -translate-x-1/2 w-[80%] h-12 bg-black/40 blur-3xl rounded-[100%] opacity-60"></div>
+                                
+                                <div class="w-72 md:w-96 h-[600px] bg-[#F8F0DF] rounded-t-full rounded-b-[4rem] luxury-shadow p-6 transition-transform duration-1000 hover:scale-105">
+                                     <div class="h-full w-full border-[2px] border-forest-green/10 rounded-t-full rounded-b-[3rem] flex flex-col items-center pt-24 text-forest-green p-10 text-center relative overflow-hidden">
+                                        <div class="absolute top-0 inset-x-0 h-1/2 bg-gradient-to-b from-white/20 to-transparent pointer-events-none"></div>
+                                        <div class="w-16 h-16 bg-[#254628] flex items-center justify-center mb-10 rotate-45 group-hover:rotate-0 transition-transform duration-700">
+                                            <span class="text-[#F8F0DF] font-bold text-2xl -rotate-45">DD</span>
+                                        </div>
+                                        <h4 class="serif-display text-5xl uppercase font-black tracking-tighter mb-4">Desi Dhani</h4>
+                                        <div class="w-24 h-[1px] bg-[#D9A51B] mb-8"></div>
+                                        <p class="text-lg tracking-[0.3em] uppercase mb-10 font-bold opacity-80">Yellow<br>Mustard Oil</p>
+                                        
+                                        <div class="mt-auto mb-10">
+                                            <p class="text-xs uppercase tracking-widest font-bold opacity-40 mb-2">Volume</p>
+                                            <p class="text-2xl serif-display font-bold">500 ML</p>
+                                        </div>
+                                     </div>
+                                </div>
+                                <!-- Decorative Botanical -->
+                                <div class="absolute -bottom-10 -left-20 w-40 h-40 text-[#D9A51B] opacity-20 floating">
+                                    <iconify-icon icon="ph:leaf-bold" class="text-[160px]"></iconify-icon>
+                                </div>
+                             </div>
+                        </div>
+
+                        <!-- Right Content -->
+                        <div class="w-full lg:w-1/3 order-3 space-y-20 reveal-up">
+                            <div class="group lg:text-right">
+                                <span class="text-[#D9A51B] text-sm uppercase tracking-[0.5em] font-bold mb-4 block">03. Sourcing</span>
+                                <h3 class="serif-display text-5xl mb-6 leading-tight">Heritage Seeds</h3>
+                                <p class="text-lg opacity-60 font-light leading-relaxed">We selectively source only the finest yellow mustard seeds from historic farms in Rajasthan and Haryana, where soil health is a legacy, not just a metric.</p>
+                            </div>
+                            <div class="group lg:text-right">
+                                <span class="text-[#D9A51B] text-sm uppercase tracking-[0.5em] font-bold mb-4 block">04. Community</span>
+                                <h3 class="serif-display text-5xl mb-6 leading-tight">Direct Roots</h3>
+                                <p class="text-lg opacity-60 font-light leading-relaxed">By eliminating middlemen, we ensure that every purchase directly empowers the village vendors who are the true guardians of Indian food heritage.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Journey Section -->
+            <section class="py-48 px-8 md:px-24 bg-soft-ivory journey-section overflow-hidden">
+                <div class="max-w-6xl mx-auto flex flex-col lg:flex-row items-end justify-between mb-32 gap-12 reveal-up">
+                    <div class="max-w-2xl">
+                        <span class="text-[#D9A51B] font-bold uppercase tracking-[0.4em] text-sm mb-6 block">Transparent Lineage</span>
+                        <h2 class="serif-display text-6xl md:text-8xl leading-[0.9] mb-8">From Our Roots to Your Home</h2>
+                    </div>
+                    <p class="text-xl opacity-70 lg:w-1/3 font-light leading-relaxed">Every bottle is a culmination of a rigorous journey where integrity is maintained at every single touchpoint.</p>
+                </div>
+
+                <div class="max-w-7xl mx-auto">
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-4 relative z-10">
+                        
+                        <!-- Stage 01 -->
+                        <div class="journey-card bg-warm-cream p-12 rounded-[3rem] reveal-up flex flex-col group h-full">
+                            <div class="w-24 h-24 bg-forest-green text-[#D9A51B] rounded-full flex items-center justify-center mb-12 shadow-xl group-hover:scale-110 transition-transform duration-500">
+                                <iconify-icon icon="ph:farm-bold" class="text-4xl"></iconify-icon>
+                            </div>
+                            <span class="text-[#D9A51B] font-black text-6xl opacity-20 mb-4 serif-display">01</span>
+                            <h4 class="serif-display text-4xl mb-6">The Village</h4>
+                            <p class="text-lg opacity-70 font-light leading-relaxed mt-auto">It begins in the heart of our rural landscapes, where heritage seeds are nurtured by families who understand the rhythm of the soil.</p>
+                        </div>
+
+                        <!-- Stage 02 -->
+                        <div class="journey-card bg-forest-green p-12 rounded-[3rem] text-soft-ivory reveal-up flex flex-col group h-full mt-12 md:mt-24" style="transition-delay: 0.2s;">
+                            <div class="w-24 h-24 bg-[#D9A51B] text-forest-green rounded-full flex items-center justify-center mb-12 shadow-xl group-hover:scale-110 transition-transform duration-500">
+                                <iconify-icon icon="ph:gears-bold" class="text-4xl"></iconify-icon>
+                            </div>
+                            <span class="text-soft-ivory font-black text-6xl opacity-10 mb-4 serif-display">02</span>
+                            <h4 class="serif-display text-4xl mb-6">Crafted Purity</h4>
+                            <p class="text-lg opacity-80 font-light leading-relaxed mt-auto">Our traditional cold-pressing units operate slowly and methodically, ensuring extraction remains as pure as the raw seed itself.</p>
+                        </div>
+
+                        <!-- Stage 03 -->
+                        <div class="journey-card bg-warm-cream p-12 rounded-[3rem] reveal-up flex flex-col group h-full" style="transition-delay: 0.4s;">
+                            <div class="w-24 h-24 bg-forest-green text-[#D9A51B] rounded-full flex items-center justify-center mb-12 shadow-xl group-hover:scale-110 transition-transform duration-500">
+                                <iconify-icon icon="ph:seal-check-bold" class="text-4xl"></iconify-icon>
+                            </div>
+                            <span class="text-[#D9A51B] font-black text-6xl opacity-20 mb-4 serif-display">03</span>
+                            <h4 class="serif-display text-4xl mb-6">Desi Dhani</h4>
+                            <p class="text-lg opacity-70 font-light leading-relaxed mt-auto">Rigorous quality checks follow every batch. We bottle only the most exquisite oil in signature luxury glass, preserving the gold within.</p>
+                        </div>
+
+                        <!-- Stage 04 -->
+                        <div class="journey-card bg-forest-green p-12 rounded-[3rem] text-soft-ivory reveal-up flex flex-col group h-full mt-12 md:mt-24" style="transition-delay: 0.6s;">
+                            <div class="w-24 h-24 bg-[#D9A51B] text-forest-green rounded-full flex items-center justify-center mb-12 shadow-xl group-hover:scale-110 transition-transform duration-500">
+                                <iconify-icon icon="ph:house-line-bold" class="text-4xl"></iconify-icon>
+                            </div>
+                            <span class="text-soft-ivory font-black text-6xl opacity-10 mb-4 serif-display">04</span>
+                            <h4 class="serif-display text-4xl mb-6">Your Table</h4>
+                            <p class="text-lg opacity-80 font-light leading-relaxed mt-auto">Delivered with precision, bringing the honest goodness of a traditional Indian village directly to your modern urban home.</p>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- Vision Section -->
+            <section id="vision" class="py-48 bg-soft-ivory px-8 md:px-24 overflow-hidden relative">
+                <div class="container mx-auto">
+                    <div class="flex flex-col lg:flex-row gap-32 items-center">
+                        <div class="w-full lg:w-3/5 reveal-up">
+                            <span class="text-forest-green font-bold uppercase tracking-[0.6em] text-xs mb-8 block">The Road Ahead</span>
+                            <h2 class="serif-display text-huge mb-16">
+                                Authentic<br>Goodness.
+                            </h2>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+                                <div class="space-y-6">
+                                    <h4 class="serif-display text-3xl text-[#D9A51B]">Current Commitment</h4>
+                                    <p class="text-xl font-light opacity-70 leading-relaxed">Today, we curate only the products we trust implicitly. Each item is a promise of uncompromising quality and heritage.</p>
+                                </div>
+                                <div class="space-y-6 border-l border-forest-green/10 pl-8">
+                                    <h4 class="serif-display text-3xl text-[#D9A51B]">Future Vision</h4>
+                                    <p class="text-xl font-light opacity-70 leading-relaxed">We are architecting a platform to bridge the gap for thousands of small local producers, connecting their craft with the global stage.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="w-full lg:w-2/5 relative reveal-up">
+                            <div class="bg-forest-green p-16 md:p-24 rounded-[4rem] text-soft-ivory shadow-[0_50px_100px_-20px_rgba(37,70,40,0.3)] relative z-10">
+                                <iconify-icon icon="ph:quotes-bold" class="text-8xl text-[#D9A51B] absolute -top-12 left-12 rotate-12"></iconify-icon>
+                                <p class="serif-display text-4xl italic mb-12 leading-tight tracking-tight">
+                                    "Our mission is to build a community where quality and authenticity are the only standards that matter."
+                                </p>
+                                <div class="flex items-center gap-6">
+                                    <div class="w-16 h-[2px] bg-[#D9A51B]"></div>
+                                    <p class="uppercase tracking-[0.4em] text-xs font-black">Vision 2030</p>
+                                </div>
+                            </div>
+                            <!-- Background accent shape -->
+                            <div class="absolute -top-10 -right-10 w-40 h-40 bg-[#D9A51B] rounded-full blur-[80px] opacity-20"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Enquiry Form Section -->
+            <section id="contact" class="py-32 px-8 md:px-24 bg-soft-ivory relative overflow-hidden" data-sd-id="139">
+                 <div class="max-w-4xl mx-auto" data-sd-id="140">
+                    <div class="text-center mb-16 reveal-up" data-sd-id="141">
+                        <h2 class="serif-display text-4xl md:text-6xl mb-6" data-sd-id="142">Let's Bring Something Pure to Your Home.</h2>
+                        <p class="opacity-70" data-sd-id="143">Interested in our products? Have a question? We'd love to hear from you.</p>
+                    </div>
+
+                    <div class="bg-white p-8 md:p-16 rounded-3xl shadow-xl reveal-up" data-sd-id="144">
+                        <form id="enquiry-form" class="grid grid-cols-1 md:grid-cols-2 gap-8" data-sd-id="145">
+                            <div class="flex flex-col gap-2" data-sd-id="146">
+                                <label class="text-[10px] uppercase tracking-widest font-bold opacity-40" data-sd-id="147">Full Name</label>
+                                <input type="text" name="name" required="" class="border-b border-forest-green/20 py-3 focus:border-forest-green outline-none transition-colors" placeholder="Aravind Sharma" data-sd-id="148">
+                            </div>
+                            <div class="flex flex-col gap-2" data-sd-id="149">
+                                <label class="text-[10px] uppercase tracking-widest font-bold opacity-40" data-sd-id="150">Phone Number</label>
+                                <input type="tel" name="phone" required="" class="border-b border-forest-green/20 py-3 focus:border-forest-green outline-none transition-colors" placeholder="+91 00000 00000" data-sd-id="151">
+                            </div>
+                            <div class="flex flex-col gap-2" data-sd-id="152">
+                                <label class="text-[10px] uppercase tracking-widest font-bold opacity-40" data-sd-id="153">Email (Optional)</label>
+                                <input type="email" name="email" class="border-b border-forest-green/20 py-3 focus:border-forest-green outline-none transition-colors" placeholder="aravind@example.com" data-sd-id="154">
+                            </div>
+                            <div class="flex flex-col gap-2" data-sd-id="155">
+                                <label class="text-[10px] uppercase tracking-widest font-bold opacity-40" data-sd-id="156">City</label>
+                                <input type="text" name="city" required="" class="border-b border-forest-green/20 py-3 focus:border-forest-green outline-none transition-colors" placeholder="Mumbai" data-sd-id="157">
+                            </div>
+                            <div class="flex flex-col gap-2" data-sd-id="158">
+                                <label class="text-[10px] uppercase tracking-widest font-bold opacity-40" data-sd-id="159">Product of Interest</label>
+                                <select name="product" class="border-b border-forest-green/20 py-3 focus:border-forest-green outline-none transition-colors bg-transparent" data-sd-id="160">
+                                    <option value="Yellow Mustard Oil" data-sd-id="161">Yellow Mustard Oil (500ml)</option>
+                                    <option value="Bulk Inquiry" data-sd-id="162">Bulk/Retail Inquiry</option>
+                                </select>
+                            </div>
+                            <div class="flex flex-col gap-2" data-sd-id="163">
+                                <label class="text-[10px] uppercase tracking-widest font-bold opacity-40" data-sd-id="164">Quantity Required</label>
+                                <input type="number" name="quantity" min="1" required="" class="border-b border-forest-green/20 py-3 focus:border-forest-green outline-none transition-colors" placeholder="1" data-sd-id="165">
+                            </div>
+                            <div class="md:col-span-2 flex flex-col gap-2" data-sd-id="166">
+                                <label class="text-[10px] uppercase tracking-widest font-bold opacity-40" data-sd-id="167">Message (Optional)</label>
+                                <textarea name="message" rows="3" class="border-b border-forest-green/20 py-3 focus:border-forest-green outline-none transition-colors resize-none" placeholder="How can we help you?" data-sd-id="168"></textarea>
+                            </div>
+                            <div class="md:col-span-2 pt-8" data-sd-id="169">
+                                <button type="submit" class="w-full btn-primary py-5 rounded-xl font-bold uppercase tracking-[0.2em] flex items-center justify-center gap-4" id="submit-btn" data-sd-id="170">
+                                    Submit Enquiry
+                                    <iconify-icon icon="lucide:send"></iconify-icon>
+                                </button>
+                                <div id="form-status" class="mt-4 text-center hidden" data-sd-id="171"></div>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="mt-16 flex flex-col md:flex-row items-center justify-center gap-12 reveal-up" data-sd-id="172">
+                        <div class="flex items-center gap-4" data-sd-id="173">
+                            <div class="w-12 h-12 bg-green-500/10 text-green-600 rounded-full flex items-center justify-center" data-sd-id="174">
+                                <iconify-icon icon="mdi:whatsapp" class="text-2xl"></iconify-icon>
+                            </div>
+                            <div data-sd-id="175">
+                                <p class="text-xs uppercase font-bold opacity-40" data-sd-id="176">Direct WhatsApp</p>
+                                <p class="font-medium" data-sd-id="177">+91 98765 43210</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4" data-sd-id="178">
+                            <div class="w-12 h-12 bg-forest-green/10 text-forest-green rounded-full flex items-center justify-center" data-sd-id="179">
+                                <iconify-icon icon="mdi:email-outline" class="text-2xl"></iconify-icon>
+                            </div>
+                            <div data-sd-id="180">
+                                <p class="text-xs uppercase font-bold opacity-40" data-sd-id="181">Email Support</p>
+                                <p class="font-medium" data-sd-id="182">hello@desidhani.com</p>
+                            </div>
+                        </div>
+                    </div>
+                 </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-forest-green text-soft-ivory pt-24 pb-12 px-8 md:px-24 relative overflow-hidden" data-sd-id="183">
+            <div class="max-w-7xl mx-auto" data-sd-id="184">
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-16 mb-20" data-sd-id="185">
+                    <div class="md:col-span-2" data-sd-id="186">
+                        <div class="flex items-center gap-2 mb-8" data-sd-id="187">
+                            <div class="w-12 h-12 bg-[#F8F0DF] flex items-center justify-center rounded-sm" data-sd-id="188">
+                                <span class="text-[#254628] font-bold text-2xl" data-sd-id="189">DD</span>
+                            </div>
+                            <span class="serif-display font-semibold text-2xl tracking-tight uppercase" data-sd-id="190">Desi Dhani</span>
+                        </div>
+                        <p class="max-w-xs text-lg opacity-60 italic mb-8" data-sd-id="191">
+                            "Pure things should reach people in their purest form. Rooted in Tradition. Committed to Authenticity."
+                        </p>
+                        <div class="flex gap-6" data-sd-id="192">
+                            <a href="#" class="text-2xl opacity-60 hover:opacity-100 hover:text-[#D9A51B] transition-all" data-sd-id="193">
+                                <iconify-icon icon="mdi:instagram"></iconify-icon>
+                            </a>
+                            <a href="#" class="text-2xl opacity-60 hover:opacity-100 hover:text-[#D9A51B] transition-all" data-sd-id="194">
+                                <iconify-icon icon="mdi:facebook"></iconify-icon>
+                            </a>
+                            <a href="#" class="text-2xl opacity-60 hover:opacity-100 hover:text-[#D9A51B] transition-all" data-sd-id="195">
+                                <iconify-icon icon="mdi:twitter"></iconify-icon>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div data-sd-id="196">
+                        <h5 class="uppercase tracking-widest text-xs font-bold mb-8 opacity-40" data-sd-id="197">Explore</h5>
+                        <ul class="space-y-4" data-sd-id="198">
+                            <li data-sd-id="199"><a href="#philosophy" class="hover:text-[#D9A51B] transition-colors" data-sd-id="200">Our Story</a></li>
+                            <li data-sd-id="201"><a href="#product" class="hover:text-[#D9A51B] transition-colors" data-sd-id="202">Yellow Mustard Oil</a></li>
+                            <li data-sd-id="203"><a href="#vision" class="hover:text-[#D9A51B] transition-colors" data-sd-id="204">Vision 2025</a></li>
+                            <li data-sd-id="205"><a href="#contact" class="hover:text-[#D9A51B] transition-colors" data-sd-id="206">Enquiry</a></li>
+                        </ul>
+                    </div>
+
+                    <div data-sd-id="207">
+                        <h5 class="uppercase tracking-widest text-xs font-bold mb-8 opacity-40" data-sd-id="208">Legal</h5>
+                        <ul class="space-y-4" data-sd-id="209">
+                            <li data-sd-id="210"><a href="#" class="hover:text-[#D9A51B] transition-colors" data-sd-id="211">Privacy Policy</a></li>
+                            <li data-sd-id="212"><a href="#" class="hover:text-[#D9A51B] transition-colors" data-sd-id="213">Terms of Service</a></li>
+                            <li data-sd-id="214"><a href="#" class="hover:text-[#D9A51B] transition-colors" data-sd-id="215">Shipping Info</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="pt-12 border-t border-soft-ivory/10 flex flex-col md:flex-row justify-between items-center gap-8 opacity-40 text-[10px] uppercase tracking-widest font-bold" data-sd-id="216">
+                    <p data-sd-id="217">© 2024 Desi Dhani. All Rights Reserved.</p>
+                    <p data-sd-id="218">Rooted in tradition. Made for today.</p>
+                    <p data-sd-id="219">Designed for Authenticity</p>
+                </div>
+            </div>
+
+            <!-- Small botanical accent in footer -->
+            <div class="absolute bottom-0 right-0 w-64 h-64 opacity-5 pointer-events-none" data-sd-id="220">
+                <iconify-icon icon="mdi:leaf" class="text-[300px]"></iconify-icon>
+            </div>
+        </footer>
+
+        <!-- Custom Cursor (Desktop Only) -->
+        <div class="custom-cursor hidden md:block" id="cursor" data-sd-id="221"></div>
+    </div>
+
+    <script>
+        // Custom Cursor Movement
+        const cursor = document.getElementById('cursor');
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+        });
+
+        // Scroll Reveal Animation
+        const reveals = document.querySelectorAll('.reveal-up');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        reveals.forEach(el => revealObserver.observe(el));
+
+        // Journey Animation Observer
+        const journeySection = document.querySelector('.journey-section');
+        const journeyObserver = new IntersectionObserver((entries) => {
+            if (entries[0].isIntersecting) {
+                journeySection.classList.add('active');
+            }
+        }, { threshold: 0.3 });
+        journeyObserver.observe(journeySection);
+
+        // Nav Background Change
+        const nav = document.getElementById('main-nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-soft-ivory/95', 'backdrop-blur-md', 'shadow-sm');
+                nav.classList.remove('py-6');
+                nav.classList.add('py-4');
+            } else {
+                nav.classList.remove('bg-soft-ivory/95', 'backdrop-blur-md', 'shadow-sm');
+                nav.classList.add('py-6');
+                nav.classList.remove('py-4');
+            }
+        });
+
+        // Form Handling
+        const form = document.getElementById('enquiry-form');
+        const formStatus = document.getElementById('form-status');
+        const submitBtn = document.getElementById('submit-btn');
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Loading state
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<iconify-icon icon="line-md:loading-loop" class="text-2xl"></iconify-icon> Processing...';
+            
+            // Simulate backend delay
+            setTimeout(() => {
+                form.reset();
+                formStatus.innerHTML = '<p class="text-green-600 font-bold uppercase tracking-widest text-xs">Enquiry Sent Successfully. We will contact you soon!</p>';
+                formStatus.classList.remove('hidden');
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = 'Submit Enquiry <iconify-icon icon="lucide:send"></iconify-icon>';
+                
+                // Hide success message after 5 seconds
+                setTimeout(() => {
+                    formStatus.classList.add('hidden');
+                }, 5000);
+            }, 1500);
+        });
+
+        // Simple Parallax Effect for Bottle
+        const bottle = document.querySelector('.bottle-rotate');
+        document.addEventListener('mousemove', (e) => {
+            const moveX = (e.clientX - window.innerWidth / 2) / 40;
+            const moveY = (e.clientY - window.innerHeight / 2) / 40;
+            bottle.style.transform = `rotateX(${-moveY}deg) rotateY(${moveX}deg)`;
+        });
+
+        // Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        mobileBtn.addEventListener('click', () => {
+            alert("Mobile menu would expand here in a multi-page setup. In this single-page app, please scroll to explore.");
+        });
+    </script>
+
+</body></html>

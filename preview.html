@@ -1,0 +1,1175 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Desi Dhani &bull; Pure Cold-Pressed Black Mustard Oil (Lakdi Ghani)</title>
+    <meta
+      name="description"
+      content="Desi Dhani &mdash; Pure single-origin black mustard oil cold-pressed in traditional neem-wood lakdi ghani. गाँव की शुद्धता, हर बूँद में।"
+    />
+    <link rel="icon" type="image/png" href="./dd-monogram.png" />
+
+    <!-- Google Fonts: Cormorant Garamond, Noto Serif Devanagari, Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              canvas: '#FAF7F2',
+              surface: '#F4ECE1',
+              'surface-card': '#FFFDF9',
+              ink: '#152216',
+              'ink-soft': '#3C493D',
+              forest: '#1B351E',
+              'forest-dark': '#132616',
+              mustard: '#B8821D',
+              'mustard-light': '#DDAA38',
+              terracotta: '#8C5332',
+              earth: '#6E5D4F',
+              hairline: 'rgba(21, 34, 22, 0.12)',
+              rule: 'rgba(21, 34, 22, 0.12)',
+              whatsapp: '#25D366',
+              'whatsapp-dark': '#1DA851',
+            },
+            fontFamily: {
+              serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+              editorial: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+              devanagari: ['"Noto Serif Devanagari"', 'serif'],
+              sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Iconify -->
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+
+    <style>
+      :root {
+        --color-canvas: #FAF7F2;
+        --color-surface: #F4ECE1;
+        --color-ink: #152216;
+        --color-forest: #1B351E;
+        --color-mustard: #B8821D;
+        --color-rule: rgba(21, 34, 22, 0.12);
+      }
+
+      body {
+        font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+        background-color: var(--color-canvas);
+        color: var(--color-ink);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      .font-editorial {
+        font-family: 'Cormorant Garamond', Georgia, serif;
+        font-feature-settings: 'liga', 'kern';
+      }
+
+      .font-devanagari {
+        font-family: 'Noto Serif Devanagari', serif;
+      }
+
+      /* Subtle authentic paper texture */
+      .paper-grain,
+      .bg-paper-grain {
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E");
+      }
+
+      /* Editorial borders */
+      .border-hairline {
+        border-color: rgba(21, 34, 22, 0.12);
+      }
+      .border-hairline-dark {
+        border-color: rgba(250, 247, 242, 0.15);
+      }
+
+      /* Smooth reveal on scroll */
+      .fade-in-entry {
+        opacity: 0;
+        transform: translateY(18px);
+        transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      .fade-in-entry.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Delicate link underline animation */
+      .editorial-link {
+        position: relative;
+        text-decoration: none;
+      }
+      .editorial-link::after {
+        content: '';
+        position: absolute;
+        bottom: -2px;
+        left: 0;
+        width: 0%;
+        height: 1px;
+        background-color: currentColor;
+        transition: width 0.35s ease;
+      }
+      .editorial-link:hover::after {
+        width: 100%;
+      }
+
+      /* Custom Accordion Chevron */
+      details[open] summary .faq-icon {
+        transform: rotate(45deg);
+      }
+
+      /* Subtle floating WhatsApp tooltip */
+      .wa-float-btn .wa-float-label {
+        max-width: 0;
+        opacity: 0;
+        overflow: hidden;
+        white-space: nowrap;
+        transition: max-width 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.25s ease, margin 0.35s ease;
+      }
+      .wa-float-btn:hover .wa-float-label,
+      .wa-float-btn:focus-visible .wa-float-label {
+        max-width: 160px;
+        opacity: 1;
+        margin-right: 0.5rem;
+      }
+
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #F4ECE1;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #1B351E;
+        border-radius: 4px;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .fade-in-entry {
+          opacity: 1;
+          transform: none;
+          transition: none;
+        }
+        .editorial-link::after,
+        .wa-float-btn .wa-float-label {
+          transition: none;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="bg-canvas text-ink font-sans antialiased overflow-x-hidden selection:bg-forest selection:text-canvas bg-paper-grain">
+    <!-- STICKY SITE HEADER -->
+    <header id="site-header" class="sticky top-0 z-40 border-b border-hairline bg-canvas/95 backdrop-blur-md transition-all duration-300">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-4 sm:px-10 lg:px-14 py-3.5 sm:py-4 gap-2">
+        
+        <!-- Authentic Brand Identity Lockup -->
+        <a href="#hero" class="flex items-center shrink-0 group" aria-label="Desi Dhani Home">
+          <img
+            src="./dd-monogram.png"
+            alt="Desi Dhani"
+            class="h-11 w-11 sm:h-12 sm:w-12 rounded-full object-contain mix-blend-multiply transition-transform duration-300 group-hover:scale-105"
+          />
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-5 lg:gap-8 text-[11px] lg:text-xs uppercase tracking-[0.16em] lg:tracking-[0.18em] font-medium text-ink-soft whitespace-nowrap">
+          <a href="#chapter-soil" class="editorial-link hover:text-forest transition-colors">The Seed</a>
+          <a href="#chapter-kolhu" class="editorial-link hover:text-forest transition-colors">The Kolhu</a>
+          <a href="#chapter-kitchen" class="editorial-link hover:text-forest transition-colors">Culinary</a>
+          <a href="#chapter-proof" class="editorial-link hover:text-forest transition-colors">Purity</a>
+          <a href="#faq" class="editorial-link hover:text-forest transition-colors">FAQ</a>
+        </nav>
+
+        <!-- Right: Order on WhatsApp CTA + Mobile Toggle -->
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+          <a
+            href="#reserve"
+            class="inline-flex items-center gap-1.5 sm:gap-2 whitespace-nowrap rounded-full bg-forest px-3 sm:px-4 lg:px-5 py-2 sm:py-2.5 text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.08em] sm:tracking-[0.16em] text-canvas shadow-sm transition-all duration-300 hover:bg-forest-dark"
+          >
+            <iconify-icon icon="mdi:whatsapp" class="text-sm sm:text-base text-whatsapp"></iconify-icon>
+            <span>Order on WhatsApp</span>
+          </a>
+
+          <button
+            id="mobile-menu-toggle"
+            type="button"
+            class="md:hidden flex h-9 w-9 sm:h-10 sm:w-10 shrink-0 items-center justify-center rounded-lg border border-hairline text-forest"
+            aria-label="Toggle Navigation Menu"
+          >
+            <iconify-icon icon="lucide:menu" class="text-xl"></iconify-icon>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" class="hidden border-t border-hairline bg-surface px-6 py-5 md:hidden">
+        <nav class="flex flex-col gap-3 text-xs uppercase tracking-[0.18em] text-forest">
+          <a href="#chapter-soil" class="mobile-link py-2 border-b border-hairline/50">The Seed</a>
+          <a href="#chapter-kolhu" class="mobile-link py-2 border-b border-hairline/50">The Kolhu</a>
+          <a href="#chapter-kitchen" class="mobile-link py-2 border-b border-hairline/50">Culinary</a>
+          <a href="#chapter-proof" class="mobile-link py-2 border-b border-hairline/50">Purity</a>
+          <a href="#faq" class="mobile-link py-2 border-b border-hairline/50">FAQ</a>
+          <a
+            href="#reserve"
+            class="mobile-link mt-2 flex items-center justify-center gap-2 rounded-full bg-forest py-3 text-xs font-semibold uppercase tracking-[0.18em] text-canvas"
+          >
+            <iconify-icon icon="mdi:whatsapp" class="text-base text-whatsapp"></iconify-icon>
+            <span>Order on WhatsApp</span>
+          </a>
+          <a
+            id="mobile-whatsapp-chat-link"
+            href="https://wa.me/919876543210?text=Namaste%20Desi%20Dhani%21%20I%20would%20like%20to%20order%20Pure%20Cold-Pressed%20Black%20Mustard%20Oil."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mobile-link flex items-center justify-center gap-2 rounded-full border border-forest/30 bg-canvas py-2.5 text-xs font-semibold uppercase tracking-[0.18em] text-forest"
+          >
+            <span>Chat Directly Now</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- PROLOGUE: THE CINEMATIC AWAKENING -->
+      <section id="hero" class="relative min-h-[92vh] lg:min-h-[96vh] flex items-center justify-center bg-[#0C150E] text-canvas overflow-hidden py-24">
+        
+        <!-- Ambient Golden Bottle Video Canvas -->
+        <div class="pointer-events-none absolute inset-0 z-0 overflow-hidden">
+          <video
+            id="hero-video-player"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="auto"
+            poster="./hero-video-poster.jpg"
+            class="h-full w-full object-cover opacity-90 transition-opacity duration-1000"
+          >
+            <source src="./hero-video.mp4" type="video/mp4" />
+          </video>
+          <div class="absolute inset-0 bg-gradient-to-r from-[#0C150E]/90 via-[#0C150E]/40 to-transparent"></div>
+          <div class="absolute inset-0 bg-gradient-to-b from-[#0C150E]/75 via-transparent to-[#0C150E]/90"></div>
+          <div class="paper-grain absolute inset-0 opacity-15"></div>
+        </div>
+
+        <!-- HERO CONTENT CONTAINER -->
+        <div class="relative z-10 mx-auto w-full max-w-7xl px-6 sm:px-10 lg:px-14">
+          <div class="max-w-2xl fade-in-entry py-8">
+            <h1 class="font-editorial text-6xl sm:text-8xl lg:text-9xl font-light leading-[0.92] tracking-tight text-canvas mb-6">
+              Gaon Ki <br />
+              <span class="italic font-light text-mustard-light">Shuddhta.</span>
+            </h1>
+
+            <p class="text-sm sm:text-base lg:text-lg text-canvas/75 font-light leading-relaxed max-w-lg mb-10">
+              Pure single-origin black mustard (काली सरसों), pressed cold in generational neem-wood churns &bull; <span class="font-devanagari text-mustard-light font-normal">गाँव की शुद्धता, हर बूँद में।</span>
+            </p>
+
+            <div class="flex items-center gap-6">
+              <a
+                href="#chapter-soil"
+                class="inline-flex items-center gap-3.5 rounded-full bg-mustard px-10 py-4 text-xs font-semibold uppercase tracking-[0.22em] text-forest-dark shadow-2xl transition-all duration-300 hover:bg-mustard-light hover:-translate-y-0.5"
+              >
+                <span>Experience The Story</span>
+                <iconify-icon icon="lucide:arrow-down" class="text-sm"></iconify-icon>
+              </a>
+
+              <a
+                href="#reserve"
+                class="editorial-link text-xs uppercase tracking-[0.2em] text-canvas/75 hover:text-canvas transition-colors py-1"
+              >
+                Reserve Batch &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+
+        
+      </section>
+
+      <!-- CHAPTER 01: THE SOIL & THE SEED (धरा और बीज) -->
+      <section id="chapter-soil" class="py-24 sm:py-32 border-b border-hairline relative overflow-hidden bg-canvas">
+        <div class="mx-auto max-w-6xl px-6 sm:px-10">
+          
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            
+            <!-- Left Editorial Image (Heirloom Seeds in Farmer Hands) -->
+            <div class="lg:col-span-6 fade-in-entry relative group">
+              <div class="overflow-hidden rounded-2xl border border-hairline shadow-xl relative aspect-[4/3] bg-surface">
+                <img
+                  src="./story-soil-seed.jpg"
+                  alt="Heirloom Black Mustard Seeds held in Indian farmer hands under golden village sunrise"
+                  class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  loading="lazy"
+                />
+                
+              </div>
+              <div class="absolute -bottom-4 -right-4 w-24 h-24 border-b-2 border-r-2 border-mustard/40 -z-10 rounded-br-2xl"></div>
+            </div>
+
+            <!-- Right Story & Interactive Seed Lens -->
+            <div class="lg:col-span-6 fade-in-entry space-y-6">
+              <div>
+                <h2 class="font-editorial text-4xl sm:text-5xl font-medium text-forest leading-[1.08] mb-4">
+                  Unhybridized. <br />
+                  Sun-Cured on Earthen Terraces.
+                </h2>
+                <p class="text-sm sm:text-base text-earth font-light leading-relaxed">
+                  While industrial mills choose genetically modified seeds for rapid oil yield, Desi Dhani exclusively preserves ancestral Indian black mustard (<span class="font-devanagari text-forest font-medium">काली सरसों</span>). Naturally sun-dried on village clay patios with zero chemical fumigation.
+                </p>
+              </div>
+
+              <!-- Interactive Seed Purity Switcher -->
+              <div class="border border-hairline bg-surface/50 p-6 rounded-xl space-y-4">
+                <div class="flex items-center justify-between border-b border-hairline/60 pb-3">
+                  <span class="text-xs uppercase tracking-wider font-semibold text-forest">Interactive Seed Comparison</span>
+                  <div class="inline-flex p-1 rounded-full bg-canvas border border-hairline text-[10px] font-semibold">
+                    <button id="toggle-seed-native" type="button" class="px-3 py-1 rounded-full bg-forest text-canvas shadow-sm">Native Black</button>
+                    <button id="toggle-seed-hybrid" type="button" class="px-3 py-1 rounded-full text-earth hover:text-forest">Hybrid Commercial</button>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4 text-xs">
+                  <div>
+                    <span class="text-[10px] uppercase tracking-wider text-earth/80 block font-mono">Natural Sinigrin (Jhaanjh)</span>
+                    <strong id="seed-metric-potency" class="text-sm font-editorial text-forest font-semibold block mt-1">High Natural Pungency</strong>
+                    <span id="seed-desc-potency" class="text-[11px] text-earth font-light block mt-0.5">Rich in authentic volatile oils</span>
+                  </div>
+                  <div>
+                    <span class="text-[10px] uppercase tracking-wider text-earth/80 block font-mono">Drying Technique</span>
+                    <strong id="seed-metric-drying" class="text-sm font-editorial text-forest font-semibold block mt-1">Natural Earthen Patios</strong>
+                    <span id="seed-desc-drying" class="text-[11px] text-earth font-light block mt-0.5">Zero ethylene storage gas</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- CHAPTER 02: THE SACRED NEEM CHURN (नीम की घाणी) -->
+      <section id="chapter-kolhu" class="py-24 sm:py-32 border-b border-hairline bg-surface/30 relative overflow-hidden">
+        <div class="mx-auto max-w-6xl px-6 sm:px-10">
+          
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            
+            <!-- Left Story & Interactive Kolhu Speed Simulator -->
+            <div class="lg:col-span-6 order-2 lg:order-1 fade-in-entry space-y-6">
+              <div>
+                <h2 class="font-editorial text-4xl sm:text-5xl font-medium text-forest leading-[1.08] mb-4">
+                  The Traditional Wood Churn.
+                </h2>
+                <p class="text-sm sm:text-base text-earth font-light leading-relaxed">
+                  Speed destroys living oil. Modern high-speed steel expellers generate intense friction heat that scorches natural nutrients. Our seasoned neem-wood churn turns slowly and naturally cool &mdash; preserving living enzymes and authentic aroma.
+                </p>
+              </div>
+
+              <!-- Interactive Extraction Method Comparison -->
+              <div class="border border-forest/20 bg-canvas p-6 sm:p-8 rounded-xl shadow-sm space-y-6">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <span class="text-xs uppercase tracking-wider font-semibold text-forest block">Extraction Comparison</span>
+                    <span class="text-[11px] text-earth font-light">Interactive process comparison</span>
+                  </div>
+                  <div class="inline-flex p-1 rounded-full bg-surface border border-hairline text-[10px] font-semibold">
+                    <button id="toggle-method-wood" type="button" class="px-3 py-1 rounded-full bg-forest text-canvas shadow-sm transition-all">Lakdi Ghani</button>
+                    <button id="toggle-method-machine" type="button" class="px-3 py-1 rounded-full text-earth hover:text-forest transition-all">Steel Machine</button>
+                  </div>
+                </div>
+
+                <!-- Process Banner -->
+                <div id="sim-method-card" class="p-4 rounded-xl border border-emerald-200 bg-emerald-50/50 transition-all">
+                  <div class="flex items-center justify-between">
+                    <span id="sim-method-name" class="font-editorial text-base font-semibold text-forest">Ancestral Neem-Wood Churn (लकड़ी घाणी)</span>
+                    <span id="sim-method-badge" class="px-2.5 py-0.5 rounded-full text-[10px] font-mono uppercase tracking-wider font-semibold bg-emerald-100 text-emerald-900 border border-emerald-300">Living Oil</span>
+                  </div>
+                  <p id="sim-method-desc" class="text-xs text-earth font-light mt-1.5 leading-relaxed">
+                    Slow circular rotation without artificial heat. Protects natural volatile aroma, delicate antioxidants, and living enzymes.
+                  </p>
+                </div>
+
+                <!-- Dynamic Live Indicators -->
+                <div class="grid grid-cols-3 gap-3 border-t border-hairline/60 pt-4 text-center">
+                  <div class="p-3 bg-surface/60 rounded-lg">
+                    <span class="text-[10px] uppercase font-mono text-earth block">Extraction Heat</span>
+                    <strong id="sim-temp" class="text-sm sm:text-base font-editorial text-forest font-bold block mt-1">Naturally Cool</strong>
+                    <span id="sim-temp-lbl" class="text-[9px] text-emerald-700 block font-medium">Zero Friction Burn</span>
+                  </div>
+                  <div class="p-3 bg-surface/60 rounded-lg">
+                    <span class="text-[10px] uppercase font-mono text-earth block">Living Nutrients</span>
+                    <strong id="sim-vite" class="text-sm sm:text-base font-editorial text-forest font-bold block mt-1">Fully Preserved</strong>
+                    <span id="sim-vite-lbl" class="text-[9px] text-emerald-700 block font-medium">Natural Tocopherols</span>
+                  </div>
+                  <div class="p-3 bg-surface/60 rounded-lg">
+                    <span class="text-[10px] uppercase font-mono text-earth block">Pungency &amp; Aroma</span>
+                    <strong id="sim-aroma" class="text-sm sm:text-base font-editorial text-forest font-bold block mt-1">Village Jhaanjh</strong>
+                    <span id="sim-aroma-lbl" class="text-[9px] text-emerald-700 block font-medium">Authentic &amp; Pure</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Right Editorial Image (Neem Kolhu Trickling Golden Stream) -->
+            <div class="lg:col-span-6 order-1 lg:order-2 fade-in-entry relative group">
+              <div class="overflow-hidden rounded-2xl border border-hairline shadow-xl relative aspect-[4/3] bg-surface">
+                <img
+                  src="./story-neem-kolhu.jpg"
+                  alt="Traditional Neem Wood Kolhu trickling golden freshly pressed mustard oil into a hammered brass vessel in traditional village courtyard"
+                  class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  loading="lazy"
+                />
+                
+              </div>
+              <div class="absolute -top-4 -left-4 w-24 h-24 border-t-2 border-l-2 border-mustard/40 -z-10 rounded-tl-2xl"></div>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- CHAPTER 03: THE 48-HOUR REST (अमृत धारा) -->
+      <section id="chapter-drip" class="py-24 sm:py-32 border-b border-hairline bg-canvas relative overflow-hidden">
+        <div class="mx-auto max-w-5xl px-6 sm:px-10">
+          
+          <div class="text-center max-w-2xl mx-auto mb-14 fade-in-entry">
+            <h2 class="font-editorial text-4xl sm:text-5xl font-medium text-forest leading-tight mb-4">
+              Gravity. Muslin. Zero Chemicals.
+            </h2>
+            <p class="text-sm sm:text-base text-earth font-light leading-relaxed">
+              Industrial refineries bleach with acid-activated clay and chemical hexane. We let nature work: the fresh press rests for 48 hours to naturally settle seed particles through layers of hand-spun cotton muslin.
+            </p>
+          </div>
+
+          <!-- Interactive 3-Stage Progression Timeline -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 fade-in-entry">
+            
+            <div class="p-8 rounded-xl border border-hairline bg-surface/40 hover:border-forest/50 transition-all">
+              <h3 class="font-editorial text-2xl font-semibold text-forest mb-2">The Raw Kolhu Press</h3>
+              <p class="text-xs text-earth font-light leading-relaxed">
+                Golden-amber nectar emerges fresh from the wooden spout, brimming with natural tocopherols and raw seed vitality.
+              </p>
+            </div>
+
+            <div class="p-8 rounded-xl border border-forest bg-surface-card shadow-sm transition-all relative">
+              <div class="absolute -top-3 right-6 bg-forest text-canvas px-3 py-0.5 rounded-full text-[9px] font-mono tracking-widest uppercase font-semibold">
+                Natural Rest
+              </div>
+              <h3 class="font-editorial text-2xl font-semibold text-forest mb-2">Gravitational Settling</h3>
+              <p class="text-xs text-earth font-light leading-relaxed">
+                Untouched in resting vats. Pure gravity gently pulls heavier seed sediments to the bottom without high-speed centrifugal force.
+              </p>
+            </div>
+
+            <div class="p-8 rounded-xl border border-hairline bg-surface/40 hover:border-forest/50 transition-all">
+              <h3 class="font-editorial text-2xl font-semibold text-forest mb-2">Cotton Muslin Sealing</h3>
+              <p class="text-xs text-earth font-light leading-relaxed">
+                Filtered slowly through double-weave cotton muslin cloth and hand-sealed directly at the village mill for delivery.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- CHAPTER 04: THE CULINARY SOUL (स्वाद और तीखापन) -->
+      <section id="chapter-kitchen" class="py-24 sm:py-32 border-b border-hairline bg-surface/30 relative overflow-hidden">
+        <div class="mx-auto max-w-6xl px-6 sm:px-10">
+          
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            
+            <!-- Left Editorial Culinary Image (Golden Mustard Oil blooming spices in hot brass kadhai) -->
+            <div class="lg:col-span-6 fade-in-entry relative group">
+              <div class="overflow-hidden rounded-2xl border border-hairline shadow-xl relative aspect-[4/3] bg-surface">
+                <img
+                  src="./story-tadka-culinary.jpg"
+                  alt="Glossy stream of cold-pressed mustard oil poured into a vintage brass kadhai with crackling spices and aromatic steam"
+                  class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  loading="lazy"
+                />
+                
+              </div>
+              <div class="absolute -bottom-4 -left-4 w-24 h-24 border-b-2 border-l-2 border-mustard/40 -z-10 rounded-bl-2xl"></div>
+            </div>
+
+            <!-- Right Story & Interactive Culinary Touchpoints -->
+            <div class="lg:col-span-6 fade-in-entry space-y-6">
+              <div>
+                <h2 class="font-editorial text-4xl sm:text-5xl font-medium text-forest leading-[1.08] mb-4">
+                  Authentic Jhaanjh. <br />
+                  Not Scorched Chemical Burn.
+                </h2>
+                <p class="text-sm sm:text-base text-earth font-light leading-relaxed">
+                  True Indian kachi ghani is revered for its natural pungency (<span class="font-devanagari text-forest font-medium">झाँझ</span>) — an invigorating, clean aroma that blooms fine spices without acrid, eye-stinging bitterness.
+                </p>
+              </div>
+
+              <!-- Interactive 3-Pillar Tab Switcher -->
+              <div class="space-y-3" role="tablist">
+                
+                <div class="culinary-acc-item active border border-forest bg-surface-card p-5 rounded-xl transition-all cursor-pointer" data-culinary="tadka">
+                  <div class="flex items-center justify-between">
+                    <span class="text-xs uppercase tracking-wider font-semibold text-forest flex items-center gap-2">
+                      <iconify-icon icon="lucide:flame" class="text-mustard text-sm"></iconify-icon>
+                      The Clean Tadka Bloom
+                    </span>
+                    <span class="text-xs text-mustard font-mono font-bold">Heat Stable</span>
+                  </div>
+                  <p class="text-xs text-earth font-light mt-2 leading-relaxed">
+                    Naturally heat-stable. Blooms jeera, hing, and methi with deep rustic aroma and zero burnt bitter fumes.
+                  </p>
+                </div>
+
+                <div class="culinary-acc-item border border-hairline bg-canvas p-5 rounded-xl hover:border-forest/40 transition-all cursor-pointer" data-culinary="pickle">
+                  <div class="flex items-center justify-between">
+                    <span class="text-xs uppercase tracking-wider font-semibold text-forest flex items-center gap-2">
+                      <iconify-icon icon="lucide:shield-check" class="text-mustard text-sm"></iconify-icon>
+                      Grandmother's Achaar
+                    </span>
+                    <span class="text-xs text-mustard font-mono font-bold">100% Raw</span>
+                  </div>
+                  <p class="text-xs text-earth font-light mt-2 leading-relaxed hidden">
+                    Natural glucosinolates act as organic antimicrobial agents, curing grandfather mango &amp; chili pickle recipes under the Indian sun for years.
+                  </p>
+                </div>
+
+                <div class="culinary-acc-item border border-hairline bg-canvas p-5 rounded-xl hover:border-forest/40 transition-all cursor-pointer" data-culinary="ayurveda">
+                  <div class="flex items-center justify-between">
+                    <span class="text-xs uppercase tracking-wider font-semibold text-forest flex items-center gap-2">
+                      <iconify-icon icon="lucide:heart-pulse" class="text-mustard text-sm"></iconify-icon>
+                      Ayurvedic Abhyanga
+                    </span>
+                    <span class="text-xs text-mustard font-mono font-bold">Ushna</span>
+                  </div>
+                  <p class="text-xs text-earth font-light mt-2 leading-relaxed hidden">
+                    Celebrated in Charaka Samhita for its Ushna (warming) potency, stimulating lymphatic circulation and soothing winter joint stiffness.
+                  </p>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- CHAPTER 05: THE PROOF (प्रमाण) -->
+      <section id="chapter-proof" class="py-24 sm:py-32 border-b border-hairline bg-canvas relative overflow-hidden">
+        <div class="mx-auto max-w-5xl px-6 sm:px-10">
+          
+          <div class="text-center max-w-2xl mx-auto mb-14 fade-in-entry">
+            <h2 class="font-editorial text-4xl sm:text-5xl font-medium text-forest leading-tight mb-3">
+              शुद्धता का संकल्प
+            </h2>
+            <p class="text-sm text-earth font-light">
+              Four timeless pillars of unadulterated cold-pressed black mustard oil.
+            </p>
+          </div>
+
+          <!-- 4 Purity Promise Pillars -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 fade-in-entry">
+            <div class="border border-hairline bg-surface/40 p-6 sm:p-8 text-center rounded-xl hover:border-forest/40 transition-all hover:bg-canvas">
+              <div class="h-12 w-12 rounded-full bg-forest/10 text-forest mx-auto flex items-center justify-center mb-4 text-xl">
+                <iconify-icon icon="lucide:seedling"></iconify-icon>
+              </div>
+              <h3 class="font-editorial text-xl font-semibold text-forest block">Pure Black Mustard</h3>
+              <span class="text-xs font-semibold uppercase tracking-wider text-mustard block mt-1">Single-Origin Seed</span>
+              <p class="text-xs text-earth/80 font-light mt-2 leading-relaxed">Ancestral unhybridized seed. Zero blending with filler oils or synthetic additives.</p>
+            </div>
+
+            <div class="border border-hairline bg-surface/40 p-6 sm:p-8 text-center rounded-xl hover:border-forest/40 transition-all hover:bg-canvas">
+              <div class="h-12 w-12 rounded-full bg-forest/10 text-forest mx-auto flex items-center justify-center mb-4 text-xl">
+                <iconify-icon icon="lucide:disc"></iconify-icon>
+              </div>
+              <h3 class="font-editorial text-xl font-semibold text-forest block">Neem-Wood Ghani</h3>
+              <span class="text-xs font-semibold uppercase tracking-wider text-mustard block mt-1">True Cold Press</span>
+              <p class="text-xs text-earth/80 font-light mt-2 leading-relaxed">Slow wooden churn extraction. Naturally cool, keeping living vitamins intact.</p>
+            </div>
+
+            <div class="border border-hairline bg-surface/40 p-6 sm:p-8 text-center rounded-xl hover:border-forest/40 transition-all hover:bg-canvas">
+              <div class="h-12 w-12 rounded-full bg-forest/10 text-forest mx-auto flex items-center justify-center mb-4 text-xl">
+                <iconify-icon icon="lucide:sparkles"></iconify-icon>
+              </div>
+              <h3 class="font-editorial text-xl font-semibold text-forest block">Zero Chemicals</h3>
+              <span class="text-xs font-semibold uppercase tracking-wider text-mustard block mt-1">Cotton Muslin Filter</span>
+              <p class="text-xs text-earth/80 font-light mt-2 leading-relaxed">No hexane, no bleaching, no artificial additives. Raw village purity.</p>
+            </div>
+
+            <div class="border border-hairline bg-surface/40 p-6 sm:p-8 text-center rounded-xl hover:border-forest/40 transition-all hover:bg-canvas">
+              <div class="h-12 w-12 rounded-full bg-forest/10 text-forest mx-auto flex items-center justify-center mb-4 text-xl">
+                <iconify-icon icon="lucide:flame"></iconify-icon>
+              </div>
+              <h3 class="font-editorial text-xl font-semibold text-forest block">Natural Stability</h3>
+              <span class="text-xs font-semibold uppercase tracking-wider text-mustard block mt-1">Culinary Heritage</span>
+              <p class="text-xs text-earth/80 font-light mt-2 leading-relaxed">Naturally heat-stable for everyday Indian tadkas, pan-frying, and pickles.</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- FRESH HARVEST ORDERING VIA WHATSAPP (सीधे घाणी से) -->
+      <section id="reserve" class="py-24 sm:py-32 bg-surface/40 relative">
+        <div class="mx-auto max-w-4xl px-6 sm:px-10">
+          
+          <div class="fade-in-entry text-center mb-12">
+            <h2 class="font-editorial text-4xl sm:text-5xl font-medium text-forest">
+              Order on WhatsApp
+            </h2>
+            <p class="mt-2 text-sm text-earth max-w-lg mx-auto font-light">
+              Choose your pack below and tap to chat with us on WhatsApp. We&rsquo;ll confirm availability, delivery details, and payment directly in chat.
+            </p>
+          </div>
+
+          <!-- WhatsApp Order Card -->
+          <div class="fade-in-entry bg-canvas border border-hairline p-6 sm:p-10 rounded-2xl shadow-sm space-y-8">
+            
+            <!-- Step 1: Pack Selector -->
+            <div>
+              <p class="text-[11px] uppercase tracking-[0.2em] font-semibold text-earth mb-3">1. Choose Your Pack</p>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4" id="tier-selector">
+                <button
+                  type="button"
+                  data-tier="single"
+                  data-label="Single Bottle (1000 ML / 1 Litre)"
+                  data-price="350"
+                  data-litres="1"
+                  class="tier-btn active text-left p-5 rounded-xl border border-forest bg-surface/80 transition-all cursor-pointer"
+                >
+                  <span class="text-[10px] uppercase font-bold tracking-widest text-mustard block">Single Bottle</span>
+                  <span class="font-editorial text-xl lg:text-2xl font-bold text-forest block mt-1 whitespace-nowrap">1000 ML &bull; &#8377;350</span>
+                  <span class="text-xs text-earth/80 block mt-1">1 Litre &bull; Kitchen testing</span>
+                </button>
+
+                <button
+                  type="button"
+                  data-tier="duo"
+                  data-label="Kitchen Duo (2 × 1000 ML)"
+                  data-price="680"
+                  data-litres="2"
+                  class="tier-btn text-left p-5 rounded-xl border border-hairline hover:border-forest/50 transition-all cursor-pointer"
+                >
+                  <span class="text-[10px] uppercase font-bold tracking-widest text-mustard block">Kitchen Duo</span>
+                  <span class="font-editorial text-xl lg:text-2xl font-bold text-forest block mt-1 whitespace-nowrap">2 &times; 1000 ML &bull; &#8377;680</span>
+                  <span class="text-xs text-earth/80 block mt-1">2 Litres &bull; Daily cooking</span>
+                </button>
+
+                <button
+                  type="button"
+                  data-tier="crate"
+                  data-label="Family Pack (4 × 1000 ML)"
+                  data-price="1350"
+                  data-litres="4"
+                  class="tier-btn text-left p-5 rounded-xl border border-hairline hover:border-forest/50 transition-all cursor-pointer"
+                >
+                  <span class="text-[10px] uppercase font-bold tracking-widest text-mustard block">Family Pack</span>
+                  <span class="font-editorial text-xl lg:text-2xl font-bold text-forest block mt-1 whitespace-nowrap">4 &times; 1000 ML &bull; &#8377;1350</span>
+                  <span class="text-xs text-earth/80 block mt-1">4 Litres &bull; Seasonal stock</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Step 2: Quantity & Order Total -->
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-y border-hairline/80 py-5">
+              <div class="flex items-center justify-between sm:justify-start gap-4">
+                <span class="text-[11px] uppercase tracking-[0.2em] font-semibold text-earth">2. Quantity</span>
+                <div class="inline-flex items-center rounded-full border border-hairline bg-surface/60">
+                  <button
+                    id="qty-minus"
+                    type="button"
+                    aria-label="Decrease quantity"
+                    class="h-10 w-10 flex items-center justify-center text-forest text-lg font-medium hover:bg-surface rounded-l-full transition-colors"
+                  >&minus;</button>
+                  <span id="qty-value" class="w-10 text-center text-sm font-semibold text-forest select-none">1</span>
+                  <button
+                    id="qty-plus"
+                    type="button"
+                    aria-label="Increase quantity"
+                    class="h-10 w-10 flex items-center justify-center text-forest text-lg font-medium hover:bg-surface rounded-r-full transition-colors"
+                  >+</button>
+                </div>
+              </div>
+
+              <div class="flex items-baseline justify-between sm:justify-end gap-3">
+                <span id="summary-volume" class="text-xs text-earth font-light">1 Litre total</span>
+                <span class="font-editorial text-3xl font-bold text-forest" id="summary-total">&#8377;350</span>
+              </div>
+            </div>
+
+            <!-- Optional Details Before Redirecting -->
+            <form id="reservation-form" novalidate class="space-y-4">
+              <p class="text-[11px] uppercase tracking-[0.2em] font-semibold text-earth">
+                3. Quick Details <span class="normal-case tracking-normal font-normal text-earth/75">(optional &mdash; or share them in WhatsApp chat)</span>
+              </p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <input
+                    id="name"
+                    name="name"
+                    type="text"
+                    placeholder="Your Name"
+                    class="w-full border border-hairline bg-canvas px-4 py-3 text-sm text-forest placeholder:text-earth/60 focus:border-forest focus:outline-none rounded-lg"
+                  />
+                </div>
+                <div>
+                  <input
+                    id="city"
+                    name="city"
+                    type="text"
+                    placeholder="City / Area"
+                    class="w-full border border-hairline bg-canvas px-4 py-3 text-sm text-forest placeholder:text-earth/60 focus:border-forest focus:outline-none rounded-lg"
+                  />
+                </div>
+              </div>
+              <div>
+                <input
+                  id="order-note"
+                  name="note"
+                  type="text"
+                  placeholder="Any note or question? (e.g., preferred delivery time)"
+                  class="w-full border border-hairline bg-canvas px-4 py-3 text-sm text-forest placeholder:text-earth/60 focus:border-forest focus:outline-none rounded-lg"
+                />
+              </div>
+
+              <!-- Live Message Preview -->
+              <div class="rounded-xl border border-hairline bg-surface/60 p-4">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.18em] text-forest">
+                    <iconify-icon icon="mdi:whatsapp" class="text-sm text-emerald-700"></iconify-icon>
+                    Pre-filled WhatsApp Message
+                  </span>
+                  <button
+                    id="copy-wa-message"
+                    type="button"
+                    class="text-[10px] font-semibold uppercase tracking-[0.15em] text-earth hover:text-forest transition-colors"
+                  >
+                    Copy
+                  </button>
+                </div>
+                <pre id="wa-message-preview" class="whitespace-pre-wrap font-sans text-xs text-ink-soft leading-relaxed"></pre>
+              </div>
+
+              <!-- Feedback Banner (shown after click with fallback link) -->
+              <div id="form-feedback-banner" class="hidden rounded-xl border border-emerald-200 bg-emerald-50/70 p-4 text-xs text-emerald-900 leading-relaxed"></div>
+
+              <!-- Primary WhatsApp Redirect Button -->
+              <button
+                id="reserve-submit-btn"
+                type="submit"
+                class="w-full bg-emerald-700 hover:bg-emerald-800 text-canvas py-4 px-6 text-xs font-semibold uppercase tracking-[0.2em] transition-colors rounded-full flex items-center justify-center gap-2.5 shadow-md"
+              >
+                <iconify-icon icon="mdi:whatsapp" class="text-xl"></iconify-icon>
+                <span id="submit-text">Continue on WhatsApp</span>
+                <iconify-icon icon="lucide:arrow-right" class="text-sm"></iconify-icon>
+              </button>
+
+              <!-- Direct Anchor Fallback -->
+              <p class="text-center text-[11px] text-earth font-light">
+                Prefer a plain greeting?
+                <a
+                  id="whatsapp-order-link"
+                  href="https://wa.me/919876543210?text=Namaste%20Desi%20Dhani%21%20I%20would%20like%20to%20chat%20about%20Pure%20Cold-Pressed%20Black%20Mustard%20Oil."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="font-medium text-forest underline underline-offset-4 hover:text-mustard transition-colors"
+                >
+                  Open WhatsApp chat directly &rarr;
+                </a>
+              </p>
+            </form>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- CHAPTER 07: CLARITY (FAQ) -->
+      <section id="faq" class="py-24 sm:py-32 border-b border-hairline bg-canvas">
+        <div class="mx-auto max-w-3xl px-6 sm:px-10">
+          
+          <div class="text-center mb-12 fade-in-entry">
+            <h2 class="font-editorial text-3xl sm:text-4xl font-medium text-forest">
+              Quick Questions
+            </h2>
+          </div>
+
+          <div class="space-y-3">
+            <details class="group border border-hairline bg-surface/30 p-5 rounded-xl transition-colors">
+              <summary class="flex items-center justify-between cursor-pointer font-editorial text-lg font-medium text-forest list-none">
+                <span>What gives Desi Dhani its authentic aroma and natural pungency?</span>
+                <span class="faq-icon text-mustard text-xl font-light transition-transform duration-300">+</span>
+              </summary>
+              <div class="mt-3 text-xs text-earth leading-relaxed font-light pt-2 border-t border-hairline/60">
+                Heirloom black mustard seeds (<span class="font-devanagari text-forest">काली सरसों</span>) cold-pressed slowly in traditional neem-wood churns preserve natural sinigrin, giving the oil its authentic traditional aroma (jhaanjh) without burnt machine harshness.
+              </div>
+            </details>
+
+            <details class="group border border-hairline bg-surface/30 p-5 rounded-xl transition-colors">
+              <summary class="flex items-center justify-between cursor-pointer font-editorial text-lg font-medium text-forest list-none">
+                <span>Can this oil be used for high-heat cooking and daily tadka?</span>
+                <span class="faq-icon text-mustard text-xl font-light transition-transform duration-300">+</span>
+              </summary>
+              <div class="mt-3 text-xs text-earth leading-relaxed font-light pt-2 border-t border-hairline/60">
+                Yes. Naturally cold-pressed black mustard oil is exceptionally heat-stable. It blooms spices with authentic kachi ghani aroma and is ideal for daily tadkas, roasting, and pickling.
+              </div>
+            </details>
+
+            <details class="group border border-hairline bg-surface/30 p-5 rounded-xl transition-colors">
+              <summary class="flex items-center justify-between cursor-pointer font-editorial text-lg font-medium text-forest list-none">
+                <span>Is natural sediment at the bottom normal?</span>
+                <span class="faq-icon text-mustard text-xl font-light transition-transform duration-300">+</span>
+              </summary>
+              <div class="mt-3 text-xs text-earth leading-relaxed font-light pt-2 border-t border-hairline/60">
+                Yes. We filter only through natural cotton muslin cloth without chemical bleaching. Fine seed particles settle naturally and are the hallmark of unadulterated cold-pressed oil.
+              </div>
+            </details>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-forest-dark text-canvas/80 pt-14 pb-24 lg:py-16 border-t border-canvas/10">
+      <div class="mx-auto max-w-7xl px-6 sm:px-10 lg:px-14 lg:pr-24 flex flex-col lg:flex-row items-center justify-between gap-6 lg:gap-8 text-xs">
+        <div class="flex items-center gap-3 shrink-0">
+          <img src="./dd-monogram.png" alt="Desi Dhani Seal" class="h-9 w-9 rounded-full bg-canvas p-0.5 object-contain" />
+          <span class="font-editorial text-xl font-semibold uppercase tracking-wider text-canvas whitespace-nowrap">Desi Dhani</span>
+          <span class="text-mustard-light whitespace-nowrap">&bull; Lakdi Ghani</span>
+        </div>
+        <p class="text-[11px] text-canvas/60 font-light text-center max-w-sm">
+          Generational village farms &bull; Pure Cold-Pressed Black Mustard Oil (काली सरसों) &bull; Traditional Lakdi Ghani
+        </p>
+        <div class="flex flex-col sm:flex-row items-center gap-4 shrink-0">
+          <a
+            id="footer-whatsapp-link"
+            href="https://wa.me/919876543210?text=Namaste%20Desi%20Dhani%21%20I%20would%20like%20to%20order%20Pure%20Cold-Pressed%20Black%20Mustard%20Oil."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-canvas/20 px-4 py-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-canvas hover:border-whatsapp hover:text-whatsapp transition-colors"
+          >
+            <iconify-icon icon="mdi:whatsapp" class="text-base text-whatsapp"></iconify-icon>
+            <span>Chat on WhatsApp</span>
+          </a>
+          <span class="text-[11px] font-mono text-canvas/50 whitespace-nowrap">&copy; 2026 Desi Dhani</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP CHAT BUTTON -->
+    <a
+      id="floating-whatsapp-btn"
+      href="https://wa.me/919876543210?text=Namaste%20Desi%20Dhani%21%20I%20would%20like%20to%20order%20Pure%20Cold-Pressed%20Black%20Mustard%20Oil."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat with Desi Dhani on WhatsApp"
+      class="wa-float-btn fixed bottom-6 right-6 z-50 inline-flex items-center justify-center rounded-full bg-whatsapp text-white px-4 h-14 shadow-xl shadow-black/20 transition-all duration-300 hover:bg-whatsapp-dark hover:scale-[1.03] focus:outline-none focus:ring-4 focus:ring-whatsapp/40"
+    >
+      <span class="wa-float-label hidden sm:inline-block text-xs font-semibold uppercase tracking-[0.14em]">
+        Chat to Order
+      </span>
+      <iconify-icon icon="mdi:whatsapp" class="text-3xl leading-none"></iconify-icon>
+    </a>
+
+    <script>
+      // 0. WhatsApp Ordering Configuration
+      // Replace this with your real WhatsApp number (country code + digits only, no '+' or spaces)
+      const WHATSAPP_NUMBER = '919876543210';
+
+      function buildWhatsAppUrl(message) {
+        return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      }
+
+      const defaultChatMessage =
+        'Namaste Desi Dhani! I would like to know more / place an order for Pure Cold-Pressed Black Mustard Oil (1000 ML • ₹350).';
+      ['floating-whatsapp-btn', 'footer-whatsapp-link', 'mobile-whatsapp-chat-link'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = buildWhatsAppUrl(defaultChatMessage);
+      });
+
+      // 1. Mobile Menu Drawer
+      const mobileToggle = document.getElementById('mobile-menu-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (mobileToggle && mobileMenu) {
+        mobileToggle.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+        });
+        document.querySelectorAll('.mobile-link').forEach((link) => {
+          link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+      }
+
+      // 2. Interactive Chapter 01 Seed Toggle
+      const btnNative = document.getElementById('toggle-seed-native');
+      const btnHybrid = document.getElementById('toggle-seed-hybrid');
+      const metricPotency = document.getElementById('seed-metric-potency');
+      const descPotency = document.getElementById('seed-desc-potency');
+      const metricDrying = document.getElementById('seed-metric-drying');
+      const descDrying = document.getElementById('seed-desc-drying');
+
+      if (btnNative && btnHybrid) {
+        btnNative.addEventListener('click', () => {
+          btnNative.className = 'px-3 py-1 rounded-full bg-forest text-canvas shadow-sm';
+          btnHybrid.className = 'px-3 py-1 rounded-full text-earth hover:text-forest';
+          metricPotency.textContent = 'High Natural Pungency';
+          descPotency.textContent = 'Rich in authentic volatile oils';
+          metricDrying.textContent = 'Natural Earthen Patios';
+          descDrying.textContent = 'Zero ethylene storage gas';
+        });
+
+        btnHybrid.addEventListener('click', () => {
+          btnHybrid.className = 'px-3 py-1 rounded-full bg-terracotta text-canvas shadow-sm';
+          btnNative.className = 'px-3 py-1 rounded-full text-earth hover:text-forest';
+          metricPotency.textContent = 'Artificially Spiked / Weak';
+          descPotency.textContent = 'Diluted natural sinigrin enzyme';
+          metricDrying.textContent = 'Chemical Storage Silos';
+          descDrying.textContent = 'Dusted with synthetic fungicides';
+        });
+      }
+
+      // 3. Interactive Chapter 02 Kolhu Method Toggle
+      const btnWood = document.getElementById('toggle-method-wood');
+      const btnMachine = document.getElementById('toggle-method-machine');
+      const simCard = document.getElementById('sim-method-card');
+      const simName = document.getElementById('sim-method-name');
+      const simBadge = document.getElementById('sim-method-badge');
+      const simDesc = document.getElementById('sim-method-desc');
+      const simTemp = document.getElementById('sim-temp');
+      const simTempLbl = document.getElementById('sim-temp-lbl');
+      const simVite = document.getElementById('sim-vite');
+      const simViteLbl = document.getElementById('sim-vite-lbl');
+      const simAroma = document.getElementById('sim-aroma');
+      const simAromaLbl = document.getElementById('sim-aroma-lbl');
+
+      if (btnWood && btnMachine) {
+        btnWood.addEventListener('click', () => {
+          btnWood.className = 'px-3 py-1 rounded-full bg-forest text-canvas shadow-sm transition-all';
+          btnMachine.className = 'px-3 py-1 rounded-full text-earth hover:text-forest transition-all';
+          simCard.className = 'p-4 rounded-xl border border-emerald-200 bg-emerald-50/50 transition-all';
+          simName.textContent = 'Ancestral Neem-Wood Churn (लकड़ी घाणी)';
+          simBadge.className = 'px-2.5 py-0.5 rounded-full text-[10px] font-mono uppercase tracking-wider font-semibold bg-emerald-100 text-emerald-900 border border-emerald-300';
+          simBadge.textContent = 'Living Oil';
+          simDesc.textContent = 'Slow circular rotation without artificial heat. Protects natural volatile aroma, delicate antioxidants, and living enzymes.';
+          simTemp.textContent = 'Naturally Cool';
+          simTempLbl.textContent = 'Zero Friction Burn';
+          simTempLbl.className = 'text-[9px] text-emerald-700 block font-medium';
+          simVite.textContent = 'Fully Preserved';
+          simViteLbl.textContent = 'Natural Tocopherols';
+          simViteLbl.className = 'text-[9px] text-emerald-700 block font-medium';
+          simAroma.textContent = 'Village Jhaanjh';
+          simAromaLbl.textContent = 'Authentic & Pure';
+          simAromaLbl.className = 'text-[9px] text-emerald-700 block font-medium';
+        });
+
+        btnMachine.addEventListener('click', () => {
+          btnMachine.className = 'px-3 py-1 rounded-full bg-terracotta text-canvas shadow-sm transition-all';
+          btnWood.className = 'px-3 py-1 rounded-full text-earth hover:text-forest transition-all';
+          simCard.className = 'p-4 rounded-xl border border-amber-200 bg-amber-50/60 transition-all';
+          simName.textContent = 'Modern Steel Expeller';
+          simBadge.className = 'px-2.5 py-0.5 rounded-full text-[10px] font-mono uppercase tracking-wider font-semibold bg-red-100 text-red-900 border border-red-300';
+          simBadge.textContent = 'Heat Scorched';
+          simDesc.textContent = 'High-speed metal friction generates extreme heat, destroying vitamins and generating scorched chemical odors.';
+          simTemp.textContent = 'Intense Heat';
+          simTempLbl.textContent = 'Friction Scorched';
+          simTempLbl.className = 'text-[9px] text-red-700 block font-medium';
+          simVite.textContent = 'Depleted';
+          simViteLbl.textContent = 'Nutrients Degraded';
+          simViteLbl.className = 'text-[9px] text-red-700 block font-medium';
+          simAroma.textContent = 'Burnt & Acrid';
+          simAromaLbl.textContent = 'Bitter Fumes';
+          simAromaLbl.className = 'text-[9px] text-red-700 block font-medium';
+        });
+      }
+
+      // 4. Interactive Chapter 04 Culinary Switcher
+      const culinaryItems = document.querySelectorAll('.culinary-acc-item');
+      culinaryItems.forEach((item) => {
+        item.addEventListener('click', () => {
+          culinaryItems.forEach((i) => {
+            i.classList.remove('border-forest', 'bg-surface-card');
+            i.classList.add('border-hairline', 'bg-canvas');
+            const p = i.querySelector('p');
+            if (p) p.classList.add('hidden');
+          });
+          item.classList.add('border-forest', 'bg-surface-card');
+          item.classList.remove('border-hairline', 'bg-canvas');
+          const p = item.querySelector('p');
+          if (p) p.classList.remove('hidden');
+        });
+      });
+
+      // 5. Fade-in Element Observer
+      const fadeEntries = document.querySelectorAll('.fade-in-entry');
+      const fadeObserver = new IntersectionObserver((items) => {
+        items.forEach((item) => {
+          if (item.isIntersecting) {
+            item.target.classList.add('is-visible');
+            fadeObserver.unobserve(item.target);
+          }
+        });
+      }, { threshold: 0.1 });
+      fadeEntries.forEach((el) => fadeObserver.observe(el));
+
+      // 6. WhatsApp Order Builder (Pack, Quantity, Optional Details & Live Redirect)
+      const tierButtons = document.querySelectorAll('.tier-btn');
+      const qtyMinus = document.getElementById('qty-minus');
+      const qtyPlus = document.getElementById('qty-plus');
+      const qtyValue = document.getElementById('qty-value');
+      const summaryVolume = document.getElementById('summary-volume');
+      const summaryTotal = document.getElementById('summary-total');
+      const waPreview = document.getElementById('wa-message-preview');
+      const copyBtn = document.getElementById('copy-wa-message');
+      const whatsappOrderLink = document.getElementById('whatsapp-order-link');
+      const form = document.getElementById('reservation-form');
+      const nameInput = document.getElementById('name');
+      const cityInput = document.getElementById('city');
+      const noteInput = document.getElementById('order-note');
+      const feedback = document.getElementById('form-feedback-banner');
+
+      let selectedPack = {
+        label: 'Single Bottle (1000 ML / 1 Litre)',
+        price: 350,
+        litres: 1,
+      };
+      let quantity = 1;
+
+      function composeOrderMessage() {
+        const total = selectedPack.price * quantity;
+        const totalLitres = selectedPack.litres * quantity;
+        const customerName = nameInput ? nameInput.value.trim() : '';
+        const customerCity = cityInput ? cityInput.value.trim() : '';
+        const customerNote = noteInput ? noteInput.value.trim() : '';
+
+        const lines = [
+          'Namaste Desi Dhani! I would like to place an order:',
+          '',
+          'Product: Pure Cold-Pressed Black Mustard Oil (काली सरसों)',
+          `Pack: ${selectedPack.label}`,
+          `Quantity: ${quantity} (${totalLitres} Litre${totalLitres > 1 ? 's' : ''})`,
+          `Total: ₹${total}`,
+        ];
+
+        if (customerName) lines.push(`Name: ${customerName}`);
+        if (customerCity) lines.push(`City / Area: ${customerCity}`);
+        if (customerNote) lines.push(`Note: ${customerNote}`);
+
+        lines.push('', 'Please confirm availability, delivery details & payment options.');
+        return lines.join('\n');
+      }
+
+      function updateOrderUI() {
+        const total = selectedPack.price * quantity;
+        const totalLitres = selectedPack.litres * quantity;
+
+        if (qtyValue) qtyValue.textContent = String(quantity);
+        if (summaryVolume) summaryVolume.textContent = `${totalLitres} Litre${totalLitres > 1 ? 's' : ''} total`;
+        if (summaryTotal) summaryTotal.textContent = `₹${total}`;
+
+        const message = composeOrderMessage();
+        if (waPreview) waPreview.textContent = message;
+        if (whatsappOrderLink) {
+          whatsappOrderLink.href = buildWhatsAppUrl(
+            'Namaste Desi Dhani! I would like to chat about Pure Cold-Pressed Black Mustard Oil (1000 ML • ₹350).'
+          );
+        }
+      }
+
+      tierButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          tierButtons.forEach((b) => {
+            b.classList.remove('active', 'border-forest', 'bg-surface/80');
+            b.classList.add('border-hairline');
+          });
+          btn.classList.add('active', 'border-forest', 'bg-surface/80');
+          btn.classList.remove('border-hairline');
+
+          selectedPack = {
+            label: btn.dataset.label || 'Single Bottle (1000 ML / 1 Litre)',
+            price: parseInt(btn.dataset.price || '350', 10),
+            litres: parseInt(btn.dataset.litres || '1', 10),
+          };
+          updateOrderUI();
+        });
+      });
+
+      if (qtyMinus && qtyPlus) {
+        qtyMinus.addEventListener('click', () => {
+          if (quantity > 1) {
+            quantity -= 1;
+            updateOrderUI();
+          }
+        });
+        qtyPlus.addEventListener('click', () => {
+          if (quantity < 20) {
+            quantity += 1;
+            updateOrderUI();
+          }
+        });
+      }
+
+      [nameInput, cityInput, noteInput].forEach((input) => {
+        if (input) input.addEventListener('input', updateOrderUI);
+      });
+
+      if (copyBtn) {
+        copyBtn.addEventListener('click', () => {
+          const message = composeOrderMessage();
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(message).then(() => {
+              copyBtn.textContent = 'Copied!';
+              setTimeout(() => (copyBtn.textContent = 'Copy'), 1500);
+            }).catch(() => {});
+          }
+        });
+      }
+
+      if (form) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const url = buildWhatsAppUrl(composeOrderMessage());
+          window.open(url, '_blank', 'noopener,noreferrer');
+
+          if (feedback) {
+            feedback.innerHTML = '';
+            const msg = document.createTextNode('Opening WhatsApp with your pre-filled order message. If it did not open automatically, ');
+            const fallback = document.createElement('a');
+            fallback.href = url;
+            fallback.target = '_blank';
+            fallback.rel = 'noopener noreferrer';
+            fallback.className = 'font-semibold underline underline-offset-2 text-emerald-950';
+            fallback.textContent = 'tap here to open WhatsApp';
+            feedback.appendChild(msg);
+            feedback.appendChild(fallback);
+            feedback.appendChild(document.createTextNode('.'));
+            feedback.classList.remove('hidden');
+          }
+        });
+      }
+
+      // Initialize live preview & links
+      updateOrderUI();
+    </script>
+  </body>
+</html>

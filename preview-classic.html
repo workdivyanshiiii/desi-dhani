@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Desi Dhani — Cold Pressed Yellow Mustard Oil | Preview</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Noto+Serif+Devanagari:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              forest: '#254628',
+              olive: '#344A2D',
+              cream: '#F8F0DF',
+              ivory: '#FFFDF7',
+              mustard: '#D9A51B',
+              earth: '#786047',
+            },
+            fontFamily: {
+              serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+              sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+              devanagari: ['"Noto Serif Devanagari"', 'serif'],
+            },
+            boxShadow: {
+              editorial: '0 24px 60px -18px rgba(37, 70, 40, 0.14)',
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      html {
+        font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+        background-color: #F8F0DF;
+        color: #254628;
+        overflow-x: clip;
+      }
+      h1, h2, h3, h4 {
+        font-family: 'Cormorant Garamond', Georgia, serif;
+      }
+      .paper-grain {
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+      }
+      .reveal {
+        opacity: 0;
+        transform: translateY(22px);
+        transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+          transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .reveal.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      @keyframes floatSeed {
+        0%, 100% { transform: translateY(0px); opacity: 0.6; }
+        50% { transform: translateY(-7px); opacity: 0.95; }
+      }
+      .seed-float {
+        animation: floatSeed 4.8s ease-in-out infinite;
+      }
+      .bottle-stage { perspective: 1200px; }
+      .bottle-card {
+        transform-style: preserve-3d;
+        transition: transform 0.18s ease-out;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .reveal { opacity: 1; transform: none; transition: none; }
+        .seed-float { animation: none; }
+        .bottle-card { transition: none; transform: none !important; }
+      }
+    </style>
+  </head>
+  <body class="bg-cream text-forest antialiased selection:bg-forest selection:text-ivory">
+    <!-- Custom Desktop Cursor -->
+    <div
+      id="custom-cursor"
+      aria-hidden="true"
+      class="pointer-events-none fixed left-0 top-0 z-50 hidden h-5 w-5 -translate-x-1/2 -translate-y-1/2 rounded-full border border-forest/45 transition-[width,height,background-color,border-color] duration-200 md:block"
+    ></div>
+
+    <!-- Header / Navbar -->
+    <header id="site-header" class="fixed inset-x-0 top-0 z-40 py-5 transition-all duration-300">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-12">
+        <a href="#hero" class="flex items-center gap-3" aria-label="Desi Dhani Home">
+          <img
+            data-asset="monogram"
+            src="./dd-monogram.png"
+            alt="Desi Dhani monogram"
+            class="h-10 w-10 rounded-full object-contain sm:h-11 sm:w-11"
+          />
+          <img
+            data-asset="wordmark"
+            src="./desi-dhani-logo.png"
+            alt="Desi Dhani"
+            class="h-9 w-auto object-contain sm:h-10"
+          />
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden items-center gap-8 md:flex">
+          <a href="#philosophy" class="text-sm font-medium tracking-wide text-olive hover:text-forest">Philosophy</a>
+          <a href="#product" class="text-sm font-medium tracking-wide text-olive hover:text-forest">Our Product</a>
+          <a href="#roots" class="text-sm font-medium tracking-wide text-olive hover:text-forest">Our Roots</a>
+          <a href="#vision" class="text-sm font-medium tracking-wide text-olive hover:text-forest">Vision</a>
+          <a
+            href="#enquiry"
+            class="rounded-full bg-forest px-5 py-2.5 text-sm font-medium tracking-wide text-ivory transition-colors hover:bg-olive"
+          >
+            Enquire Now
+          </a>
+        </nav>
+
+        <button
+          id="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+          class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-forest/20 text-forest md:hidden"
+        >
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <div id="mobile-menu" class="hidden border-b border-forest/15 bg-cream px-6 pb-6 pt-3 md:hidden">
+        <nav class="flex flex-col gap-1">
+          <a href="#philosophy" class="mobile-link border-b border-forest/10 py-3.5 text-base font-medium text-forest">Philosophy</a>
+          <a href="#product" class="mobile-link border-b border-forest/10 py-3.5 text-base font-medium text-forest">Our Product</a>
+          <a href="#roots" class="mobile-link border-b border-forest/10 py-3.5 text-base font-medium text-forest">Our Roots</a>
+          <a href="#vision" class="mobile-link border-b border-forest/10 py-3.5 text-base font-medium text-forest">Vision</a>
+          <a
+            href="#enquiry"
+            class="mobile-link mt-4 inline-flex items-center justify-center rounded-full bg-forest px-6 py-3.5 text-sm font-medium tracking-wide text-ivory"
+          >
+            Enquire Now
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- SECTION 1: HERO -->
+      <section
+        id="hero"
+        class="paper-grain relative overflow-hidden pt-28 pb-20 sm:pt-36 sm:pb-28 lg:min-h-[92vh] lg:pt-32"
+      >
+        <div
+          aria-hidden="true"
+          class="pointer-events-none absolute -right-24 -top-24 h-[520px] w-[520px] rounded-full bg-[radial-gradient(circle,rgba(217,165,27,0.12)_0%,rgba(248,240,223,0)_72%)]"
+        ></div>
+
+        <div class="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-8 lg:px-12">
+          <div class="order-2 text-center lg:order-1 lg:col-span-6 lg:text-left">
+            <p class="reveal mb-5 inline-flex items-center gap-2.5 rounded-full border border-forest/20 bg-ivory/80 px-4 py-1.5 text-xs font-medium uppercase tracking-[0.18em] text-olive">
+              <span class="h-1.5 w-1.5 rounded-full bg-mustard"></span>
+              Rooted in Tradition. Made for Today.
+            </p>
+            <h1 class="reveal font-serif text-4xl font-semibold leading-[1.08] tracking-tight text-forest sm:text-5xl lg:text-6xl xl:text-[4.25rem]">
+              Gaon Ki Shuddhta.
+              <span class="mt-1 block italic text-olive">Har Boond Mein.</span>
+            </h1>
+            <p class="reveal mx-auto mt-6 max-w-xl text-base leading-relaxed text-earth sm:text-lg lg:mx-0">
+              Bringing you authentic, traditionally sourced goodness from the heart of our villages.
+            </p>
+            <div class="reveal mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row lg:justify-start">
+              <a
+                href="#enquiry"
+                class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-forest px-8 py-4 text-sm font-medium tracking-wider text-ivory transition-colors hover:bg-olive sm:w-auto"
+              >
+                Enquire Now &rarr;
+              </a>
+              <a
+                href="#philosophy"
+                class="inline-flex w-full items-center justify-center rounded-full border border-forest/30 bg-ivory/60 px-8 py-4 text-sm font-medium tracking-wider text-forest transition-colors hover:border-forest hover:bg-ivory sm:w-auto"
+              >
+                Discover Our Story
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive 3D-Tilt Bottle Showcase -->
+          <div class="order-1 lg:order-2 lg:col-span-6">
+            <div class="bottle-stage relative flex items-center justify-center py-4">
+              <div
+                aria-hidden="true"
+                class="pointer-events-none absolute h-[78%] w-[78%] rounded-full bg-[radial-gradient(circle,rgba(217,165,27,0.22)_0%,rgba(248,240,223,0)_70%)] blur-xl"
+              ></div>
+              <span class="seed-float pointer-events-none absolute left-[15%] top-[18%] h-2 w-2 rounded-full bg-gradient-to-br from-mustard to-earth"></span>
+              <span class="seed-float pointer-events-none absolute right-[15%] top-[36%] h-1.5 w-1.5 rounded-full bg-gradient-to-br from-mustard to-earth" style="animation-delay: 0.9s"></span>
+              <span class="seed-float pointer-events-none absolute bottom-[22%] left-[12%] h-2 w-2 rounded-full bg-gradient-to-br from-mustard to-earth" style="animation-delay: 1.5s"></span>
+
+              <div class="bottle-card relative z-10 flex flex-col items-center">
+                <img
+                  data-asset="bottle"
+                  src="./bottle-mockup.png"
+                  alt="Desi Dhani Yellow Mustard Oil 500 ML glass bottle"
+                  class="max-h-[460px] w-auto select-none object-contain drop-shadow-[0_26px_32px_rgba(37,70,40,0.22)] sm:max-h-[540px]"
+                />
+                <div aria-hidden="true" class="mt-2 h-4 w-44 rounded-full bg-forest/20 blur-md"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: OUR PHILOSOPHY -->
+      <section id="philosophy" class="bg-ivory py-24 sm:py-32">
+        <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+          <div class="grid items-center gap-14 lg:grid-cols-12 lg:gap-16">
+            <div class="reveal lg:col-span-5">
+              <div
+                class="mx-auto max-w-md border border-forest/25 bg-cream/60 p-3 shadow-editorial"
+                style="border-radius: 999px 999px 12px 12px"
+              >
+                <div
+                  class="flex flex-col items-center border border-forest/15 px-6 py-12 text-center"
+                  style="border-radius: 999px 999px 8px 8px"
+                >
+                  <img
+                    data-asset="monogram"
+                    src="./dd-monogram.png"
+                    alt="Desi Dhani monogram"
+                    class="h-24 w-24 rounded-full object-contain"
+                  />
+                  <div class="my-6 flex items-center justify-center gap-4" aria-hidden="true">
+                    <span class="h-px w-14 bg-forest/30"></span>
+                    <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+                      <g stroke="#254628" stroke-width="1.1" fill="#D9A51B">
+                        <path d="M16 14C13.5 9.5 13.5 5 16 4C18.5 5 18.5 9.5 16 14Z" transform="rotate(0 16 16)" />
+                        <path d="M16 14C13.5 9.5 13.5 5 16 4C18.5 5 18.5 9.5 16 14Z" transform="rotate(72 16 16)" />
+                        <path d="M16 14C13.5 9.5 13.5 5 16 4C18.5 5 18.5 9.5 16 14Z" transform="rotate(144 16 16)" />
+                        <path d="M16 14C13.5 9.5 13.5 5 16 4C18.5 5 18.5 9.5 16 14Z" transform="rotate(216 16 16)" />
+                        <path d="M16 14C13.5 9.5 13.5 5 16 4C18.5 5 18.5 9.5 16 14Z" transform="rotate(288 16 16)" />
+                      </g>
+                      <circle cx="16" cy="16" r="2.2" fill="#254628" />
+                    </svg>
+                    <span class="h-px w-14 bg-forest/30"></span>
+                  </div>
+                  <p class="font-devanagari text-2xl font-semibold text-forest">शुद्धता की पहचान</p>
+                  <p class="mt-3 max-w-xs font-serif text-xl italic leading-relaxed text-earth">
+                    “Pure things should reach people in their purest form.”
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7">
+              <div class="reveal">
+                <span class="text-xs font-semibold uppercase tracking-[0.2em] text-earth">Our Philosophy</span>
+                <h2 class="mt-3 font-serif text-3xl font-semibold leading-tight text-forest sm:text-4xl lg:text-5xl">
+                  Not Just What You Eat.
+                  <span class="block text-olive">But What You Trust.</span>
+                </h2>
+                <p class="mt-6 max-w-2xl text-base leading-relaxed text-earth sm:text-lg">
+                  We believe that the best things are often the simplest. Grown with care, made
+                  with traditional methods, and brought to you by people who value authenticity.
+                </p>
+              </div>
+
+              <div class="mt-12 grid gap-8 border-t border-forest/15 pt-10 sm:grid-cols-2">
+                <div class="reveal">
+                  <div class="flex items-baseline gap-3">
+                    <span class="font-serif text-lg italic text-mustard">01</span>
+                    <h3 class="font-serif text-2xl font-semibold text-forest">Village Roots</h3>
+                  </div>
+                  <p class="mt-2 text-sm leading-relaxed text-earth sm:text-base">
+                    Sourced directly from trusted village communities where food is still valued for what it truly is.
+                  </p>
+                </div>
+                <div class="reveal">
+                  <div class="flex items-baseline gap-3">
+                    <span class="font-serif text-lg italic text-mustard">02</span>
+                    <h3 class="font-serif text-2xl font-semibold text-forest">Traditional Methods</h3>
+                  </div>
+                  <p class="mt-2 text-sm leading-relaxed text-earth sm:text-base">
+                    Inspired by time-honoured ways of preparation that preserve natural character without shortcuts.
+                  </p>
+                </div>
+                <div class="reveal">
+                  <div class="flex items-baseline gap-3">
+                    <span class="font-serif text-lg italic text-mustard">03</span>
+                    <h3 class="font-serif text-2xl font-semibold text-forest">Honest Sourcing</h3>
+                  </div>
+                  <p class="mt-2 text-sm leading-relaxed text-earth sm:text-base">
+                    Guided by one clear conviction: pure things should reach people in their purest form.
+                  </p>
+                </div>
+                <div class="reveal">
+                  <div class="flex items-baseline gap-3">
+                    <span class="font-serif text-lg italic text-mustard">04</span>
+                    <h3 class="font-serif text-2xl font-semibold text-forest">Trusted People</h3>
+                  </div>
+                  <p class="mt-2 text-sm leading-relaxed text-earth sm:text-base">
+                    Building genuine relationships between the hands that produce and the homes that welcome them.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: OUR FIRST PRODUCT -->
+      <section id="product" class="paper-grain relative overflow-hidden bg-cream py-24 sm:py-32">
+        <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+          <div class="reveal mx-auto max-w-2xl text-center">
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-earth">Phase 1 — First Release</span>
+            <h2 class="mt-3 font-serif text-3xl font-semibold leading-tight text-forest sm:text-4xl lg:text-5xl">
+              Introducing Our First Expression of Purity.
+            </h2>
+          </div>
+
+          <div class="mt-16 grid items-center gap-12 lg:grid-cols-12">
+            <div class="reveal lg:col-span-6">
+              <div class="bottle-stage rounded-3xl border border-forest/10 bg-ivory/70 px-6 py-12 shadow-editorial">
+                <div class="bottle-card flex flex-col items-center">
+                  <img
+                    data-asset="bottle"
+                    src="./bottle-mockup.png"
+                    alt="Desi Dhani Yellow Mustard Oil 500 ML"
+                    class="max-h-[480px] w-auto object-contain drop-shadow-[0_26px_32px_rgba(37,70,40,0.22)]"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="reveal lg:col-span-6 lg:pl-8">
+              <p class="text-xs font-semibold uppercase tracking-[0.22em] text-olive">DESI DHANI</p>
+              <h3 class="mt-2 font-serif text-4xl font-semibold text-forest sm:text-5xl">Yellow Mustard Oil</h3>
+              <p class="mt-5 max-w-lg text-base leading-relaxed text-earth sm:text-lg">
+                Crafted with patience and respect for traditional ways, our flagship Yellow Mustard Oil
+                brings honest, village-sourced purity straight to your kitchen.
+              </p>
+
+              <dl class="mt-9 grid grid-cols-3 gap-4 border-y border-forest/15 py-6">
+                <div>
+                  <dt class="text-xs uppercase tracking-[0.14em] text-earth">Method</dt>
+                  <dd class="mt-1 font-serif text-xl font-semibold text-forest sm:text-2xl">Cold Pressed</dd>
+                </div>
+                <div>
+                  <dt class="text-xs uppercase tracking-[0.14em] text-earth">Purity</dt>
+                  <dd class="mt-1 font-serif text-xl font-semibold text-forest sm:text-2xl">100% Pure</dd>
+                </div>
+                <div>
+                  <dt class="text-xs uppercase tracking-[0.14em] text-earth">Net Volume</dt>
+                  <dd class="mt-1 font-serif text-xl font-semibold text-forest sm:text-2xl">500 ML</dd>
+                </div>
+              </dl>
+
+              <ul class="mt-8 space-y-3 text-sm text-olive sm:text-base">
+                <li class="flex items-center gap-3">
+                  <span class="h-1.5 w-1.5 rounded-full bg-mustard"></span>
+                  Sourced directly from trusted village sources
+                </li>
+                <li class="flex items-center gap-3">
+                  <span class="h-1.5 w-1.5 rounded-full bg-mustard"></span>
+                  Traditionally inspired cold-pressed preparation
+                </li>
+                <li class="flex items-center gap-3">
+                  <span class="h-1.5 w-1.5 rounded-full bg-mustard"></span>
+                  Focused on authenticity and uncompromised quality
+                </li>
+              </ul>
+
+              <div class="mt-10">
+                <a
+                  href="#enquiry"
+                  class="inline-flex items-center gap-2.5 rounded-full bg-forest px-8 py-4 text-sm font-medium tracking-wider text-ivory transition-colors hover:bg-olive"
+                >
+                  Enquire for Yellow Mustard Oil &rarr;
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: FROM OUR ROOTS TO YOUR HOME -->
+      <section id="roots" class="bg-forest py-24 text-cream sm:py-32">
+        <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+          <div class="reveal max-w-2xl">
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-mustard">From Our Roots to Your Home</span>
+            <h2 class="mt-3 font-serif text-3xl font-semibold leading-tight text-ivory sm:text-4xl lg:text-5xl">
+              Goodness begins at the source.
+            </h2>
+            <p class="mt-4 text-base leading-relaxed text-cream/80 sm:text-lg">
+              Every bottle traces a quiet, accountable path — keeping the connection between producer and household unbroken.
+            </p>
+          </div>
+
+          <div class="mt-16 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            <article class="reveal rounded-2xl border border-cream/15 bg-olive/40 p-7">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-mustard/50 font-serif text-lg italic text-mustard">01</span>
+              <h3 class="mt-5 font-serif text-2xl font-semibold text-ivory">Village</h3>
+              <p class="mt-3 text-sm leading-relaxed text-cream/80">
+                Goodness begins where crops are nurtured closely by rural hands that honour the soil.
+              </p>
+            </article>
+            <article class="reveal rounded-2xl border border-cream/15 bg-olive/40 p-7">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-mustard/50 font-serif text-lg italic text-mustard">02</span>
+              <h3 class="mt-5 font-serif text-2xl font-semibold text-ivory">Traditional Production</h3>
+              <p class="mt-3 text-sm leading-relaxed text-cream/80">
+                Cold pressed with care, preserving the honest character inspired by generational craft.
+              </p>
+            </article>
+            <article class="reveal rounded-2xl border border-cream/15 bg-olive/40 p-7">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-mustard/50 font-serif text-lg italic text-mustard">03</span>
+              <h3 class="mt-5 font-serif text-2xl font-semibold text-ivory">Desi Dhani</h3>
+              <p class="mt-3 text-sm leading-relaxed text-cream/80">
+                Thoughtfully bottled and inspected to carry forward a promise of transparency and trust.
+              </p>
+            </article>
+            <article class="reveal rounded-2xl border border-cream/15 bg-olive/40 p-7">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-mustard/50 font-serif text-lg italic text-mustard">04</span>
+              <h3 class="mt-5 font-serif text-2xl font-semibold text-ivory">Your Home</h3>
+              <p class="mt-3 text-sm leading-relaxed text-cream/80">
+                Arriving at your table in its purest form — authentic, dependable, and close to its roots.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: OUR BIGGER VISION -->
+      <section id="vision" class="bg-ivory py-24 sm:py-32">
+        <div class="mx-auto max-w-5xl px-5 text-center sm:px-8">
+          <div class="reveal">
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-earth">Our Bigger Vision</span>
+            <h2 class="mt-3 font-serif text-3xl font-semibold leading-tight text-forest sm:text-4xl lg:text-5xl">
+              Bringing India&apos;s Authentic Goodness Closer to You.
+            </h2>
+            <p class="mx-auto mt-6 max-w-3xl text-base leading-relaxed text-earth sm:text-lg">
+              Today, we bring you products we know, trust, and believe in. Tomorrow, we envision
+              bringing together small producers and local vendors who share the same commitment
+              to authenticity.
+            </p>
+          </div>
+
+          <div class="mt-12 grid gap-4 text-left sm:grid-cols-2">
+            <div class="reveal flex items-start gap-4 rounded-2xl border border-forest/15 bg-cream/60 p-6">
+              <span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-mustard"></span>
+              <p class="font-serif text-xl font-medium text-forest">Supporting small local vendors and farmers</p>
+            </div>
+            <div class="reveal flex items-start gap-4 rounded-2xl border border-forest/15 bg-cream/60 p-6">
+              <span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-mustard"></span>
+              <p class="font-serif text-xl font-medium text-forest">Giving authentic regional products a wider reach</p>
+            </div>
+            <div class="reveal flex items-start gap-4 rounded-2xl border border-forest/15 bg-cream/60 p-6">
+              <span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-mustard"></span>
+              <p class="font-serif text-xl font-medium text-forest">Connecting customers directly with trusted producers</p>
+            </div>
+            <div class="reveal flex items-start gap-4 rounded-2xl border border-forest/15 bg-cream/60 p-6">
+              <span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-mustard"></span>
+              <p class="font-serif text-xl font-medium text-forest">Building a community around quality and authenticity</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: ENQUIRY / CONTACT -->
+      <section id="enquiry" class="paper-grain bg-cream py-24 sm:py-32">
+        <div class="mx-auto max-w-4xl px-5 sm:px-8">
+          <div class="reveal text-center">
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-earth">Enquire Now</span>
+            <h2 class="mt-3 font-serif text-3xl font-semibold text-forest sm:text-4xl lg:text-5xl">
+              Let&apos;s Bring Something Pure to Your Home.
+            </h2>
+            <p class="mx-auto mt-4 max-w-xl text-base text-earth sm:text-lg">
+              Interested in our products? Have a question? We&apos;d love to hear from you.
+            </p>
+          </div>
+
+          <form
+            id="enquiry-form"
+            novalidate
+            class="reveal mt-12 rounded-3xl border border-forest/15 bg-ivory p-6 shadow-editorial sm:p-10"
+          >
+            <div class="grid gap-6 sm:grid-cols-2">
+              <div>
+                <label for="fullName" class="block text-sm font-medium text-forest">Full Name *</label>
+                <input id="fullName" name="fullName" type="text" required placeholder="Your full name"
+                  class="mt-2 w-full rounded-xl border border-forest/20 bg-cream/40 px-4 py-3 text-base text-forest focus:border-forest focus:outline-none" />
+                <p id="err-fullName" class="mt-1 hidden text-xs text-red-700"></p>
+              </div>
+              <div>
+                <label for="phone" class="block text-sm font-medium text-forest">Phone Number *</label>
+                <input id="phone" name="phone" type="tel" required placeholder="+91 98XXXXXXXX"
+                  class="mt-2 w-full rounded-xl border border-forest/20 bg-cream/40 px-4 py-3 text-base text-forest focus:border-forest focus:outline-none" />
+                <p id="err-phone" class="mt-1 hidden text-xs text-red-700"></p>
+              </div>
+              <div>
+                <label for="email" class="block text-sm font-medium text-forest">Email Address <span class="text-xs font-normal text-earth">(Optional)</span></label>
+                <input id="email" name="email" type="email" placeholder="you@example.com"
+                  class="mt-2 w-full rounded-xl border border-forest/20 bg-cream/40 px-4 py-3 text-base text-forest focus:border-forest focus:outline-none" />
+                <p id="err-email" class="mt-1 hidden text-xs text-red-700"></p>
+              </div>
+              <div>
+                <label for="city" class="block text-sm font-medium text-forest">City *</label>
+                <input id="city" name="city" type="text" required placeholder="Your city"
+                  class="mt-2 w-full rounded-xl border border-forest/20 bg-cream/40 px-4 py-3 text-base text-forest focus:border-forest focus:outline-none" />
+                <p id="err-city" class="mt-1 hidden text-xs text-red-700"></p>
+              </div>
+              <div>
+                <label for="product" class="block text-sm font-medium text-forest">Product of Interest *</label>
+                <select id="product" name="product" required
+                  class="mt-2 w-full rounded-xl border border-forest/20 bg-cream/40 px-4 py-3 text-base text-forest focus:border-forest focus:outline-none">
+                  <option value="Yellow Mustard Oil (500 ML)">Yellow Mustard Oil (500 ML)</option>
+                </select>
+              </div>
+              <div>
+                <label for="quantity" class="block text-sm font-medium text-forest">Quantity Required *</label>
+                <input id="quantity" name="quantity" type="text" required placeholder="e.g., 2 bottles"
+                  class="mt-2 w-full rounded-xl border border-forest/20 bg-cream/40 px-4 py-3 text-base text-forest focus:border-forest focus:outline-none" />
+                <p id="err-quantity" class="mt-1 hidden text-xs text-red-700"></p>
+              </div>
+              <div class="sm:col-span-2">
+                <label for="message" class="block text-sm font-medium text-forest">Message <span class="text-xs font-normal text-earth">(Optional)</span></label>
+                <textarea id="message" name="message" rows="4" placeholder="Share any questions or specific requirements..."
+                  class="mt-2 w-full rounded-xl border border-forest/20 bg-cream/40 px-4 py-3 text-base text-forest focus:border-forest focus:outline-none"></textarea>
+              </div>
+            </div>
+
+            <div id="form-feedback" class="mt-6 hidden rounded-xl p-4 text-sm"></div>
+
+            <div class="mt-8">
+              <button
+                type="submit"
+                class="inline-flex w-full items-center justify-center rounded-full bg-forest px-9 py-4 text-sm font-medium tracking-wider text-ivory transition-colors hover:bg-olive sm:w-auto"
+              >
+                Submit Enquiry
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- SECTION 7: FOOTER -->
+    <footer class="border-t border-forest/15 bg-ivory py-16">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+        <div class="grid gap-10 md:grid-cols-12">
+          <div class="md:col-span-7">
+            <div class="flex items-center gap-3">
+              <img data-asset="monogram" src="./dd-monogram.png" alt="Desi Dhani monogram" class="h-12 w-12 rounded-full object-contain" />
+              <img data-asset="wordmark" src="./desi-dhani-logo.png" alt="Desi Dhani" class="h-10 w-auto object-contain" />
+            </div>
+            <p class="mt-4 max-w-sm font-serif text-xl italic text-olive">
+              Rooted in Tradition. Committed to Authenticity.
+            </p>
+            <p class="mt-2 max-w-sm text-sm leading-relaxed text-earth">
+              Pure things should reach people in their purest form.
+            </p>
+          </div>
+          <div class="md:col-span-5">
+            <h3 class="font-sans text-xs font-semibold uppercase tracking-[0.18em] text-earth">Explore</h3>
+            <ul class="mt-4 space-y-2.5 text-sm text-forest">
+              <li><a href="#philosophy" class="hover:text-olive">Our Philosophy</a></li>
+              <li><a href="#product" class="hover:text-olive">Yellow Mustard Oil</a></li>
+              <li><a href="#roots" class="hover:text-olive">From Our Roots to Your Home</a></li>
+              <li><a href="#vision" class="hover:text-olive">Our Bigger Vision</a></li>
+              <li><a href="#enquiry" class="hover:text-olive">Enquire Now</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="mt-12 border-t border-forest/10 pt-6 text-xs text-earth sm:flex sm:items-center sm:justify-between">
+          <p>&copy; <span id="year"></span> Desi Dhani. All rights reserved.</p>
+          <p class="mt-2 sm:mt-0">Rooted in Tradition. Committed to Authenticity.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Preview-Only Image Loader Bar (auto-shows if local files are not found) -->
+    <div
+      id="asset-loader-bar"
+      class="fixed bottom-4 left-1/2 z-50 hidden w-[94%] max-w-3xl -translate-x-1/2 rounded-2xl border border-mustard/60 bg-forest px-4 py-3 text-ivory shadow-2xl"
+    >
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <p class="text-xs sm:text-sm">
+          <strong class="text-mustard">Preview Image Loader:</strong> Select your saved brand images to view them live:
+        </p>
+        <div class="flex flex-wrap items-center gap-2">
+          <label class="cursor-pointer rounded-full bg-ivory/15 px-3 py-1.5 text-xs font-medium hover:bg-ivory/25">
+            1. Monogram
+            <input type="file" accept="image/*" class="hidden" onchange="loadPreviewAsset('monogram', this)" />
+          </label>
+          <label class="cursor-pointer rounded-full bg-ivory/15 px-3 py-1.5 text-xs font-medium hover:bg-ivory/25">
+            2. Wordmark
+            <input type="file" accept="image/*" class="hidden" onchange="loadPreviewAsset('wordmark', this)" />
+          </label>
+          <label class="cursor-pointer rounded-full bg-mustard px-3 py-1.5 text-xs font-semibold text-forest hover:opacity-90">
+            3. Bottle Mockup
+            <input type="file" accept="image/*" class="hidden" onchange="loadPreviewAsset('bottle', this)" />
+          </label>
+          <button
+            type="button"
+            onclick="document.getElementById('asset-loader-bar').classList.add('hidden')"
+            class="ml-1 rounded-full px-2 py-1 text-xs text-cream/70 hover:text-ivory"
+            aria-label="Hide image loader"
+          >
+            ✕
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Detect missing local images and reveal the preview image loader bar
+      const loadedAssets = new Set();
+      document.querySelectorAll('img[data-asset]').forEach((img) => {
+        img.addEventListener('error', () => {
+          document.getElementById('asset-loader-bar').classList.remove('hidden');
+        });
+      });
+
+      window.loadPreviewAsset = function (assetKey, input) {
+        const file = input.files && input.files[0];
+        if (!file) return;
+        const objectUrl = URL.createObjectURL(file);
+        document.querySelectorAll(`img[data-asset="${assetKey}"]`).forEach((img) => {
+          img.src = objectUrl;
+        });
+        loadedAssets.add(assetKey);
+        if (loadedAssets.has('monogram') && loadedAssets.has('wordmark') && loadedAssets.has('bottle')) {
+          document.getElementById('asset-loader-bar').classList.add('hidden');
+        }
+      };
+
+      // Sticky header
+      const header = document.getElementById('site-header');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 24) {
+          header.classList.add('border-b', 'border-forest/10', 'bg-cream/95', 'py-3', 'shadow-sm', 'backdrop-blur-sm');
+          header.classList.remove('py-5');
+        } else {
+          header.classList.remove('border-b', 'border-forest/10', 'bg-cream/95', 'py-3', 'shadow-sm', 'backdrop-blur-sm');
+          header.classList.add('py-5');
+        }
+      }, { passive: true });
+
+      // Mobile menu
+      const menuBtn = document.getElementById('menu-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      menuBtn.addEventListener('click', () => {
+        const open = !mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        menuBtn.setAttribute('aria-expanded', String(!open));
+      });
+      document.querySelectorAll('.mobile-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // Scroll reveal
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15 });
+      document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+      // 3D bottle tilt
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!reducedMotion) {
+        document.querySelectorAll('.bottle-stage').forEach((stage) => {
+          const card = stage.querySelector('.bottle-card');
+          stage.addEventListener('mousemove', (e) => {
+            const rect = stage.getBoundingClientRect();
+            const x = (e.clientX - rect.left) / rect.width - 0.5;
+            const y = (e.clientY - rect.top) / rect.height - 0.5;
+            card.style.transform = `rotateX(${-y * 12}deg) rotateY(${x * 16}deg)`;
+          });
+          stage.addEventListener('mouseleave', () => {
+            card.style.transform = 'rotateX(0deg) rotateY(0deg)';
+          });
+        });
+
+        const cursor = document.getElementById('custom-cursor');
+        window.addEventListener('mousemove', (e) => {
+          cursor.style.left = e.clientX + 'px';
+          cursor.style.top = e.clientY + 'px';
+        }, { passive: true });
+      }
+
+      // Honest form validation & submission check
+      const ENQUIRY_ENDPOINT = ''; // Add your Formspree / backend URL here
+      const form = document.getElementById('enquiry-form');
+      const feedback = document.getElementById('form-feedback');
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        ['fullName', 'phone', 'email', 'city', 'quantity'].forEach((id) => {
+          document.getElementById('err-' + id).classList.add('hidden');
+        });
+        feedback.classList.add('hidden');
+
+        const fullName = form.fullName.value.trim();
+        const phone = form.phone.value.replace(/\D/g, '');
+        const email = form.email.value.trim();
+        const city = form.city.value.trim();
+        const quantity = form.quantity.value.trim();
+        let hasError = false;
+
+        const showErr = (id, msg) => {
+          const el = document.getElementById('err-' + id);
+          el.textContent = msg;
+          el.classList.remove('hidden');
+          hasError = true;
+        };
+
+        if (fullName.length < 2) showErr('fullName', 'Please enter your full name.');
+        if (phone.length < 10 || phone.length > 15) showErr('phone', 'Please enter a valid phone number.');
+        if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) showErr('email', 'Please enter a valid email address.');
+        if (!city) showErr('city', 'Please enter your city.');
+        if (!quantity) showErr('quantity', 'Please specify quantity required.');
+        if (hasError) return;
+
+        if (!ENQUIRY_ENDPOINT) {
+          feedback.className = 'mt-6 rounded-xl border border-red-300 bg-red-50 p-4 text-sm text-red-900';
+          feedback.textContent = 'Form validation passed! Connect ENQUIRY_ENDPOINT in preview.html (or VITE_ENQUIRY_ENDPOINT in the React app) to send real submissions.';
+          feedback.classList.remove('hidden');
+          return;
+        }
+
+        try {
+          const res = await fetch(ENQUIRY_ENDPOINT, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({ fullName, phone, email, city, product: form.product.value, quantity, message: form.message.value.trim() }),
+          });
+          if (!res.ok) throw new Error();
+          feedback.className = 'mt-6 rounded-xl border border-forest/25 bg-cream p-4 text-sm text-forest';
+          feedback.textContent = 'Thank you for reaching out. Your enquiry has been received.';
+          feedback.classList.remove('hidden');
+          form.reset();
+        } catch {
+          feedback.className = 'mt-6 rounded-xl border border-red-300 bg-red-50 p-4 text-sm text-red-900';
+          feedback.textContent = 'Unable to submit enquiry right now. Please try again shortly.';
+          feedback.classList.remove('hidden');
+        }
+      });
+    </script>
+  </body>
+</html>
